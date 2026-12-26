@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-25T23:34:48-03:00",
- "resumen": "El Gobierno ordenó abrir todas las tomas de riego que seguían cerradas y dice que esa agua es segura para regar. Las lechugas regadas con agua del Mapocho siguen sin poder venderse. Según el Gobierno, la mina ya no vierte al río y el agua de la llave es segura. El mayor riesgo que viene es el deshielo de enero.",
+ "actualizado": "2026-12-26T20:36:03-03:00",
+ "resumen": "Ya se pueden vender las lechugas regadas con agua del Mapocho, salvo las de un predio en María Pinto. La mina seguirá detenida al menos hasta el 15 de enero, por decisión del Segundo Tribunal Ambiental. Según el Gobierno, no hay nuevas descargas y el agua de la llave es segura. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
  "temas": {
   "agua": {
    "estado": "mejora",
@@ -24,18 +24,18 @@
    ]
   },
   "alimentos": {
-   "estado": "alerta",
-   "titular": "Reabren las tomas de riego, lechugas aún no",
-   "texto": "El 25 en la noche, la ministra de Salud anunció que se abren todas las tomas que seguían cerradas: 18 de 19. Dijo que el agua es segura para regar y que se toman dos muestras diarias en cada una. No encontré los resultados toma por toma. Sigue prohibido vender lechugas regadas con agua del Mapocho, y 36 agricultores deben eliminar las suyas.",
-   "fecha": "2026-12-25",
+   "estado": "mejora",
+   "titular": "Se pueden vender lechugas, salvo de un predio",
+   "texto": "El 26, Salud levantó la prohibición de vender lechugas regadas con agua del Mapocho. Sigue solo para un predio de María Pinto, donde una muestra salió con cobre alto y falta repetir el examen. No se sabe si ese cobre viene del derrame. Las 19 tomas de riego están abiertas. No encontré los resultados toma por toma, ni si los 36 agricultores que debían eliminar sus lechugas todavía tienen que hacerlo.",
+   "fecha": "2026-12-26",
    "fuentes": [
     [
-     "BioBioChile: reabren las tomas, siguen las lechugas",
-     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/mas-y-responsabilidad-de-anglo-american-vamos-a-exigirle-reparacion-hasta-las-ultimas-consecuencias.shtml"
+     "Pauta: levantan la restricción a las lechugas",
+     "https://www.pauta.cl/actualidad/2026/12/26/gobierno-levanta-restriccion-para-comercializar-lechugas-regadas-con-aguas-del-mapocho-un-predio-queda-excluido.html"
     ],
     [
-     "El Mostrador: abren todas las tomas cerradas",
-     "https://www.elmostrador.cl/noticias/2026/12/25/gobierno-tomo-la-decision-de-abrir-todas-las-bocatomas-del-mapocho-que-permanecian-cerradas/"
+     "Redimin: la excepción y los consejos de Salud",
+     "https://www.redimin.cl/minsal-levanta-prohibicion-de-venta-de-lechugas-regadas-con-aguas-del-mapocho-salvo-en-un-predio"
     ],
     [
      "Radio U. de Chile: 36 productores de lechuga",
@@ -46,85 +46,101 @@
   "rio": {
    "estado": "alerta",
    "titular": "El agua mejora, el daño de fondo no se conoce",
-   "texto": "El manganeso bajó 98 % desde el máximo del 19. Un experto de la UC advierte que recuperar el ecosistema puede tardar años y que volver al estado anterior no está garantizado. Veterinarios de la U. de Chile ven riesgo para peces, aves y ganado.",
-   "fecha": "2026-12-25",
+   "texto": "El Gobierno dice que el manganeso siguió bajando el 26, pero no encontré la cifra. Un experto de la UC advierte que recuperar el ecosistema puede tardar años. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes. Todavía no se sabe si tiene relación con el derrame.",
+   "fecha": "2026-12-26",
    "fuentes": [
     [
-     "Euronews: un mes de derrames",
-     "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+     "The Clinic: balance del Gobierno",
+     "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho"
     ],
     [
      "El Mostrador: por qué puede tardar años",
      "https://www.elmostrador.cl/noticias/pais/2026/12/25/derrames-de-los-bronces-por-que-la-recuperacion-del-rio-mapocho-podria-tardar-anos"
     ],
     [
-     "BioBioChile: advertencia sobre la fauna",
-     "https://biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/crisis-del-rio-mapocho-advierten-riesgo-de-mortandad-masiva-de-peces-y-malformaciones-en-aves.shtml"
+     "Radio Concierto: las líneas de la Fiscalía",
+     "https://www.concierto.cl/2026/12/ciberataque-muerte-de-animales-y-derrames-las-nuevas-lineas-de-investigacion-que-complican-a-anglo-american"
     ]
    ]
   },
   "salud": {
    "estado": "mejora",
    "titular": "Sin personas intoxicadas registradas",
-   "texto": "Salud pide no bañarse en el río ni usar su agua para beber, cocinar, preparar mamaderas o lavar alimentos.",
-   "fecha": "2026-12-25",
+   "texto": "Salud recomienda lavar frutas y verduras con agua potable. Abrir los canales de riego no significa que el agua del río sirva para beber o bañarse. La agencia de inocuidad de alimentos, Achipia, estima en menos de 1 % el riesgo de efectos dañinos, incluso con alta exposición. Los controles seguirán varios meses.",
+   "fecha": "2026-12-26",
    "fuentes": [
+    [
+     "Redimin: la excepción y los consejos de Salud",
+     "https://www.redimin.cl/minsal-levanta-prohibicion-de-venta-de-lechugas-regadas-con-aguas-del-mapocho-salvo-en-un-predio"
+    ],
+    [
+     "Cooperativa: se pueden vender las lechugas",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/2026-12-26/102342.html"
+    ],
     [
      "Portal Agro Chile: reabre el canal Mallarauco",
      "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
-    ],
-    [
-     "Portal Red Salud: qué dice el Ministerio",
-     "https://portalredsalud.cl/2026/12/25/lechugas-regadas-agua-mapocho-minsal/"
     ]
    ]
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Descarga detenida, riesgo abierto",
-   "texto": "El ministro de Minería dijo el 25 que la mina dejó de verter al río. Quedan escurrimientos menores desde las piscinas de emergencia. La empresa cumplió 4 de 16 exigencias y el máximo de deshielo se espera entre el 10 y el 15 de enero.",
-   "fecha": "2026-12-25",
+   "titular": "Mina detenida hasta el 15 de enero, queda ácido por sacar",
+   "texto": "El tribunal alargó la paralización hasta el 15 de enero. Esa fecha es un límite, no una reapertura, y la clausura de Sernageomin corre aparte. El Gobierno dice que no hay nuevas descargas, solo pequeñas filtraciones de las piscinas. El tranque Pérez Caldera está cerca del 87 % de su capacidad, según el ministro de Minería. La empresa dice que es estable. Falta sacar el líquido ácido, y no encontré un plazo para terminar.",
+   "fecha": "2026-12-26",
    "fuentes": [
     [
-     "Euronews: un mes de derrames",
-     "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+     "Redimin: qué autorizó el tribunal",
+     "https://www.redimin.cl/tribunal-ambiental-autoriza-renovar-la-paralizacion-de-los-bronces-hasta-el-15-de-enero-de-2027"
     ],
     [
-     "Redimin: piden 30 días más y ayuda de la ONU",
-     "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+     "Redimin: el tranque, ocupado al 87 %",
+     "https://www.redimin.cl/los-bronces-preparan-extraccion-de-soluciones-acidas-del-tranque-perez-caldera-ocupado-al-87"
     ],
     [
-     "La Tercera: el máximo de deshielo",
-     "https://www.latercera.com/nacional/noticia/emergencia-en-los-bronces-tranque-perez-caldera-dejara-de-recibir-liquidos-y-gobierno-alerta-por-peak-de-deshielos-a-mediados-de-enero/"
+     "BioBioChile: lo que dice la empresa del tranque",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/anglo-american-afirma-que-tranque-perez-caldera-esta-estable-y-que-cumple-los-criterios-de-seguridad.shtml"
+    ],
+    [
+     "The Clinic: balance del Gobierno",
+     "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho"
     ]
    ]
   },
   "penal": {
    "estado": "espera",
-   "titular": "Querellas presentadas, nadie formalizado",
-   "texto": "El Consejo de Defensa del Estado y el Gobierno presentaron querellas contra el gerente general y la gerenta de Medio Ambiente de la mina. La del Gobierno usa la Ley de Seguridad del Estado y pide a la Fiscalía evaluar medidas cautelares. El director ejecutivo mundial declaró como imputado. No encontré a nadie formalizado, y todos se presumen inocentes.",
-   "fecha": "2026-12-25",
+   "titular": "Una querella más, nadie formalizado",
+   "texto": "Lo Barnechea, Vitacura y Las Condes presentaron una querella contra la empresa Anglo American Sur. Se suma a las del Consejo de Defensa del Estado y del Gobierno, dirigidas a dos ejecutivos de la mina. El director ejecutivo mundial declaró como imputado el 23. No encontré a nadie formalizado, y todos se presumen inocentes.",
+   "fecha": "2026-12-26",
    "fuentes": [
+    [
+     "BioBioChile: la querella de tres municipios",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/municipios-de-lo-barnechea-vitacura-y-las-condes-interponen-querella-criminal-contra-anglo-american.shtml"
+    ],
     [
      "La Tercera: la querella del Gobierno",
      "https://www.latercera.com/nacional/noticia/gobierno-ingresa-querella-por-lse-contra-anglo-american-y-acusa-a-la-minera-de-envenenar-las-aguas-del-rio-mapocho/"
     ],
     [
-     "Euronews: un mes de derrames",
-     "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
-    ],
-    [
-     "CIPER, columna de opinión: resumen de acciones del Estado",
-     "https://ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica"
+     "Radio Concierto: las líneas de la Fiscalía",
+     "https://www.concierto.cl/2026/12/ciberataque-muerte-de-animales-y-derrames-las-nuevas-lineas-de-investigacion-que-complican-a-anglo-american"
     ]
    ]
   },
   "reparacion": {
    "estado": "espera",
-   "titular": "El Estado pide que la empresa repare el río",
-   "texto": "La demanda del CDE pide reparar el río, compensar lo irrecuperable y cambiar la infraestructura que falló. La empresa niega haber actuado con culpa o intención y pidió rechazar las medidas urgentes que solicitó el CDE. Decide el Segundo Tribunal Ambiental. Aparte, tiene hasta el 20 de enero para responder los tres cargos de la SMA.",
-   "fecha": "2026-12-25",
+   "titular": "El tribunal ya ordenó medidas urgentes",
+   "texto": "El 24, el Segundo Tribunal Ambiental admitió la demanda del CDE y aceptó parte de las medidas urgentes que pedía. Ordenó a la empresa hacer un catastro de las zonas expuestas, medir el agua sin parar y tener respaldo eléctrico para las bombas. La demanda pide reparar el río y sigue en trámite. Aparte, la empresa tiene hasta el 20 de enero para responder los tres cargos de la SMA.",
+   "fecha": "2026-12-26",
    "fuentes": [
+    [
+     "Redimin: las medidas que ordenó el tribunal",
+     "https://www.redimin.cl/tribunal-ambiental-ordena-nuevas-medidas-contra-anglo-american-y-advierte-riesgo-de-dano-irreparable-en-el-rio-mapocho"
+    ],
+    [
+     "Diario Constitucional: el tribunal dicta medidas",
+     "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los"
+    ],
     [
      "Diario Constitucional: la demanda del CDE",
      "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por"
@@ -132,10 +148,6 @@
     [
      "Diario Constitucional: cronología",
      "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
-    ],
-    [
-     "CNN Chile: la respuesta de la empresa al CDE",
-     "https://www.cnnchile.com/pais/anglo-american-responde-a-acusaciones-del-cde-por-emergencia-en-el-rio-mapocho-rechazo-la-existencia-de-culpa-o-dolo-en-los-cargos-en-su-contra/"
     ]
    ]
   },
@@ -158,20 +170,20 @@
   "plata": {
    "estado": "espera",
    "titular": "Se cuentan las pérdidas, sin fecha de pago",
-   "texto": "El Gobierno dice que la minera debe compensar a los agricultores. La empresa dice que compensará los efectos que se le puedan atribuir. Agricultura registra las pérdidas en una ficha por productor. Según el ministro de Minería, unos 100 agricultores y 1.000 hectáreas estaban sin poder regar. No encontré montos ni plazos de pago.",
-   "fecha": "2026-12-25",
+   "texto": "La Sociedad Nacional de Agricultura (SNA) calcula que 32 mil hectáreas y cerca de 5 mil agricultores dependen de esta agua. Dice que es pronto para saber cuánto se perdió y pide incluir a los pequeños productores. El Gobierno dice que la empresa se comprometió a reparar a los afectados. La empresa dice que compensará los efectos que se le puedan atribuir. No encontré montos ni plazos de pago.",
+   "fecha": "2026-12-26",
    "fuentes": [
     [
-     "Meganoticias: compensación a agricultores",
-     "https://www.meganoticias.cl/nacional/539469-contaminacion-rio-mapocho-apertura-bocatoma-compensacion-a-agricultores-afectados-video-25-12-2026.html"
+     "BioBioChile: la SNA y las pérdidas",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/sna-valora-apertura-de-bocatomas-pero-cree-que-para-algunos-agricultores-podria-ser-demasiado-tarde.shtml"
+    ],
+    [
+     "Pauta: levantan la restricción a las lechugas",
+     "https://www.pauta.cl/actualidad/2026/12/26/gobierno-levanta-restriccion-para-comercializar-lechugas-regadas-con-aguas-del-mapocho-un-predio-queda-excluido.html"
     ],
     [
      "Anglo American: comunicado del 24 de diciembre",
      "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-24"
-    ],
-    [
-     "Portal Agro Chile: reabre el canal Mallarauco",
-     "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
     ]
    ]
   },
@@ -243,6 +255,96 @@
   ]
  },
  "dias": [
+  {
+   "fecha": "2026-12-26",
+   "titular": "La mina seguirá detenida hasta el 15 de enero y vuelven a venderse las lechugas",
+   "puntos": [
+    {
+     "tema": "faena",
+     "texto": "El Segundo Tribunal Ambiental autorizó alargar la paralización de Los Bronces hasta el 15 de enero. La SMA había pedido hasta 30 días más, porque dice que la empresa no ha dado garantías suficientes. Se permiten los trabajos para controlar la emergencia.",
+     "fuentes": [
+      [
+       "El Mostrador: paralizada hasta el 15 de enero",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/26/los-bronces-tribunal-ambiental-autoriza-extender-paralizacion-hasta-el-15-de-enero"
+      ],
+      [
+       "Redimin: qué autorizó el tribunal",
+       "https://www.redimin.cl/tribunal-ambiental-autoriza-renovar-la-paralizacion-de-los-bronces-hasta-el-15-de-enero-de-2027"
+      ],
+      [
+       "Cooperativa: la SMA pide 30 días más",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-solicito-renovar-paralizacion-de-los-bronces-por-hasta-30-dias/2026-12-26/093832.html"
+      ]
+     ]
+    },
+    {
+     "tema": "alimentos",
+     "texto": "Salud levantó la prohibición de vender lechugas regadas con agua del Mapocho, salvo las de un predio en María Pinto. De 12 muestras tomadas el 11 de diciembre, una tenía cobre alto. Las 19 tomas de riego ya están abiertas.",
+     "fuentes": [
+      [
+       "Pauta: levantan la restricción a las lechugas",
+       "https://www.pauta.cl/actualidad/2026/12/26/gobierno-levanta-restriccion-para-comercializar-lechugas-regadas-con-aguas-del-mapocho-un-predio-queda-excluido.html"
+      ],
+      [
+       "Redimin: la excepción y los consejos de Salud",
+       "https://www.redimin.cl/minsal-levanta-prohibicion-de-venta-de-lechugas-regadas-con-aguas-del-mapocho-salvo-en-un-predio"
+      ],
+      [
+       "Cooperativa: se pueden vender las lechugas",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/2026-12-26/102342.html"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "Según el ministro de Minería, el tranque Pérez Caldera está cerca del 87 % y ese día se probaría cómo sacar el líquido ácido. La empresa dice que el tranque es estable, según análisis de Arcadis, la firma de ingeniería a cargo.",
+     "fuentes": [
+      [
+       "Redimin: el tranque, ocupado al 87 %",
+       "https://www.redimin.cl/los-bronces-preparan-extraccion-de-soluciones-acidas-del-tranque-perez-caldera-ocupado-al-87"
+      ],
+      [
+       "BioBioChile: lo que dice la empresa del tranque",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/anglo-american-afirma-que-tranque-perez-caldera-esta-estable-y-que-cumple-los-criterios-de-seguridad.shtml"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "El ministro de Minería dijo que lo más fuerte del deshielo en la zona de la mina ya habría pasado, según la Dirección Meteorológica. Antes se esperaba para mediados de enero. Aún puede haber alzas con el calor.",
+     "fuentes": [
+      [
+       "The Clinic: balance del Gobierno",
+       "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho"
+      ],
+      [
+       "El Diario Santiago: el deshielo, según el Gobierno",
+       "https://eldiariosantiago.cl/2026/12/26/contaminacion-rio-mapocho-baja-manganeso-lechugas"
+      ]
+     ]
+    },
+    {
+     "tema": "penal",
+     "texto": "Se conoció la querella de Lo Barnechea, Vitacura y Las Condes contra Anglo American Sur. Acusa daño a las aguas y entrega de información incompleta a la SMA. Es una acusación que debe probarse.",
+     "fuentes": [
+      [
+       "BioBioChile: la querella de tres municipios",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/municipios-de-lo-barnechea-vitacura-y-las-condes-interponen-querella-criminal-contra-anglo-american.shtml"
+      ]
+     ]
+    },
+    {
+     "tema": "autoridades",
+     "texto": "El expresidente Gabriel Boric llamó al Presidente Kast para ofrecer ayuda. Junto a diez exministros propuso evaluar un estado de catástrofe y crear un fondo de compensación. La nota no trae la respuesta del Gobierno.",
+     "fuentes": [
+      [
+       "BioBioChile: las propuestas de Boric",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/boric-ofrece-colaboracion-a-kast-por-crisis-del-mapocho-y-plantea-nuevas-exigencias-a-anglo-american.shtml"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "fecha": "2026-12-25",
    "titular": "El Gobierno ordena abrir todas las tomas de riego del Mapocho",
@@ -364,6 +466,20 @@
        "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
       ]
      ]
+    },
+    {
+     "tema": "reparacion",
+     "texto": "El Segundo Tribunal Ambiental ordenó medidas urgentes a la empresa y aceptó parte de lo que pedía el CDE. Entre ellas, avisar cualquier nueva emergencia en 30 minutos como máximo y no verter al río desde dos piscinas de ácido.",
+     "fuentes": [
+      [
+       "Redimin: las medidas que ordenó el tribunal",
+       "https://www.redimin.cl/tribunal-ambiental-ordena-nuevas-medidas-contra-anglo-american-y-advierte-riesgo-de-dano-irreparable-en-el-rio-mapocho"
+      ],
+      [
+       "Diario Constitucional: el tribunal dicta medidas",
+       "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los"
+      ]
+     ]
     }
    ]
   },
@@ -412,6 +528,16 @@
       [
        "CNN Chile: la respuesta de la empresa al CDE",
        "https://www.cnnchile.com/pais/anglo-american-responde-a-acusaciones-del-cde-por-emergencia-en-el-rio-mapocho-rechazo-la-existencia-de-culpa-o-dolo-en-los-cargos-en-su-contra/"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "La Fiscalía contó que investiga la muerte de patos, cisnes y peces en la laguna de un club de golf de Las Condes. Falta saber si tiene relación con el derrame.",
+     "fuentes": [
+      [
+       "Radio Concierto: las líneas de la Fiscalía",
+       "https://www.concierto.cl/2026/12/ciberataque-muerte-de-animales-y-derrames-las-nuevas-lineas-de-investigacion-que-complican-a-anglo-american"
       ]
      ]
     }
@@ -524,12 +650,16 @@
    "titulo": "La SMA pide 30 días más",
    "texto": "El Segundo Tribunal Ambiental decide si extiende la paralización.",
    "tipo": "fijada",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "cumplido",
+   "nota": "La SMA lo pidió el 26 y el tribunal respondió el mismo día: autorizó menos tiempo, hasta el 15 de enero.",
    "fuentes": [
     [
-     "Redimin: piden 30 días más y ayuda de la ONU",
-     "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+     "El Mostrador: paralizada hasta el 15 de enero",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/26/los-bronces-tribunal-ambiental-autoriza-extender-paralizacion-hasta-el-15-de-enero"
+    ],
+    [
+     "Redimin: qué autorizó el tribunal",
+     "https://www.redimin.cl/tribunal-ambiental-autoriza-renovar-la-paralizacion-de-los-bronces-hasta-el-15-de-enero-de-2027"
     ]
    ]
   },
@@ -540,12 +670,16 @@
    "titulo": "Vence la paralización de 10 días",
    "texto": "La clausura de Sernageomin sigue por su cuenta. Algunos medios dan el 29 como fecha.",
    "tipo": "fijada",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "cambio",
+   "nota": "Ya no termina el 28: el tribunal autorizó alargar la paralización hasta el 15 de enero.",
    "fuentes": [
     [
-     "Redimin: piden 30 días más y ayuda de la ONU",
-     "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+     "El Mostrador: paralizada hasta el 15 de enero",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/26/los-bronces-tribunal-ambiental-autoriza-extender-paralizacion-hasta-el-15-de-enero"
+    ],
+    [
+     "Cooperativa: la SMA pide 30 días más",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-solicito-renovar-paralizacion-de-los-bronces-por-hasta-30-dias/2026-12-26/093832.html"
     ]
    ]
   },
@@ -570,20 +704,80 @@
    ]
   },
   {
+   "id": "catastro",
+   "fecha": "2026-12-30",
+   "cuando": "Hacia el 30 de diciembre",
+   "titulo": "Catastro de las zonas expuestas",
+   "texto": "El tribunal dio 3 días hábiles, desde su orden del 24, para entregar un mapa de las áreas expuestas fuera del cauce. La fecha exacta depende de cuándo se notificó.",
+   "fuentes": [
+    [
+     "Redimin: las medidas que ordenó el tribunal",
+     "https://www.redimin.cl/tribunal-ambiental-ordena-nuevas-medidas-contra-anglo-american-y-advierte-riesgo-de-dano-irreparable-en-el-rio-mapocho"
+    ]
+   ],
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
    "id": "deshielo",
    "fecha": "2027-01-10",
    "cuando": "10 al 15 de enero",
    "titulo": "Máximo previsto del deshielo",
    "texto": "La prueba más dura para las piscinas y las bombas. Es cuando más probable sería otro derrame.",
    "tipo": "fijada",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "cambio",
+   "nota": "El 26, el ministro de Minería dijo que lo más fuerte ya habría pasado, según la Dirección Meteorológica. Aún se esperan alzas con el calor, menores que las de diciembre.",
    "fuentes": [
     [
      "La Tercera: el máximo de deshielo",
      "https://www.latercera.com/nacional/noticia/emergencia-en-los-bronces-tranque-perez-caldera-dejara-de-recibir-liquidos-y-gobierno-alerta-por-peak-de-deshielos-a-mediados-de-enero/"
+    ],
+    [
+     "The Clinic: balance del Gobierno",
+     "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho"
+    ],
+    [
+     "El Diario Santiago: el deshielo, según el Gobierno",
+     "https://eldiariosantiago.cl/2026/12/26/contaminacion-rio-mapocho-baja-manganeso-lechugas"
     ]
    ]
+  },
+  {
+   "id": "programa",
+   "fecha": "2027-01-11",
+   "cuando": "Hacia el 11 de enero",
+   "titulo": "Programa para cumplir las medidas del tribunal",
+   "texto": "La empresa tiene 10 días hábiles, desde la orden del 24, para decir cómo cumplirá todo. La fecha exacta depende de cuándo se notificó.",
+   "fuentes": [
+    [
+     "Redimin: las medidas que ordenó el tribunal",
+     "https://www.redimin.cl/tribunal-ambiental-ordena-nuevas-medidas-contra-anglo-american-y-advierte-riesgo-de-dano-irreparable-en-el-rio-mapocho"
+    ]
+   ],
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "paro-enero",
+   "fecha": "2027-01-15",
+   "cuando": "15 de enero",
+   "titulo": "Vence la paralización que autorizó el tribunal",
+   "texto": "Es el límite de la medida, no una fecha de reapertura. La clausura de Sernageomin corre por separado.",
+   "fuentes": [
+    [
+     "Redimin: qué autorizó el tribunal",
+     "https://www.redimin.cl/tribunal-ambiental-autoriza-renovar-la-paralizacion-de-los-bronces-hasta-el-15-de-enero-de-2027"
+    ],
+    [
+     "El Mostrador: paralizada hasta el 15 de enero",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/26/los-bronces-tribunal-ambiental-autoriza-extender-paralizacion-hasta-el-15-de-enero"
+    ]
+   ],
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": ""
   },
   {
    "id": "clausura",
@@ -779,8 +973,12 @@
  ],
  "aprendido": [
   {
+   "fecha": "2026-12-26",
+   "texto": "Un porcentaje solo sirve si se sabe de qué es. El Gobierno habla de un tranque ocupado al 87 %. La empresa habla de 64 %, pero del volumen que reservó para contener una descarga."
+  },
+  {
    "fecha": "2026-12-25",
-   "texto": "El agua del río puede mejorar en días, pero los alimentos dan la alarma después: la lechuga con cobre apareció cinco días más tarde que el derrame más ácido."
+   "texto": "El agua del río puede mejorar en días, pero los resultados de los alimentos llegan después: la lechuga con cobre alto se tomó el 11 de diciembre y se supo el 24."
   },
   {
    "fecha": "2026-12-25",
