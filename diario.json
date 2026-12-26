@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-25T23:30:00-03:00",
- "resumen": "Según el Gobierno, la mina ya no vierte al río y el manganeso bajó 98 % desde su máximo. El agua de la llave sigue siendo segura. Lo más delicado ahora son las lechugas con cobre, los canales cerrados y el deshielo de enero, que puede traer otro derrame.",
+ "actualizado": "2026-12-25T23:34:48-03:00",
+ "resumen": "El Gobierno ordenó abrir todas las tomas de riego que seguían cerradas y dice que esa agua es segura para regar. Las lechugas regadas con agua del Mapocho siguen sin poder venderse. Según el Gobierno, la mina ya no vierte al río y el agua de la llave es segura. El mayor riesgo que viene es el deshielo de enero.",
  "temas": {
   "agua": {
    "estado": "mejora",
@@ -25,13 +25,17 @@
   },
   "alimentos": {
    "estado": "alerta",
-   "titular": "Se eliminan 18 hectáreas de lechugas",
-   "texto": "Una muestra de lechuga tuvo más cobre del permitido. Por eso 36 agricultores deben eliminar las que regaron por surcos con agua del Mapocho. La medida no incluye otras hortalizas. De 19 tomas de riego cerradas reabrió una, la del canal Mallarauco.",
+   "titular": "Reabren las tomas de riego, lechugas aún no",
+   "texto": "El 25 en la noche, la ministra de Salud anunció que se abren todas las tomas que seguían cerradas: 18 de 19. Dijo que el agua es segura para regar y que se toman dos muestras diarias en cada una. No encontré los resultados toma por toma. Sigue prohibido vender lechugas regadas con agua del Mapocho, y 36 agricultores deben eliminar las suyas.",
    "fecha": "2026-12-25",
    "fuentes": [
     [
-     "Portal Agro Chile: reabre el canal Mallarauco",
-     "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+     "BioBioChile: reabren las tomas, siguen las lechugas",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/mas-y-responsabilidad-de-anglo-american-vamos-a-exigirle-reparacion-hasta-las-ultimas-consecuencias.shtml"
+    ],
+    [
+     "El Mostrador: abren todas las tomas cerradas",
+     "https://www.elmostrador.cl/noticias/2026/12/25/gobierno-tomo-la-decision-de-abrir-todas-las-bocatomas-del-mapocho-que-permanecian-cerradas/"
     ],
     [
      "Radio U. de Chile: 36 productores de lechuga",
@@ -98,9 +102,13 @@
   "penal": {
    "estado": "espera",
    "titular": "Querellas presentadas, nadie formalizado",
-   "texto": "El Consejo de Defensa del Estado se querelló contra el gerente general y la gerenta de Medio Ambiente de la mina. El 24, el Gobierno anunció otra querella, por Ley de Seguridad del Estado. El director ejecutivo mundial declaró como imputado. No encontré a nadie formalizado, y todos se presumen inocentes.",
+   "texto": "El Consejo de Defensa del Estado y el Gobierno presentaron querellas contra el gerente general y la gerenta de Medio Ambiente de la mina. La del Gobierno usa la Ley de Seguridad del Estado y pide a la Fiscalía evaluar medidas cautelares. El director ejecutivo mundial declaró como imputado. No encontré a nadie formalizado, y todos se presumen inocentes.",
    "fecha": "2026-12-25",
    "fuentes": [
+    [
+     "La Tercera: la querella del Gobierno",
+     "https://www.latercera.com/nacional/noticia/gobierno-ingresa-querella-por-lse-contra-anglo-american-y-acusa-a-la-minera-de-envenenar-las-aguas-del-rio-mapocho/"
+    ],
     [
      "Euronews: un mes de derrames",
      "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
@@ -114,7 +122,7 @@
   "reparacion": {
    "estado": "espera",
    "titular": "El Estado pide que la empresa repare el río",
-   "texto": "La demanda del CDE está en el Segundo Tribunal Ambiental y pide reparar, compensar lo irrecuperable y cambiar la infraestructura que falló. Aparte, la empresa tiene hasta el 20 de enero para responder los tres cargos de la SMA.",
+   "texto": "La demanda del CDE pide reparar el río, compensar lo irrecuperable y cambiar la infraestructura que falló. La empresa niega haber actuado con culpa o intención y pidió rechazar las medidas urgentes que solicitó el CDE. Decide el Segundo Tribunal Ambiental. Aparte, tiene hasta el 20 de enero para responder los tres cargos de la SMA.",
    "fecha": "2026-12-25",
    "fuentes": [
     [
@@ -124,6 +132,10 @@
     [
      "Diario Constitucional: cronología",
      "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
+    ],
+    [
+     "CNN Chile: la respuesta de la empresa al CDE",
+     "https://www.cnnchile.com/pais/anglo-american-responde-a-acusaciones-del-cde-por-emergencia-en-el-rio-mapocho-rechazo-la-existencia-de-culpa-o-dolo-en-los-cargos-en-su-contra/"
     ]
    ]
   },
@@ -146,9 +158,17 @@
   "plata": {
    "estado": "espera",
    "titular": "Se cuentan las pérdidas, sin fecha de pago",
-   "texto": "Agricultura registra las pérdidas de cada productor en una ficha y la enviará a la empresa para que responda. Según el ministro de Minería, el director ejecutivo mundial se comprometió a reparar a los afectados. No encontré montos ni plazos.",
+   "texto": "El Gobierno dice que la minera debe compensar a los agricultores. La empresa dice que compensará los efectos que se le puedan atribuir. Agricultura registra las pérdidas en una ficha por productor. Según el ministro de Minería, unos 100 agricultores y 1.000 hectáreas estaban sin poder regar. No encontré montos ni plazos de pago.",
    "fecha": "2026-12-25",
    "fuentes": [
+    [
+     "Meganoticias: compensación a agricultores",
+     "https://www.meganoticias.cl/nacional/539469-contaminacion-rio-mapocho-apertura-bocatoma-compensacion-a-agricultores-afectados-video-25-12-2026.html"
+    ],
+    [
+     "Anglo American: comunicado del 24 de diciembre",
+     "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-24"
+    ],
     [
      "Portal Agro Chile: reabre el canal Mallarauco",
      "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
@@ -156,9 +176,9 @@
    ]
   },
   "informacion": {
-   "estado": "mejora",
-   "titular": "Hay un reporte oficial diario",
-   "texto": "El Gobierno publica cada día el estado del agua, y la Dirección General de Aguas suma 14 campañas de muestreo públicas. No encontré publicados resultados de suelos ni de sedimentos.",
+   "estado": "espera",
+   "titular": "Hay reporte diario, pero los laboratorios difieren",
+   "texto": "El Gobierno publica cada día el estado del agua, y la DGA suma 14 campañas de muestreo públicas. En el río Maipo, la DGA advirtió que dos laboratorios difieren cerca de 700 % en el cobre medido en un mismo punto. No encontré publicados resultados de suelos ni de sedimentos.",
    "fecha": "2026-12-25",
    "fuentes": [
     [
@@ -168,6 +188,10 @@
     [
      "Portal Agro Chile: reabre el canal Mallarauco",
      "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+    ],
+    [
+     "T13: la DGA responde por el río Maipo",
+     "https://www.t13.cl/noticia/nacional/dga-responde-estudios-por-contaminacion-del-rio-maipo-advierte-diferencias-hast-25-12-2026"
     ]
    ]
   }
@@ -221,8 +245,46 @@
  "dias": [
   {
    "fecha": "2026-12-25",
-   "titular": "El Gobierno da por detenido el derrame y empieza la cuenta de los daños",
+   "titular": "El Gobierno ordena abrir todas las tomas de riego del Mapocho",
    "puntos": [
+    {
+     "tema": "alimentos",
+     "texto": "En la noche, Salud ordenó abrir las tomas de riego que seguían cerradas. Si hay otro derrame, la medida se revisará, dijo el ministro de Minería. No se pueden vender lechugas regadas con agua del Mapocho: 36 productores deben eliminar 18 hectáreas.",
+     "fuentes": [
+      [
+       "BioBioChile: reabren las tomas, siguen las lechugas",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/mas-y-responsabilidad-de-anglo-american-vamos-a-exigirle-reparacion-hasta-las-ultimas-consecuencias.shtml"
+      ],
+      [
+       "El Mostrador: abren todas las tomas cerradas",
+       "https://www.elmostrador.cl/noticias/2026/12/25/gobierno-tomo-la-decision-de-abrir-todas-las-bocatomas-del-mapocho-que-permanecian-cerradas/"
+      ],
+      [
+       "Radio U. de Chile: 36 productores de lechuga",
+       "https://radio.uchile.cl/2026/12/25/agricultura-identifica-a-36-productores-que-deberan-eliminar-18-hectareas-de-lechugas-tras-derrame-en-el-mapocho/"
+      ]
+     ]
+    },
+    {
+     "tema": "penal",
+     "texto": "Se conoció la querella del Gobierno por Ley de Seguridad del Estado contra dos ejecutivos de la mina. También pide investigar el rol de la directora ejecutiva interina en Chile, que no está entre los querellados. Es una acusación que debe probarse.",
+     "fuentes": [
+      [
+       "La Tercera: la querella del Gobierno",
+       "https://www.latercera.com/nacional/noticia/gobierno-ingresa-querella-por-lse-contra-anglo-american-y-acusa-a-la-minera-de-envenenar-las-aguas-del-rio-mapocho/"
+      ]
+     ]
+    },
+    {
+     "tema": "informacion",
+     "texto": "La DGA respondió a dos estudios que hallaron cobre y manganeso sobre la norma de riego en el río Maipo. Lo reconoce, pero dice que son niveles ya vistos antes y que los estudios no prueban que vengan del derrame.",
+     "fuentes": [
+      [
+       "T13: la DGA responde por el río Maipo",
+       "https://www.t13.cl/noticia/nacional/dga-responde-estudios-por-contaminacion-del-rio-maipo-advierte-diferencias-hast-25-12-2026"
+      ]
+     ]
+    },
     {
      "tema": "faena",
      "texto": "El ministro de Minería dijo que la mina dejó de verter hacia el Mapocho. El Gobierno pedirá al tribunal 30 días más de paralización.",
@@ -234,16 +296,6 @@
       [
        "Redimin: piden 30 días más y ayuda de la ONU",
        "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
-      ]
-     ]
-    },
-    {
-     "tema": "alimentos",
-     "texto": "Agricultura identificó a los primeros 36 productores que deben eliminar lechugas: 18 hectáreas en total.",
-     "fuentes": [
-      [
-       "Radio U. de Chile: 36 productores de lechuga",
-       "https://radio.uchile.cl/2026/12/25/agricultura-identifica-a-36-productores-que-deberan-eliminar-18-hectareas-de-lechugas-tras-derrame-en-el-mapocho/"
       ]
      ]
     },
@@ -346,6 +398,40 @@
       [
        "Radio Paulina: la comisión investigadora",
        "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
+      ]
+     ]
+    },
+    {
+     "tema": "reparacion",
+     "texto": "Tres integrantes del Segundo Tribunal Ambiental visitaron la mina para reunir información antes de decidir sobre las medidas urgentes que pidió el CDE.",
+     "fuentes": [
+      [
+       "Nuevo Poder: el tribunal inspecciona la mina",
+       "https://www.nuevopoder.cl/anglo-american-rechaza-medidas-del-cde-y-tribunal-ambiental-inspecciona-los-bronces/"
+      ],
+      [
+       "CNN Chile: la respuesta de la empresa al CDE",
+       "https://www.cnnchile.com/pais/anglo-american-responde-a-acusaciones-del-cde-por-emergencia-en-el-rio-mapocho-rechazo-la-existencia-de-culpa-o-dolo-en-los-cargos-en-su-contra/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "titular": "La empresa responde a la demanda del Estado",
+   "puntos": [
+    {
+     "tema": "reparacion",
+     "texto": "Anglo American pidió al Segundo Tribunal Ambiental rechazar las medidas urgentes del CDE. Dice que chocan con las órdenes de la SMA y de Sernageomin, y niega haber actuado con culpa o intención.",
+     "fuentes": [
+      [
+       "CNN Chile: la respuesta de la empresa al CDE",
+       "https://www.cnnchile.com/pais/anglo-american-responde-a-acusaciones-del-cde-por-emergencia-en-el-rio-mapocho-rechazo-la-existencia-de-culpa-o-dolo-en-los-cargos-en-su-contra/"
+      ],
+      [
+       "Nuevo Poder: el tribunal inspecciona la mina",
+       "https://www.nuevopoder.cl/anglo-american-rechaza-medidas-del-cde-y-tribunal-ambiental-inspecciona-los-bronces/"
       ]
      ]
     }
@@ -468,7 +554,7 @@
    "fecha": "2026-12-28",
    "cuando": "28 de diciembre",
    "titulo": "Primera sesión de la comisión investigadora",
-   "texto": "Citó a cinco ministros y visitará la mina y los campos afectados.",
+   "texto": "En Santiago, a las 13:00 y a las 16:00. Citó a cinco ministros y al gobernador, y propuso visitar la mina y los campos afectados.",
    "tipo": "fijada",
    "estado": "pendiente",
    "nota": "",
@@ -476,6 +562,10 @@
     [
      "Radio Paulina: la comisión investigadora",
      "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
+    ],
+    [
+     "Cámara de Diputados: primeros invitados",
+     "https://www.camara.cl/cms/2026/12/24/los-bronces-se-constituyo-comision-investigadora-y-definio-primeros-invitados/"
     ]
    ]
   },
@@ -566,12 +656,16 @@
    "titulo": "Reabren más canales de riego",
    "texto": "De a uno, tras cuatro días seguidos con metales bajo la norma de riego.",
    "tipo": "estimada",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "cambio",
+   "nota": "Llegó antes de lo estimado y no fue de a una: el 25 de diciembre Salud ordenó abrir todas las tomas que seguían cerradas. Si hay otro derrame, la medida se revisa.",
    "fuentes": [
     [
      "Portal Agro Chile: reabre el canal Mallarauco",
      "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+    ],
+    [
+     "BioBioChile: reabren las tomas, siguen las lechugas",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/mas-y-responsabilidad-de-anglo-american-vamos-a-exigirle-reparacion-hasta-las-ultimas-consecuencias.shtml"
     ]
    ]
   },
