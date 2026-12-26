@@ -1,0 +1,696 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-25T23:30:00-03:00",
+ "resumen": "Según el Gobierno, la mina ya no vierte al río y el manganeso bajó 98 % desde su máximo. El agua de la llave sigue siendo segura. Lo más delicado ahora son las lechugas con cobre, los canales cerrados y el deshielo de enero, que puede traer otro derrame.",
+ "temas": {
+  "agua": {
+   "estado": "mejora",
+   "titular": "Agua segura en la llave, plantas aún detenidas",
+   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El manganeso en la toma bajó a 0,601 mg por litro el 25 en la noche, y para reabrir debe mantenerse bajo 0,6.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Portal Red Salud: qué dice el Ministerio",
+     "https://portalredsalud.cl/2026/12/25/lechugas-regadas-agua-mapocho-minsal/"
+    ],
+    [
+     "Gobierno: Reporte Mapocho",
+     "https://www.gob.cl/reportemapocho/"
+    ],
+    [
+     "CNN Chile: cuándo pueden volver las plantas",
+     "https://www.cnnchile.com/pais/emergencia-rio-mapocho-aguas-andinas-mantendra-detenidas-seis-plantas-hasta-validar-calidad-del-agua/"
+    ]
+   ]
+  },
+  "alimentos": {
+   "estado": "alerta",
+   "titular": "Se eliminan 18 hectáreas de lechugas",
+   "texto": "Una muestra de lechuga tuvo más cobre del permitido. Por eso 36 agricultores deben eliminar las que regaron por surcos con agua del Mapocho. La medida no incluye otras hortalizas. De 19 tomas de riego cerradas reabrió una, la del canal Mallarauco.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Portal Agro Chile: reabre el canal Mallarauco",
+     "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+    ],
+    [
+     "Radio U. de Chile: 36 productores de lechuga",
+     "https://radio.uchile.cl/2026/12/25/agricultura-identifica-a-36-productores-que-deberan-eliminar-18-hectareas-de-lechugas-tras-derrame-en-el-mapocho/"
+    ]
+   ]
+  },
+  "rio": {
+   "estado": "alerta",
+   "titular": "El agua mejora, el daño de fondo no se conoce",
+   "texto": "El manganeso bajó 98 % desde el máximo del 19. Un experto de la UC advierte que recuperar el ecosistema puede tardar años y que volver al estado anterior no está garantizado. Veterinarios de la U. de Chile ven riesgo para peces, aves y ganado.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Euronews: un mes de derrames",
+     "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+    ],
+    [
+     "El Mostrador: por qué puede tardar años",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/25/derrames-de-los-bronces-por-que-la-recuperacion-del-rio-mapocho-podria-tardar-anos"
+    ],
+    [
+     "BioBioChile: advertencia sobre la fauna",
+     "https://biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/crisis-del-rio-mapocho-advierten-riesgo-de-mortandad-masiva-de-peces-y-malformaciones-en-aves.shtml"
+    ]
+   ]
+  },
+  "salud": {
+   "estado": "mejora",
+   "titular": "Sin personas intoxicadas registradas",
+   "texto": "Salud pide no bañarse en el río ni usar su agua para beber, cocinar, preparar mamaderas o lavar alimentos.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Portal Agro Chile: reabre el canal Mallarauco",
+     "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+    ],
+    [
+     "Portal Red Salud: qué dice el Ministerio",
+     "https://portalredsalud.cl/2026/12/25/lechugas-regadas-agua-mapocho-minsal/"
+    ]
+   ]
+  },
+  "faena": {
+   "estado": "alerta",
+   "titular": "Descarga detenida, riesgo abierto",
+   "texto": "El ministro de Minería dijo el 25 que la mina dejó de verter al río. Quedan escurrimientos menores desde las piscinas de emergencia. La empresa cumplió 4 de 16 exigencias y el máximo de deshielo se espera entre el 10 y el 15 de enero.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Euronews: un mes de derrames",
+     "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+    ],
+    [
+     "Redimin: piden 30 días más y ayuda de la ONU",
+     "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+    ],
+    [
+     "La Tercera: el máximo de deshielo",
+     "https://www.latercera.com/nacional/noticia/emergencia-en-los-bronces-tranque-perez-caldera-dejara-de-recibir-liquidos-y-gobierno-alerta-por-peak-de-deshielos-a-mediados-de-enero/"
+    ]
+   ]
+  },
+  "penal": {
+   "estado": "espera",
+   "titular": "Querellas presentadas, nadie formalizado",
+   "texto": "El Consejo de Defensa del Estado se querelló contra el gerente general y la gerenta de Medio Ambiente de la mina. El 24, el Gobierno anunció otra querella, por Ley de Seguridad del Estado. El director ejecutivo mundial declaró como imputado. No encontré a nadie formalizado, y todos se presumen inocentes.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Euronews: un mes de derrames",
+     "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+    ],
+    [
+     "CIPER, columna de opinión: resumen de acciones del Estado",
+     "https://ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica"
+    ]
+   ]
+  },
+  "reparacion": {
+   "estado": "espera",
+   "titular": "El Estado pide que la empresa repare el río",
+   "texto": "La demanda del CDE está en el Segundo Tribunal Ambiental y pide reparar, compensar lo irrecuperable y cambiar la infraestructura que falló. Aparte, la empresa tiene hasta el 20 de enero para responder los tres cargos de la SMA.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Diario Constitucional: la demanda del CDE",
+     "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por"
+    ],
+    [
+     "Diario Constitucional: cronología",
+     "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
+    ]
+   ]
+  },
+  "autoridades": {
+   "estado": "espera",
+   "titular": "Una comisión revisará qué hizo el Gobierno",
+   "texto": "Trece diputados tienen 60 días para establecer si el Gobierno previno, fiscalizó y reaccionó a tiempo. La primera sesión es el lunes 28. El INDH pidió información a ocho organismos.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Radio Paulina: la comisión investigadora",
+     "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
+    ],
+    [
+     "BioBioChile: INDH oficia a ocho organismos",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/indh-oficia-a-8-organismos-tras-derrame-de-los-bronces-piden-certezas-en-agua-alimentos-y-salud.shtml"
+    ]
+   ]
+  },
+  "plata": {
+   "estado": "espera",
+   "titular": "Se cuentan las pérdidas, sin fecha de pago",
+   "texto": "Agricultura registra las pérdidas de cada productor en una ficha y la enviará a la empresa para que responda. Según el ministro de Minería, el director ejecutivo mundial se comprometió a reparar a los afectados. No encontré montos ni plazos.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Portal Agro Chile: reabre el canal Mallarauco",
+     "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+    ]
+   ]
+  },
+  "informacion": {
+   "estado": "mejora",
+   "titular": "Hay un reporte oficial diario",
+   "texto": "El Gobierno publica cada día el estado del agua, y la Dirección General de Aguas suma 14 campañas de muestreo públicas. No encontré publicados resultados de suelos ni de sedimentos.",
+   "fecha": "2026-12-25",
+   "fuentes": [
+    [
+     "Gobierno: Reporte Mapocho",
+     "https://www.gob.cl/reportemapocho/"
+    ],
+    [
+     "Portal Agro Chile: reabre el canal Mallarauco",
+     "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+    ]
+   ]
+  }
+ },
+ "medidor": {
+  "titulo": "Manganeso en la toma San Enrique",
+  "unidad": "mg/L",
+  "limites": [
+   [
+    "Para captar agua potable",
+    0.6
+   ],
+   [
+    "Máximo para riego",
+    0.2
+   ]
+  ],
+  "puntos": [
+   {
+    "fecha": "2026-12-14",
+    "valor": 8.28
+   },
+   {
+    "fecha": "2026-12-19",
+    "valor": 47.7
+   },
+   {
+    "fecha": "2026-12-24",
+    "valor": 0.95
+   },
+   {
+    "fecha": "2026-12-25",
+    "valor": 0.601
+   }
+  ],
+  "fuentes": [
+   [
+    "Gobierno: Reporte Mapocho",
+    "https://www.gob.cl/reportemapocho/"
+   ],
+   [
+    "CNN Chile: cuándo pueden volver las plantas",
+    "https://www.cnnchile.com/pais/emergencia-rio-mapocho-aguas-andinas-mantendra-detenidas-seis-plantas-hasta-validar-calidad-del-agua/"
+   ],
+   [
+    "Diario Constitucional: cronología",
+    "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
+   ]
+  ]
+ },
+ "dias": [
+  {
+   "fecha": "2026-12-25",
+   "titular": "El Gobierno da por detenido el derrame y empieza la cuenta de los daños",
+   "puntos": [
+    {
+     "tema": "faena",
+     "texto": "El ministro de Minería dijo que la mina dejó de verter hacia el Mapocho. El Gobierno pedirá al tribunal 30 días más de paralización.",
+     "fuentes": [
+      [
+       "Euronews: un mes de derrames",
+       "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+      ],
+      [
+       "Redimin: piden 30 días más y ayuda de la ONU",
+       "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+      ]
+     ]
+    },
+    {
+     "tema": "alimentos",
+     "texto": "Agricultura identificó a los primeros 36 productores que deben eliminar lechugas: 18 hectáreas en total.",
+     "fuentes": [
+      [
+       "Radio U. de Chile: 36 productores de lechuga",
+       "https://radio.uchile.cl/2026/12/25/agricultura-identifica-a-36-productores-que-deberan-eliminar-18-hectareas-de-lechugas-tras-derrame-en-el-mapocho/"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "El Ministerio de Obras Públicas estudia una idea de la U. de Chile: sumar agua del Maipo por el Canal San Carlos y usar una laguna para que decanten los metales.",
+     "fuentes": [
+      [
+       "BioBioChile: la propuesta de la U. de Chile",
+       "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-suma-al-mundo-academico-al-combate-de-la-emergencia-por-el-derrame-de-los-bronces.shtml"
+      ]
+     ]
+    },
+    {
+     "tema": "autoridades",
+     "texto": "El INDH pidió a ocho organismos sus medidas sobre agua, alimentos y salud.",
+     "fuentes": [
+      [
+       "BioBioChile: INDH oficia a ocho organismos",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/indh-oficia-a-8-organismos-tras-derrame-de-los-bronces-piden-certezas-en-agua-alimentos-y-salud.shtml"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "titular": "El problema llega a los alimentos y reabre el primer canal",
+   "puntos": [
+    {
+     "tema": "alimentos",
+     "texto": "Salud pidió no vender lechugas regadas por surcos con agua del Mapocho, tras una muestra con cobre alto.",
+     "fuentes": [
+      [
+       "El Clarín: Salud pide no vender esas lechugas",
+       "https://www.elclarin.cl/2026/12/24/la-crisis-del-mapocho-alcanza-a-los-alimentos-gobierno-ordena-eliminar-cultivos-de-lechugas-ante-hallazgo-de-cobre/"
+      ]
+     ]
+    },
+    {
+     "tema": "alimentos",
+     "texto": "Reabrió la toma del canal Mallarauco, después de cuatro días seguidos bajo la norma de riego.",
+     "fuentes": [
+      [
+       "Portal Agro Chile: reabre el canal Mallarauco",
+       "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+      ]
+     ]
+    },
+    {
+     "tema": "penal",
+     "texto": "El Gobierno anunció una querella por Ley de Seguridad del Estado contra los mismos dos ejecutivos.",
+     "fuentes": [
+      [
+       "CIPER, columna de opinión: resumen de acciones del Estado",
+       "https://ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "La ministra de Medio Ambiente se reunió con la ONU para evaluar ayuda en monitoreo y restauración. No hay calendario ni presupuesto.",
+     "fuentes": [
+      [
+       "Redimin: piden 30 días más y ayuda de la ONU",
+       "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "titular": "Cierran la mina y declara el jefe mundial de la empresa",
+   "puntos": [
+    {
+     "tema": "faena",
+     "texto": "Sernageomin ordenó la clausura provisional porque no se cumplieron cuatro exigencias de seguridad.",
+     "fuentes": [
+      [
+       "Duplos: la clausura provisional",
+       "https://duplos.cl/actualidad/los-bronces-clausura-provisional-sernageomin-anglo-american-exigencias-incumplidas/297368/2026/12/23/"
+      ]
+     ]
+    },
+    {
+     "tema": "penal",
+     "texto": "Duncan Wanblad, director ejecutivo de Anglo American, pidió perdón y declaró como imputado ante la Fiscalía. Eso no significa que sea culpable.",
+     "fuentes": [
+      [
+       "Euronews: un mes de derrames",
+       "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+      ]
+     ]
+    },
+    {
+     "tema": "autoridades",
+     "texto": "La Cámara formó la comisión que investigará la actuación del Gobierno.",
+     "fuentes": [
+      [
+       "Radio Paulina: la comisión investigadora",
+       "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "titular": "El Estado va a la justicia",
+   "puntos": [
+    {
+     "tema": "penal",
+     "texto": "El Consejo de Defensa del Estado presentó una querella contra dos ejecutivos de la mina.",
+     "fuentes": [
+      [
+       "CIPER, columna de opinión: resumen de acciones del Estado",
+       "https://ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "El Gobierno reconoció que la emergencia no estaba contenida y advirtió del deshielo de enero.",
+     "fuentes": [
+      [
+       "La Tercera: el máximo de deshielo",
+       "https://www.latercera.com/nacional/noticia/emergencia-en-los-bronces-tranque-perez-caldera-dejara-de-recibir-liquidos-y-gobierno-alerta-por-peak-de-deshielos-a-mediados-de-enero/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "titular": "El derrame más ácido",
+   "puntos": [
+    {
+     "tema": "rio",
+     "texto": "El manganeso llegó a 47,7 mg por litro en San Enrique, unas 354 veces el nivel previo.",
+     "fuentes": [
+      [
+       "Diario Constitucional: cronología",
+       "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
+      ]
+     ]
+    },
+    {
+     "tema": "alimentos",
+     "texto": "Se cerraron 19 tomas de riego.",
+     "fuentes": [
+      [
+       "Diario Constitucional: cronología",
+       "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "El Segundo Tribunal Ambiental autorizó detener la mina por 10 días.",
+     "fuentes": [
+      [
+       "Segundo Tribunal Ambiental: paralización",
+       "https://tribunalambiental.cl/por-10-dias-corridos-tribunal-autorizo-paralizacion-de-faenas-de-los-bronces/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "titular": "La SMA formula tres cargos",
+   "puntos": [
+    {
+     "tema": "reparacion",
+     "texto": "Uno es gravísimo, uno grave y uno leve. La empresa arriesga una multa, la clausura o perder su permiso ambiental.",
+     "fuentes": [
+      [
+       "Cooperativa: los tres cargos de la SMA",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/los-bronces-sma-formulo-tres-cargos-contra-anglo-american-y-lleva-el/2026-12-17/140453.html"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hitos": [
+  {
+   "id": "sma-pide",
+   "fecha": "2026-12-26",
+   "cuando": "26 de diciembre",
+   "titulo": "La SMA pide 30 días más",
+   "texto": "El Segundo Tribunal Ambiental decide si extiende la paralización.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Redimin: piden 30 días más y ayuda de la ONU",
+     "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+    ]
+   ]
+  },
+  {
+   "id": "vence-paro",
+   "fecha": "2026-12-28",
+   "cuando": "28 de diciembre",
+   "titulo": "Vence la paralización de 10 días",
+   "texto": "La clausura de Sernageomin sigue por su cuenta. Algunos medios dan el 29 como fecha.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Redimin: piden 30 días más y ayuda de la ONU",
+     "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+    ]
+   ]
+  },
+  {
+   "id": "comision",
+   "fecha": "2026-12-28",
+   "cuando": "28 de diciembre",
+   "titulo": "Primera sesión de la comisión investigadora",
+   "texto": "Citó a cinco ministros y visitará la mina y los campos afectados.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Radio Paulina: la comisión investigadora",
+     "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
+    ]
+   ]
+  },
+  {
+   "id": "deshielo",
+   "fecha": "2027-01-10",
+   "cuando": "10 al 15 de enero",
+   "titulo": "Máximo previsto del deshielo",
+   "texto": "La prueba más dura para las piscinas y las bombas. Es cuando más probable sería otro derrame.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "La Tercera: el máximo de deshielo",
+     "https://www.latercera.com/nacional/noticia/emergencia-en-los-bronces-tranque-perez-caldera-dejara-de-recibir-liquidos-y-gobierno-alerta-por-peak-de-deshielos-a-mediados-de-enero/"
+    ]
+   ]
+  },
+  {
+   "id": "clausura",
+   "fecha": "2027-01-15",
+   "cuando": "Mediados de enero",
+   "titulo": "Terminan los 15 días hábiles de suspensión",
+   "texto": "La empresa dice que no volverá a operar mientras haya riesgo de descargas.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Portal Innova: 15 días hábiles de suspensión",
+     "https://portalinnova.cl/suspension-los-bronces-15-dias-habiles/"
+    ]
+   ]
+  },
+  {
+   "id": "piscina",
+   "fecha": "2027-01-18",
+   "cuando": "18 de enero",
+   "titulo": "Proyecto para mover la piscina de ácido",
+   "texto": "La empresa debe entregar a Sernageomin el proyecto definitivo.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Duplos: qué exige Sernageomin y cuándo",
+     "https://duplos.cl/actualidad/nacional/los-bronces-anglo-american-plazo-22-diciembre-sernageomin-medidas-mapocho/296454/2026/12/21/"
+    ]
+   ]
+  },
+  {
+   "id": "descargos",
+   "fecha": "2027-01-20",
+   "cuando": "20 de enero",
+   "titulo": "La empresa responde a la SMA",
+   "texto": "Vence el plazo para contestar los tres cargos.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Diario Constitucional: cronología",
+     "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
+    ]
+   ]
+  },
+  {
+   "id": "plantas",
+   "fecha": "2027-01-24",
+   "cuando": "Durante enero",
+   "titulo": "Vuelven las plantas de agua potable",
+   "texto": "Solo si el manganeso se mantiene bajo 0,6. Otro derrame empieza la cuenta de nuevo.",
+   "tipo": "estimada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "CNN Chile: cuándo pueden volver las plantas",
+     "https://www.cnnchile.com/pais/emergencia-rio-mapocho-aguas-andinas-mantendra-detenidas-seis-plantas-hasta-validar-calidad-del-agua/"
+    ]
+   ]
+  },
+  {
+   "id": "canales",
+   "fecha": "2027-01-24",
+   "cuando": "Durante enero",
+   "titulo": "Reabren más canales de riego",
+   "texto": "De a uno, tras cuatro días seguidos con metales bajo la norma de riego.",
+   "tipo": "estimada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Portal Agro Chile: reabre el canal Mallarauco",
+     "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"
+    ]
+   ]
+  },
+  {
+   "id": "fin-deshielo",
+   "fecha": "2027-01-31",
+   "cuando": "Fines de enero",
+   "titulo": "Termina el deshielo",
+   "texto": "También vence el plazo para cumplir las exigencias de seguridad que faltan.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "La Tercera: el máximo de deshielo",
+     "https://www.latercera.com/nacional/noticia/emergencia-en-los-bronces-tranque-perez-caldera-dejara-de-recibir-liquidos-y-gobierno-alerta-por-peak-de-deshielos-a-mediados-de-enero/"
+    ],
+    [
+     "Euronews: un mes de derrames",
+     "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+    ]
+   ]
+  },
+  {
+   "id": "informe",
+   "fecha": "2027-02-21",
+   "cuando": "Hacia el 21 de febrero",
+   "titulo": "Informe de la comisión investigadora",
+   "texto": "Son 60 días desde que se formó. Sus conclusiones pueden enviarse a la Fiscalía.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Radio Paulina: la comisión investigadora",
+     "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
+    ]
+   ]
+  },
+  {
+   "id": "suelos",
+   "fecha": "2027-02-23",
+   "cuando": "Durante febrero",
+   "titulo": "Primeros resultados de suelos, pozos y verduras",
+   "texto": "Deberían estar publicados, con lugar, fecha y método. En Zambia el estudio completo tardó diez meses.",
+   "tipo": "estimada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": []
+  },
+  {
+   "id": "pagos",
+   "fecha": "2027-03-25",
+   "cuando": "Hacia fines de marzo",
+   "titulo": "Primeras compensaciones a agricultores",
+   "texto": "Es lo que habría que exigir. En otros casos los primeros pagos no cubrieron las pérdidas.",
+   "tipo": "estimada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": []
+  },
+  {
+   "id": "lluvias",
+   "fecha": "2027-06-25",
+   "cuando": "Junio a agosto",
+   "titulo": "Las crecidas de invierno remueven el fondo",
+   "texto": "Si quedaron metales en el barro del río, una crecida puede volver a levantarlos. Conviene medir antes y después.",
+   "tipo": "estimada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": []
+  },
+  {
+   "id": "sancion",
+   "fecha": "2027-12-25",
+   "cuando": "Fines de 2027",
+   "titulo": "Sanción de la SMA y avance de la demanda",
+   "texto": "La empresa puede reclamar ante el Tribunal Ambiental, y eso alarga el cierre.",
+   "tipo": "estimada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": []
+  },
+  {
+   "id": "segundo-deshielo",
+   "fecha": "2027-11-25",
+   "cuando": "Noviembre de 2027",
+   "titulo": "El segundo deshielo",
+   "texto": "El examen final de las obras: mismo cerro, misma nieve, y ojalá otra infraestructura.",
+   "tipo": "estimada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": []
+  },
+  {
+   "id": "juicios",
+   "fecha": "2031-12-25",
+   "cuando": "2028 a 2031",
+   "titulo": "Juicios, acuerdos y reparación",
+   "texto": "En Brumadinho el acuerdo llegó a los dos años; en Mariana, a los nueve. Quien quiera pedir indemnización tiene cinco años desde que el daño es evidente.",
+   "tipo": "estimada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Ley 19.300, Bases del Medio Ambiente",
+     "https://www.bcn.cl/leychile/navegar?idNorma=30667"
+    ]
+   ]
+  }
+ ],
+ "aprendido": [
+  {
+   "fecha": "2026-12-25",
+   "texto": "El agua del río puede mejorar en días, pero los alimentos dan la alarma después: la lechuga con cobre apareció cinco días más tarde que el derrame más ácido."
+  },
+  {
+   "fecha": "2026-12-25",
+   "texto": "Hay dos paralizaciones distintas, la del tribunal y la de Sernageomin. Que venza una no significa que la mina vuelva a operar."
+  }
+ ]
+}
