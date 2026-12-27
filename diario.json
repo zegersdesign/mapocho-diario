@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T11:23:56-03:00",
+ "actualizado": "2026-12-27T13:22:25-03:00",
  "resumen": "El manganeso del río bajó a 0,470 mg por litro y el Gobierno dice que un racionamiento es ahora mucho menos probable. El agua de la llave es segura y no hubo nuevas descargas. La mina seguirá detenida al menos hasta el 15 de enero. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -391,15 +391,15 @@
     },
     {
      "tema": "informacion",
-     "texto": "Para este domingo se anunciaron marchas en Santiago por el río Mapocho, entre ellas una en bicicleta desde Plaza Baquedano y una marcha poética desde el Museo de Bellas Artes.",
+     "texto": "Muchas personas, de todas las edades, marcharon en Santiago por el río Mapocho. Partieron en Plaza Baquedano y siguieron por la avenida Santa María. Según Meganoticias, fue pacífica. Pedían cerrar la mina en forma indefinida y que la empresa responda por el derrame. Carabineros informó desvíos de tránsito.",
      "fuentes": [
       [
-       "El Mostrador: marcha poética",
-       "https://www.elmostrador.cl/cultura/cultivate/2026/12/27/marchando-por-el-mapocho"
+       "Meganoticias: la marcha por Santa María",
+       "https://www.meganoticias.cl/nacional/539568-masiva-manifestacion-por-avenida-santa-maria-derrame-minero-rio-mapocho-27-12-2026.html"
       ],
       [
-       "Radio Insular: convocatorias",
-       "https://www.insularfm.cl/convocan-a-marchas-ciudadanas-en-defensa-del-rio-mapocho/"
+       "La Tercera: los desvíos de tránsito",
+       "https://www.latercera.com/nacional/noticia/manifestaciones-por-la-contaminacion-del-rio-mapocho-provocan-desvios-de-transito/"
       ]
      ]
     }
