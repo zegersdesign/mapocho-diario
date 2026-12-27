@@ -1,14 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T09:37:10-03:00",
- "resumen": "La mina seguirá detenida al menos hasta el 15 de enero, por decisión del Segundo Tribunal Ambiental. La empresa y el Gobierno acordaron un equipo para definir pagos a los afectados, todavía sin montos ni fechas. Según el Gobierno, no hay nuevas descargas y el agua de la llave es segura. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
+ "actualizado": "2026-12-27T11:22:49-03:00",
+ "resumen": "El manganeso del río bajó a 0,470 mg por litro y el Gobierno dice que un racionamiento es ahora mucho menos probable. El agua de la llave es segura y no hubo nuevas descargas. La mina seguirá detenida al menos hasta el 15 de enero. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
  "temas": {
   "agua": {
    "estado": "mejora",
    "titular": "Agua segura en la llave, plantas aún detenidas",
-   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 26 a las 7:00, el manganeso en la toma San Enrique bajó a 0,601 mg por litro. El 25 había 0,693. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
+   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 27 a las 7:00, el manganeso en la toma San Enrique bajó a 0,470 mg por litro. El 26 había 0,601. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
    "fecha": "2026-12-27",
    "fuentes": [
+    [
+     "Diario Financiero: la vocería del 27",
+     "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+    ],
     [
      "Portal Red Salud: qué dice el Ministerio",
      "https://portalredsalud.cl/2026/12/25/lechugas-regadas-agua-mapocho-minsal/"
@@ -273,6 +277,10 @@
    {
     "fecha": "2026-12-26",
     "valor": 0.601
+   },
+   {
+    "fecha": "2026-12-27",
+    "valor": 0.47
    }
   ],
   "fuentes": [
@@ -299,10 +307,82 @@
    [
     "Radio Interamericana: la medición de las 7:00",
     "https://radiointeramericana.cl/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/"
+   ],
+   [
+    "Diario Financiero: la vocería del 27",
+    "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
    ]
   ]
  },
  "dias": [
+  {
+   "fecha": "2026-12-27",
+   "titular": "El manganeso del río baja a 0,470 y el Gobierno ve menos riesgo de racionamiento",
+   "puntos": [
+    {
+     "tema": "agua",
+     "texto": "A las 7:00, el manganeso en la toma San Enrique estaba en 0,470 mg por litro. El sábado había 0,601. Para volver a captar agua del río debe mantenerse bajo 0,6. El ministro de Minería dijo que un racionamiento es ahora mucho menos probable. El agua de la llave es segura.",
+     "fuentes": [
+      [
+       "Gobierno: Reporte Mapocho",
+       "https://www.gob.cl/reportemapocho/"
+      ],
+      [
+       "Diario Financiero: la vocería del 27",
+       "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+      ],
+      [
+       "Canal 9: agua segura y sin nuevas descargas",
+       "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "El Gobierno dijo que no hubo nuevas descargas en las últimas 24 horas. Contó que resultó la prueba para sacar líquido del tranque Pérez Caldera, ocupado al 87 %. No descarta problemas si hay un deshielo fuera de lo común.",
+     "fuentes": [
+      [
+       "Diario Financiero: la vocería del 27",
+       "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+      ]
+     ]
+    },
+    {
+     "tema": "plata",
+     "texto": "El ministro de Minería pidió a Anglo American que, si va a hacer acuerdos privados con afectados, los haga ya. Los juicios y los cargos siguen por separado.",
+     "fuentes": [
+      [
+       "Diario Financiero: la vocería del 27",
+       "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+      ]
+     ]
+    },
+    {
+     "tema": "autoridades",
+     "texto": "El ministro de Minería dijo que el Gobierno deberá revisar la alianza entre Anglo American y Codelco, la minera del Estado. Aclaró que ahora lo primero es la emergencia.",
+     "fuentes": [
+      [
+       "Diario Financiero: la vocería del 27",
+       "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+      ]
+     ]
+    },
+    {
+     "tema": "informacion",
+     "texto": "Para este domingo se anunciaron marchas en Santiago por el río Mapocho, entre ellas una en bicicleta desde Plaza Baquedano y una marcha poética desde el Museo de Bellas Artes.",
+     "fuentes": [
+      [
+       "El Mostrador: marcha poética",
+       "https://www.elmostrador.cl/cultura/cultivate/2026/12/27/marchando-por-el-mapocho"
+      ],
+      [
+       "Radio Insular: convocatorias",
+       "https://www.insularfm.cl/convocan-a-marchas-ciudadanas-en-defensa-del-rio-mapocho/"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "fecha": "2026-12-26",
    "titular": "La mina seguirá detenida hasta el 15 de enero y vuelven a venderse las lechugas",
