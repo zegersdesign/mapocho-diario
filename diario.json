@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T15:22:50-03:00",
+ "actualizado": "2026-12-27T19:22:59-03:00",
  "resumen": "El manganeso del río bajó a 0,470 mg por litro y el Gobierno dice que un racionamiento es ahora mucho menos probable. El agua de la llave es segura y no hubo nuevas descargas. La mina seguirá detenida al menos hasta el 15 de enero. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -38,9 +38,13 @@
   "alimentos": {
    "estado": "mejora",
    "titular": "Se pueden vender lechugas, salvo de un predio",
-   "texto": "El 26, Salud levantó la prohibición de vender lechugas regadas con agua del Mapocho. Sigue solo para un predio de María Pinto, donde una muestra salió con cobre alto y falta repetir el examen. No se sabe si ese cobre viene del derrame. Las 19 tomas de riego están abiertas. No encontré los resultados toma por toma, ni si los 36 agricultores que debían eliminar sus lechugas todavía tienen que hacerlo.",
-   "fecha": "2026-12-26",
+   "texto": "El 26, Salud levantó la prohibición de vender lechugas regadas con agua del Mapocho, salvo las de un predio de María Pinto con cobre alto. No se sabe si ese cobre viene del derrame. Las 19 tomas de riego están abiertas. Salud comparó los metales con los de los últimos diez años, y eso no prueba que se cumpla la norma de riego. No encontré los resultados toma por toma, ni si 36 agricultores aún deben eliminar sus lechugas.",
+   "fecha": "2026-12-27",
    "fuentes": [
+    [
+     "Redimin: por qué Salud abrió el riego",
+     "https://www.redimin.cl/chomali-defiende-acotar-a-un-predio-el-veto-a-lechugas-regadas-con-agua-del-mapocho"
+    ],
     [
      "Pauta: levantan la restricción a las lechugas",
      "https://www.pauta.cl/actualidad/2026/12/26/gobierno-levanta-restriccion-para-comercializar-lechugas-regadas-con-aguas-del-mapocho-un-predio-queda-excluido.html"
@@ -354,6 +358,16 @@
      ]
     },
     {
+     "tema": "alimentos",
+     "texto": "La ministra de Salud explicó por qué se abrió el riego: el cobre y el manganeso están igual o más bajos que en los últimos diez años. Esa comparación no prueba que el agua cumpla la norma de riego. Según ella, los registros muestran que no se cumple desde hace al menos una década.",
+     "fuentes": [
+      [
+       "Redimin: por qué Salud abrió el riego",
+       "https://www.redimin.cl/chomali-defiende-acotar-a-un-predio-el-veto-a-lechugas-regadas-con-agua-del-mapocho"
+      ]
+     ]
+    },
+    {
      "tema": "faena",
      "texto": "El Gobierno dijo que no hubo nuevas descargas en 24 horas y que las piscinas de la mina están al 60 %. Resultó la prueba para sacar líquido del tranque Pérez Caldera, ocupado al 87 %. Hoy se analizaría si empieza el vaciado. No descarta problemas si hay un deshielo fuera de lo común.",
      "fuentes": [
@@ -379,17 +393,7 @@
     },
     {
      "tema": "autoridades",
-     "texto": "El ministro de Minería dijo que el Gobierno deberá revisar la alianza entre Anglo American y Codelco, la minera del Estado. Aclaró que ahora lo primero es la emergencia.",
-     "fuentes": [
-      [
-       "Diario Financiero: la vocería del 27",
-       "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
-      ]
-     ]
-    },
-    {
-     "tema": "autoridades",
-     "texto": "El Ejército instaló un puesto de mando en la mina, a pedido del Gobierno. Según 24 Horas, se montó el sábado y ya funciona. Desde ahí trabajarán juntos Sernageomin, la SMA y Salud para vigilar la emergencia.",
+     "texto": "El Ejército instaló un puesto de mando en la mina. Desde ahí trabajarán juntos Sernageomin, la SMA y Salud. Además, el ministro de Minería dijo que el Gobierno deberá revisar la alianza entre Anglo American y Codelco, la minera del Estado, pero que ahora lo primero es la emergencia.",
      "fuentes": [
       [
        "Canal 9: agua segura y sin nuevas descargas",
@@ -402,6 +406,10 @@
       [
        "BioBioChile: la vocería del 27",
        "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1.shtml"
+      ],
+      [
+       "Diario Financiero: la vocería del 27",
+       "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
       ]
      ]
     },
