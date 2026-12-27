@@ -1,13 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-26T20:36:03-03:00",
- "resumen": "Ya se pueden vender las lechugas regadas con agua del Mapocho, salvo las de un predio en María Pinto. La mina seguirá detenida al menos hasta el 15 de enero, por decisión del Segundo Tribunal Ambiental. Según el Gobierno, no hay nuevas descargas y el agua de la llave es segura. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
+ "actualizado": "2026-12-27T09:37:10-03:00",
+ "resumen": "La mina seguirá detenida al menos hasta el 15 de enero, por decisión del Segundo Tribunal Ambiental. La empresa y el Gobierno acordaron un equipo para definir pagos a los afectados, todavía sin montos ni fechas. Según el Gobierno, no hay nuevas descargas y el agua de la llave es segura. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
  "temas": {
   "agua": {
    "estado": "mejora",
    "titular": "Agua segura en la llave, plantas aún detenidas",
-   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El manganeso en la toma bajó a 0,601 mg por litro el 25 en la noche, y para reabrir debe mantenerse bajo 0,6.",
-   "fecha": "2026-12-25",
+   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 26 a las 7:00, el manganeso en la toma San Enrique bajó a 0,601 mg por litro. El 25 había 0,693. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
+   "fecha": "2026-12-27",
    "fuentes": [
     [
      "Portal Red Salud: qué dice el Ministerio",
@@ -20,6 +20,14 @@
     [
      "CNN Chile: cuándo pueden volver las plantas",
      "https://www.cnnchile.com/pais/emergencia-rio-mapocho-aguas-andinas-mantendra-detenidas-seis-plantas-hasta-validar-calidad-del-agua/"
+    ],
+    [
+     "Radio Interamericana: la medición de las 7:00",
+     "https://radiointeramericana.cl/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/"
+    ],
+    [
+     "El Mostrador: baja el manganeso, siguen las condiciones",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/26/mapocho-gobierno-levanta-restriccion-a-lechugas-y-advierte-que-los-bronces-esta-lejos-de-reabrir/"
     ]
    ]
   },
@@ -46,8 +54,8 @@
   "rio": {
    "estado": "alerta",
    "titular": "El agua mejora, el daño de fondo no se conoce",
-   "texto": "El Gobierno dice que el manganeso siguió bajando el 26, pero no encontré la cifra. Un experto de la UC advierte que recuperar el ecosistema puede tardar años. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes. Todavía no se sabe si tiene relación con el derrame.",
-   "fecha": "2026-12-26",
+   "texto": "El 26, el manganeso en San Enrique bajó a 0,601 mg por litro. Todavía es tres veces el máximo para riego. Un experto de la UC advierte que recuperar el ecosistema puede tardar años. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes. Todavía no se sabe si tiene relación con el derrame.",
+   "fecha": "2026-12-27",
    "fuentes": [
     [
      "The Clinic: balance del Gobierno",
@@ -60,6 +68,10 @@
     [
      "Radio Concierto: las líneas de la Fiscalía",
      "https://www.concierto.cl/2026/12/ciberataque-muerte-de-animales-y-derrames-las-nuevas-lineas-de-investigacion-que-complican-a-anglo-american"
+    ],
+    [
+     "El Mostrador: baja el manganeso, siguen las condiciones",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/26/mapocho-gobierno-levanta-restriccion-a-lechugas-y-advierte-que-los-bronces-esta-lejos-de-reabrir/"
     ]
    ]
   },
@@ -85,9 +97,9 @@
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Mina detenida hasta el 15 de enero, queda ácido por sacar",
-   "texto": "El tribunal alargó la paralización hasta el 15 de enero. Esa fecha es un límite, no una reapertura, y la clausura de Sernageomin corre aparte. El Gobierno dice que no hay nuevas descargas, solo pequeñas filtraciones de las piscinas. El tranque Pérez Caldera está cerca del 87 % de su capacidad, según el ministro de Minería. La empresa dice que es estable. Falta sacar el líquido ácido, y no encontré un plazo para terminar.",
-   "fecha": "2026-12-26",
+   "titular": "Mina detenida, empiezan pruebas para sacar el ácido",
+   "texto": "El tribunal alargó la paralización hasta el 15 de enero. Es un límite, no una reapertura, y la clausura de Sernageomin corre aparte. El 26 empezaron las pruebas para sacar el líquido ácido del tranque Pérez Caldera, ocupado cerca del 87 %, según el Gobierno. No hay plazo para vaciarlo. La empresa dice que es estable. El ministro de Minería dice que no hay nuevas descargas, pero que no se pueden descartar.",
+   "fecha": "2026-12-27",
    "fuentes": [
     [
      "Redimin: qué autorizó el tribunal",
@@ -104,6 +116,14 @@
     [
      "The Clinic: balance del Gobierno",
      "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho"
+    ],
+    [
+     "Redimin: empieza el bombeo de prueba",
+     "https://www.redimin.cl/los-bronces-comienzan-las-pruebas-de-bombeo-de-soluciones-acidas-en-perez-caldera"
+    ],
+    [
+     "Meganoticias: primeras pruebas en el tranque",
+     "https://www.meganoticias.cl/nacional/539528-ministro-mineria-daniel-mas-no-podemos-cerrar-la-probabilidad-de-nuevas-descargas-los-bronces-rio-mapocho-26-12-2026.html"
     ]
    ]
   },
@@ -169,10 +189,18 @@
   },
   "plata": {
    "estado": "espera",
-   "titular": "Se cuentan las pérdidas, sin fecha de pago",
-   "texto": "La Sociedad Nacional de Agricultura (SNA) calcula que 32 mil hectáreas y cerca de 5 mil agricultores dependen de esta agua. Dice que es pronto para saber cuánto se perdió y pide incluir a los pequeños productores. El Gobierno dice que la empresa se comprometió a reparar a los afectados. La empresa dice que compensará los efectos que se le puedan atribuir. No encontré montos ni plazos de pago.",
-   "fecha": "2026-12-26",
+   "titular": "Acuerdan un equipo para definir los pagos",
+   "texto": "El 26, la empresa y el ministro de Minería acordaron formar un equipo que defina cómo calcular y entregar las compensaciones. Todavía no hay montos, plazos ni requisitos. Los detalles del equipo se conocerían en los próximos días. La Sociedad Nacional de Agricultura (SNA) calcula que cerca de 5 mil agricultores dependen de esta agua, y pide incluir a los pequeños productores.",
+   "fecha": "2026-12-27",
    "fuentes": [
+    [
+     "BioBioChile: acuerdo para definir compensaciones",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/crisis-del-mapocho-anglo-american-y-gobierno-acuerdan-trabajar-en-compensaciones-para-afectados.shtml"
+    ],
+    [
+     "La Tercera: conversaciones por las compensaciones",
+     "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-inicia-conversaciones-con-el-gobierno-para-establecer-compensaciones-a-afectados-por-emergencia/"
+    ],
     [
      "BioBioChile: la SNA y las pérdidas",
      "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/sna-valora-apertura-de-bocatomas-pero-cree-que-para-algunos-agricultores-podria-ser-demasiado-tarde.shtml"
@@ -231,11 +259,19 @@
     "valor": 47.7
    },
    {
+    "fecha": "2026-12-23",
+    "valor": 0.95
+   },
+   {
     "fecha": "2026-12-24",
     "valor": 0.95
    },
    {
     "fecha": "2026-12-25",
+    "valor": 0.693
+   },
+   {
+    "fecha": "2026-12-26",
     "valor": 0.601
    }
   ],
@@ -251,6 +287,18 @@
    [
     "Diario Constitucional: cronología",
     "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
+   ],
+   [
+    "Diario Financiero: la medición del 23",
+    "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   ],
+   [
+    "Portal Innova: el manganeso del 25",
+    "https://portalinnova.cl/manganeso-mapocho-baja-reporte-25-diciembre/"
+   ],
+   [
+    "Radio Interamericana: la medición de las 7:00",
+    "https://radiointeramericana.cl/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/"
    ]
   ]
  },
@@ -296,23 +344,39 @@
      ]
     },
     {
-     "tema": "faena",
-     "texto": "Según el ministro de Minería, el tranque Pérez Caldera está cerca del 87 % y ese día se probaría cómo sacar el líquido ácido. La empresa dice que el tranque es estable, según análisis de Arcadis, la firma de ingeniería a cargo.",
+     "tema": "plata",
+     "texto": "La empresa y el ministro de Minería acordaron formar un equipo para definir cómo se pagará a los afectados. La empresa dice que será aparte de lo que la justicia decida sobre su responsabilidad. No se informaron montos, plazos ni requisitos.",
      "fuentes": [
       [
-       "Redimin: el tranque, ocupado al 87 %",
-       "https://www.redimin.cl/los-bronces-preparan-extraccion-de-soluciones-acidas-del-tranque-perez-caldera-ocupado-al-87"
+       "BioBioChile: acuerdo para definir compensaciones",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/crisis-del-mapocho-anglo-american-y-gobierno-acuerdan-trabajar-en-compensaciones-para-afectados.shtml"
       ],
       [
-       "BioBioChile: lo que dice la empresa del tranque",
-       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/anglo-american-afirma-que-tranque-perez-caldera-esta-estable-y-que-cumple-los-criterios-de-seguridad.shtml"
+       "La Tercera: conversaciones por las compensaciones",
+       "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-inicia-conversaciones-con-el-gobierno-para-establecer-compensaciones-a-afectados-por-emergencia/"
+      ],
+      [
+       "Meganoticias: la reunión por los agricultores",
+       "https://www.meganoticias.cl/nacional/539548-reunion-gobierno-anglo-american-compensaciones-agricultores-afectados-derrames-rio-mapocho-27-12-2026.html"
       ]
      ]
     },
     {
      "tema": "faena",
-     "texto": "El ministro de Minería dijo que lo más fuerte del deshielo en la zona de la mina ya habría pasado, según la Dirección Meteorológica. Antes se esperaba para mediados de enero. Aún puede haber alzas con el calor.",
+     "texto": "Empezaron las pruebas para sacar el líquido ácido del tranque Pérez Caldera, ocupado cerca del 87 %, según el Gobierno. No hay fecha para vaciarlo. La empresa dice que es estable. El ministro de Minería dijo que lo más fuerte del deshielo ya habría pasado, aunque no descarta nuevas descargas.",
      "fuentes": [
+      [
+       "Redimin: empieza el bombeo de prueba",
+       "https://www.redimin.cl/los-bronces-comienzan-las-pruebas-de-bombeo-de-soluciones-acidas-en-perez-caldera"
+      ],
+      [
+       "Meganoticias: primeras pruebas en el tranque",
+       "https://www.meganoticias.cl/nacional/539528-ministro-mineria-daniel-mas-no-podemos-cerrar-la-probabilidad-de-nuevas-descargas-los-bronces-rio-mapocho-26-12-2026.html"
+      ],
+      [
+       "BioBioChile: lo que dice la empresa del tranque",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/anglo-american-afirma-que-tranque-perez-caldera-esta-estable-y-que-cumple-los-criterios-de-seguridad.shtml"
+      ],
       [
        "The Clinic: balance del Gobierno",
        "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho"
@@ -335,11 +399,19 @@
     },
     {
      "tema": "autoridades",
-     "texto": "El expresidente Gabriel Boric llamó al Presidente Kast para ofrecer ayuda. Junto a diez exministros propuso evaluar un estado de catástrofe y crear un fondo de compensación. La nota no trae la respuesta del Gobierno.",
+     "texto": "El expresidente Gabriel Boric llamó al Presidente Kast para ofrecer ayuda y, con diez exministros, propuso medidas como un fondo de compensación. El Gobierno respondió que varias ya están en marcha y criticó la fiscalización del gobierno de Boric.",
      "fuentes": [
       [
        "BioBioChile: las propuestas de Boric",
        "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/boric-ofrece-colaboracion-a-kast-por-crisis-del-mapocho-y-plantea-nuevas-exigencias-a-anglo-american.shtml"
+      ],
+      [
+       "BioBioChile: la respuesta del Gobierno",
+       "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/gobierno-responde-a-propuesta-de-boric-por-crisis-del-mapocho-y-cuestiona-actuar-de-su-administracion.shtml"
+      ],
+      [
+       "Duplos: la propuesta y la respuesta",
+       "https://duplos.cl/actualidad/boric-kast-mapocho-propuestas-exministros-anglo-american-respuesta-gobierno/298599/2026/12/27/"
       ]
      ]
     }
@@ -972,6 +1044,10 @@
   }
  ],
  "aprendido": [
+  {
+   "fecha": "2026-12-27",
+   "texto": "Una medición necesita su día y su hora. Aquí pusimos 0,601 en el 25 de diciembre, pero era del 26 a las 7:00. El valor del 25 era 0,693. Ya está corregido."
+  },
   {
    "fecha": "2026-12-26",
    "texto": "Un porcentaje solo sirve si se sabe de qué es. El Gobierno habla de un tranque ocupado al 87 %. La empresa habla de 64 %, pero del volumen que reservó para contener una descarga."
