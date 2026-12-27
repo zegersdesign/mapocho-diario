@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T19:22:59-03:00",
- "resumen": "El manganeso del río bajó a 0,470 mg por litro y el Gobierno dice que un racionamiento es ahora mucho menos probable. El agua de la llave es segura y no hubo nuevas descargas. La mina seguirá detenida al menos hasta el 15 de enero. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
+ "actualizado": "2026-12-27T20:22:49-03:00",
+ "resumen": "El manganeso del río bajó a 0,470 mg por litro y el Gobierno dice que un racionamiento es ahora mucho menos probable. El agua de la llave es segura y no hubo nuevas descargas. La mina seguirá detenida al menos hasta el 15 de enero. Ya empezó el vaciado del tranque con ácido, que podría tardar unos 70 días. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
    "estado": "mejora",
@@ -109,10 +109,18 @@
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Mina detenida, con más tiempo para reaccionar",
-   "texto": "El tribunal alargó la paralización hasta el 15 de enero. Es un límite, no una reapertura. Ya funciona una planta que baja la acidez del agua. Según el Gobierno, da 30 horas para reaccionar a una falla, y no 10. El tranque Pérez Caldera sigue al 87 %. La primera prueba para sacar su líquido resultó, y el 27 se vería si empieza el vaciado. La empresa dice que es estable. El Gobierno informa que no hay nuevas descargas, pero no las descarta.",
+   "titular": "Mina detenida y tranque en vaciado",
+   "texto": "El tribunal alargó la paralización hasta el 15 de enero. Es un límite, no una reapertura. Ya funciona una planta que baja la acidez del agua. Según el Gobierno, da 30 horas para reaccionar a una falla, y no 10. El 27 empezó el vaciado del tranque Pérez Caldera, ocupado al 87 %. Podría tardar unos 70 días. La empresa dice que es estable. El Gobierno informa que no hay nuevas descargas, pero no las descarta.",
    "fecha": "2026-12-27",
    "fuentes": [
+    [
+     "La Tercera: empieza el bombeo del tranque",
+     "https://www.latercera.com/nacional/noticia/los-bronces-inicia-el-bombeo-en-el-tranque-perez-caldera-y-mas-estima-que-el-proceso-podria-tardar-70-dias/"
+    ],
+    [
+     "Pauta: el ministro confirma el bombeo",
+     "https://www.pauta.cl/actualidad/2026/12/27/los-bronces-mas-confirma-inicio-del-bombeo-en-tranque-perez-caldera-que-esta-al-87-de-su-capacidad.html"
+    ],
     [
      "Canal 9: agua segura y sin nuevas descargas",
      "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
@@ -132,10 +140,6 @@
     [
      "The Clinic: balance del Gobierno",
      "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho"
-    ],
-    [
-     "Redimin: empieza el bombeo de prueba",
-     "https://www.redimin.cl/los-bronces-comienzan-las-pruebas-de-bombeo-de-soluciones-acidas-en-perez-caldera"
     ],
     [
      "Meganoticias: primeras pruebas en el tranque",
@@ -337,7 +341,7 @@
  "dias": [
   {
    "fecha": "2026-12-27",
-   "titular": "El manganeso del río baja a 0,470 y el Gobierno ve menos riesgo de racionamiento",
+   "titular": "El manganeso del río baja a 0,470 y empieza el vaciado del tranque con ácido",
    "puntos": [
     {
      "tema": "agua",
@@ -369,8 +373,16 @@
     },
     {
      "tema": "faena",
-     "texto": "El Gobierno dijo que no hubo nuevas descargas en 24 horas y que las piscinas de la mina están al 60 %. Resultó la prueba para sacar líquido del tranque Pérez Caldera, ocupado al 87 %. Hoy se analizaría si empieza el vaciado. No descarta problemas si hay un deshielo fuera de lo común.",
+     "texto": "En la tarde, el ministro de Minería confirmó que empezó el vaciado del tranque Pérez Caldera, ocupado al 87 %. Se sacan 36 litros por segundo. Al ritmo previsto tardaría unos 70 días, y el Gobierno quiere acortarlo. También dijo que no hubo nuevas descargas en 24 horas y que las piscinas de la mina están al 60 %.",
      "fuentes": [
+      [
+       "La Tercera: empieza el bombeo del tranque",
+       "https://www.latercera.com/nacional/noticia/los-bronces-inicia-el-bombeo-en-el-tranque-perez-caldera-y-mas-estima-que-el-proceso-podria-tardar-70-dias/"
+      ],
+      [
+       "Pauta: el ministro confirma el bombeo",
+       "https://www.pauta.cl/actualidad/2026/12/27/los-bronces-mas-confirma-inicio-del-bombeo-en-tranque-perez-caldera-que-esta-al-87-de-su-capacidad.html"
+      ],
       [
        "Diario Financiero: la vocería del 27",
        "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
