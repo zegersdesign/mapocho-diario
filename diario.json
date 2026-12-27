@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T11:22:49-03:00",
+ "actualizado": "2026-12-27T11:23:56-03:00",
  "resumen": "El manganeso del río bajó a 0,470 mg por litro y el Gobierno dice que un racionamiento es ahora mucho menos probable. El agua de la llave es segura y no hubo nuevas descargas. La mina seguirá detenida al menos hasta el 15 de enero. Falta vaciar el ácido acumulado y saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -58,9 +58,13 @@
   "rio": {
    "estado": "alerta",
    "titular": "El agua mejora, el daño de fondo no se conoce",
-   "texto": "El 26, el manganeso en San Enrique bajó a 0,601 mg por litro. Todavía es tres veces el máximo para riego. Un experto de la UC advierte que recuperar el ecosistema puede tardar años. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes. Todavía no se sabe si tiene relación con el derrame.",
+   "texto": "El 27, el manganeso en San Enrique bajó a 0,470 mg por litro. Todavía es más del doble del máximo para riego. Un experto de la UC advierte que recuperar el ecosistema puede tardar años. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes. Todavía no se sabe si tiene relación con el derrame.",
    "fecha": "2026-12-27",
    "fuentes": [
+    [
+     "Canal 9: agua segura y sin nuevas descargas",
+     "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
+    ],
     [
      "The Clinic: balance del Gobierno",
      "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho"
@@ -101,10 +105,14 @@
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Mina detenida, empiezan pruebas para sacar el ácido",
-   "texto": "El tribunal alargó la paralización hasta el 15 de enero. Es un límite, no una reapertura, y la clausura de Sernageomin corre aparte. El 26 empezaron las pruebas para sacar el líquido ácido del tranque Pérez Caldera, ocupado cerca del 87 %, según el Gobierno. No hay plazo para vaciarlo. La empresa dice que es estable. El ministro de Minería dice que no hay nuevas descargas, pero que no se pueden descartar.",
+   "titular": "Mina detenida, primera prueba para sacar el ácido",
+   "texto": "El tribunal alargó la paralización hasta el 15 de enero. Es un límite, no una reapertura, y la clausura de Sernageomin corre aparte. El tranque Pérez Caldera sigue ocupado al 87 %, según el Gobierno. La primera prueba para sacar su líquido ácido resultó bien, y el 27 se analizaría si empieza el vaciado. La empresa dice que el tranque es estable. El Gobierno informa que no hay nuevas descargas, pero no descarta que ocurran.",
    "fecha": "2026-12-27",
    "fuentes": [
+    [
+     "Canal 9: agua segura y sin nuevas descargas",
+     "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
+    ],
     [
      "Redimin: qué autorizó el tribunal",
      "https://www.redimin.cl/tribunal-ambiental-autoriza-renovar-la-paralizacion-de-los-bronces-hasta-el-15-de-enero-de-2027"
@@ -339,11 +347,15 @@
     },
     {
      "tema": "faena",
-     "texto": "El Gobierno dijo que no hubo nuevas descargas en las últimas 24 horas. Contó que resultó la prueba para sacar líquido del tranque Pérez Caldera, ocupado al 87 %. No descarta problemas si hay un deshielo fuera de lo común.",
+     "texto": "El Gobierno dijo que no hubo nuevas descargas en 24 horas y que las piscinas de la mina están al 60 %. Resultó la prueba para sacar líquido del tranque Pérez Caldera, ocupado al 87 %. Hoy se analizaría si empieza el vaciado. No descarta problemas si hay un deshielo fuera de lo común.",
      "fuentes": [
       [
        "Diario Financiero: la vocería del 27",
        "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+      ],
+      [
+       "Canal 9: agua segura y sin nuevas descargas",
+       "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
       ]
      ]
     },
@@ -364,6 +376,16 @@
       [
        "Diario Financiero: la vocería del 27",
        "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+      ]
+     ]
+    },
+    {
+     "tema": "autoridades",
+     "texto": "El Gobierno pidió al Ejército instalar un campamento en la mina. Será su centro de operaciones para seguir la emergencia.",
+     "fuentes": [
+      [
+       "Canal 9: agua segura y sin nuevas descargas",
+       "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
       ]
      ]
     },
