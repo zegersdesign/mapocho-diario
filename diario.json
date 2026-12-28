@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T23:22:39-03:00",
+ "actualizado": "2026-12-28T07:23:42-03:00",
  "resumen": "El manganeso del río bajó a 0,470 mg por litro y el Gobierno dice que un racionamiento es ahora mucho menos probable. El agua de la llave es segura y no hubo nuevas descargas. La mina seguirá detenida al menos hasta el 15 de enero. Ya empezó el vaciado del tranque con ácido, que podría tardar unos 70 días. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -238,9 +238,13 @@
   "plata": {
    "estado": "espera",
    "titular": "El Gobierno quiere las primeras ayudas en un mes",
-   "texto": "El ministro de Minería espera que las primeras ayudas a agricultores lleguen ojalá en un mes. Es una meta, no un plazo obligatorio. El 27, dos subsecretarios se reunieron con equipos técnicos de la empresa. Todavía no hay montos ni requisitos. La Sociedad Nacional de Agricultura (SNA) calcula que cerca de 5 mil agricultores dependen de esta agua, y pide incluir a los pequeños productores.",
-   "fecha": "2026-12-27",
+   "texto": "El ministro de Minería espera que las primeras ayudas a agricultores lleguen ojalá en un mes. Es una meta, no un plazo obligatorio. Agricultura tiene un primer conteo de ocho pequeños agricultores con cultivos dañados por falta de agua. A otros les cuesta vender por la desconfianza. Todavía no hay montos ni requisitos. La Sociedad Nacional de Agricultura (SNA) calcula que cerca de 5 mil agricultores dependen de esta agua.",
+   "fecha": "2026-12-28",
    "fuentes": [
+    [
+     "Cooperativa: cultivos dañados y ventas difíciles",
+     "https://www.cooperativa.cl/noticias/economia/sectores-productivos/agricultura/derrame-estigmatizacion-de-las-hortalizas-impide-que-los-agricultores/2026-12-27/135233.html"
+    ],
     [
      "Pauta: la meta de un mes para las primeras ayudas",
      "https://www.pauta.cl/actualidad/2026/12/27/los-bronces-ministro-mas-apunta-a-concretar-las-primeras-medidas-de-reparacion-en-un-plazo-de-un-mes.html"
@@ -423,8 +427,12 @@
     },
     {
      "tema": "plata",
-     "texto": "El ministro de Minería quiere que las primeras ayudas a agricultores lleguen ojalá en un mes. Es una meta, no una fecha segura. Dos subsecretarios se reunieron con la empresa para apurarlas. Faltan los montos y cómo se pagarán. También pidió que, si la empresa hará acuerdos privados con afectados, los haga ya.",
+     "texto": "El subsecretario de Agricultura contó que cinco días sin agua de riego dañaron cultivos de pequeños agricultores. Es un primer conteo, con ocho casos. A otros les cuesta vender por la desconfianza. El ministro de Minería quiere las primeras ayudas ojalá en un mes. Es una meta. Faltan los montos.",
      "fuentes": [
+      [
+       "Cooperativa: cultivos dañados y ventas difíciles",
+       "https://www.cooperativa.cl/noticias/economia/sectores-productivos/agricultura/derrame-estigmatizacion-de-las-hortalizas-impide-que-los-agricultores/2026-12-27/135233.html"
+      ],
       [
        "Pauta: la meta de un mes para las primeras ayudas",
        "https://www.pauta.cl/actualidad/2026/12/27/los-bronces-ministro-mas-apunta-a-concretar-las-primeras-medidas-de-reparacion-en-un-plazo-de-un-mes.html"
@@ -432,10 +440,6 @@
       [
        "T13: primeras compensaciones a agricultores",
        "https://www.t13.cl/noticia/nacional/gobierno-da-fecha-tentativa-para-las-primeras-compensaciones-anglo-american-agr-27-12-2026"
-      ],
-      [
-       "Diario Financiero: la vocería del 27",
-       "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
       ]
      ]
     },
@@ -475,15 +479,19 @@
     },
     {
      "tema": "informacion",
-     "texto": "Muchas personas, de todas las edades, marcharon en Santiago por el río Mapocho. Partieron en Plaza Baquedano y siguieron por la avenida Santa María. Según Meganoticias, fue pacífica. Pedían cerrar la mina en forma indefinida y que la empresa responda por el derrame. Carabineros informó desvíos de tránsito.",
+     "texto": "Cerca de 4 mil personas marcharon en Santiago por el río Mapocho, según T13 y 24 Horas. Partieron en Plaza Baquedano y siguieron por la avenida Santa María. Pedían cerrar la mina y que la empresa responda. Fue mayormente tranquila. Carabineros dispersó a un grupo de unas 30 personas en la Alameda.",
      "fuentes": [
+      [
+       "24 Horas: la marcha en Santiago",
+       "https://www.24horas.cl/actualidad/nacional/video-marcha-contra-anglo-american-reune-a-4-000-personas-en-santiago"
+      ],
+      [
+       "T13: cerca de 4 mil personas",
+       "https://www.t13.cl/noticia/nacional/contaminacion-del-rio-mapocho-cerca-4-mil-personas-marcharon-santiago-27-12-2026"
+      ],
       [
        "Meganoticias: la marcha por Santa María",
        "https://www.meganoticias.cl/nacional/539568-masiva-manifestacion-por-avenida-santa-maria-derrame-minero-rio-mapocho-27-12-2026.html"
-      ],
-      [
-       "La Tercera: los desvíos de tránsito",
-       "https://www.latercera.com/nacional/noticia/manifestaciones-por-la-contaminacion-del-rio-mapocho-provocan-desvios-de-transito/"
       ]
      ]
     }
@@ -754,6 +762,20 @@
        "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los"
       ]
      ]
+    },
+    {
+     "tema": "informacion",
+     "texto": "Valparaíso informó sus primeros análisis, con muestras del 20 y 21. El agua potable tenía 0,02 mg de manganeso por litro, bajo el máximo de 0,1. El agua de mar tenía 0,049. Son resultados preliminares y solo hablan del manganeso.",
+     "fuentes": [
+      [
+       "BioBioChile: los análisis de Valparaíso",
+       "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/24/muestras-de-la-armada-descartan-de-momento-alteracion-en-calidad-de-agua-de-la-region-de-valparaiso.shtml"
+      ],
+      [
+       "Pura Noticia: agua potable y de mar",
+       "https://puranoticia.pnt.cl/region-valparaiso/primeros-analisis-a-muestreos-de-la-armada-descartan-danos-en-el-agua"
+      ]
+     ]
     }
    ]
   },
@@ -812,6 +834,16 @@
       [
        "Radio Concierto: las líneas de la Fiscalía",
        "https://www.concierto.cl/2026/12/ciberataque-muerte-de-animales-y-derrames-las-nuevas-lineas-de-investigacion-que-complican-a-anglo-american"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "Un líquido ácido de la mina llegó al estero San Francisco. La empresa calcula 1 litro por segundo y dice que lo contuvo a las 18:18 con un dique. El 24, el Gobierno habló de hallazgos menores ya controlados y dijo que no había descarga.",
+     "fuentes": [
+      [
+       "T13: la descarga del miércoles 23",
+       "https://www.t13.cl/noticia/nacional/anglo-american-identifica-nueva-descarga-bronces-24-12-2026"
       ]
      ]
     }
