@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T19:23:00-03:00",
+ "actualizado": "2026-12-28T20:22:00-03:00",
  "resumen": "El agua de la llave es segura y el manganeso del río bajó a 0,391 mg por litro. Pero el ministro de Minería confirmó que un líquido ácido sigue filtrándose hacia el estero San Francisco, que llega al Mapocho. Es cerca de 1 litro por segundo, mucho menos que en los derrames grandes. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -459,7 +459,7 @@
     },
     {
      "tema": "faena",
-     "texto": "El ministro de Minería confirmó que sigue saliendo líquido ácido hacia el estero San Francisco: cerca de 1 litro por segundo. La empresa dice que son restos del 19 de diciembre. Sus informes suman unos 172.800 litros en 48 horas, según Radio Bío Bío. Las piscinas de ácido bajaron del 60 % al 52 %.",
+     "texto": "Sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo, confirmó el ministro de Minería en la tarde. En la mañana, el director de Sernageomin había dicho que ya no llegaban contaminantes al río. La empresa dice que son restos del 19. Las piscinas de ácido bajaron del 60 % al 52 %.",
      "fuentes": [
       [
        "El Mostrador: la comisión y las filtraciones",
@@ -480,6 +480,10 @@
       [
        "Meganoticias: el balance del 28",
        "https://www.meganoticias.cl/nacional/539612-ministro-mas-los-bronces-baja-niveles-manganeso-reporte-emergencia-ambiental-28-12-2026.html"
+      ],
+      [
+       "Cooperativa: qué dice Sernageomin",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-y-crisis-de-los-bronces-ya-no-llegan-contaminantes-al-mapocho/2026-12-28/092933.html"
       ]
      ]
     },
@@ -502,20 +506,6 @@
       [
        "Pauta: especialistas de Codelco siguen las obras",
        "https://www.pauta.cl/actualidad/2026/12/28/gobierno-incorpora-a-especialistas-de-codelco-para-supervisar-medidas-de-control-en-los-bronces.html"
-      ]
-     ]
-    },
-    {
-     "tema": "rio",
-     "texto": "En la mañana, el director de Sernageomin dijo que ya no llegaban contaminantes de la mina al río. En la tarde, el ministro de Minería confirmó que sigue una filtración pequeña hacia un estero que llega al Mapocho. Se espera calor hasta mediados de enero.",
-     "fuentes": [
-      [
-       "Cooperativa: qué dice Sernageomin",
-       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-y-crisis-de-los-bronces-ya-no-llegan-contaminantes-al-mapocho/2026-12-28/092933.html"
-      ],
-      [
-       "El Mostrador: la comisión y las filtraciones",
-       "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
       ]
      ]
     },
@@ -544,6 +534,24 @@
       [
        "Meganoticias: el comunicado desde Londres",
        "https://www.meganoticias.cl/nacional/539648-ceo-de-anglo-american-aborda-desde-londres-la-crisis-del-mapocho-28-12-2026.html"
+      ]
+     ]
+    },
+    {
+     "tema": "informacion",
+     "texto": "En la tarde hubo otra protesta por el río en Plaza Baquedano. No tenía autorización, y Carabineros le cerró el paso. Partió tranquila, según T13. Después hubo objetos lanzados contra Carabineros, que usó agua y gases. Las notas revisadas no dan cifras de asistentes, detenidos ni heridos.",
+     "fuentes": [
+      [
+       "T13: la protesta en Plaza Baquedano",
+       "https://www.t13.cl/noticia/nacional/realizan-protesta-por-contaminacion-rio-mapocho-plaza-baquedano-28-12-2026"
+      ],
+      [
+       "Meganoticias: los incidentes",
+       "https://www.meganoticias.cl/nacional/539692-protestas-anglo-american-desmanes-enfrentamientos-plaza-baquedano-28-12-2026.html"
+      ],
+      [
+       "La Tercera: la protesta y sus motivos",
+       "https://www.latercera.com/nacional/noticia/protesta-contra-anglo-american-y-ataque-de-eeuu-a-cuba-deriva-en-incidentes-en-plaza-baquedano/"
       ]
      ]
     }
