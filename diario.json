@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T14:22:53-03:00",
- "resumen": "El manganeso del río bajó a 0,391 mg por litro y el Gobierno dice que el riesgo de racionamiento es mínimo. El agua de la llave es segura y no se informan nuevas descargas. La emergencia sigue y la mina estará detenida al menos hasta el 15 de enero. El vaciado del tranque con ácido podría tardar unos 70 días. Falta saber cuánto daño quedó.",
+ "actualizado": "2026-12-28T18:22:57-03:00",
+ "resumen": "El agua de la llave es segura y el manganeso del río bajó a 0,391 mg por litro. Pero el ministro de Minería confirmó que un líquido ácido sigue filtrándose hacia el estero San Francisco, que llega al Mapocho. Es cerca de 1 litro por segundo, mucho menos que en los derrames grandes. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
    "estado": "mejora",
@@ -74,12 +74,16 @@
   "rio": {
    "estado": "alerta",
    "titular": "El agua mejora, el daño de fondo no se conoce",
-   "texto": "El 28, el manganeso en San Enrique bajó a 0,391 mg por litro. Todavía es casi el doble del máximo para riego. Un experto de la UC advierte que recuperar el ecosistema puede tardar años. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes. Todavía no se sabe si tiene relación con el derrame. En el río Maipo, Salud halló manganeso sobre la norma de riego, sin relación probada con el derrame.",
+   "texto": "El 28, el manganeso en San Enrique bajó a 0,391 mg por litro. Todavía es casi el doble del máximo para riego. Sigue una filtración ácida pequeña hacia el estero San Francisco. Un experto de la UC advierte que recuperar el ecosistema puede tardar años. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes, sin relación confirmada con el derrame. En el río Maipo, Salud halló manganeso sobre la norma de riego, sin relación probada con el derrame.",
    "fecha": "2026-12-28",
    "fuentes": [
     [
      "BioBioChile: la vocería del 28",
      "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
+    ],
+    [
+     "El Mostrador: la comisión y las filtraciones",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
     ],
     [
      "Cooperativa: controles por el río Maipo",
@@ -133,10 +137,22 @@
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Mina detenida y tranque en vaciado",
-   "texto": "La paralización sigue hasta el 15 de enero. Es un límite, no una reapertura. El 27 empezó el vaciado del tranque Pérez Caldera, ocupado al 87 %. Podría tardar unos 70 días. La empresa dice que es estable. El 28, las piscinas de ácido estaban al 52 %, y seis de las 12 medidas pedidas por Sernageomin estaban listas. El Gobierno no informa nuevas descargas, solo aportes menores al estero. Antes dijo que no puede descartar otras. Dos especialistas de Codelco siguen las obras.",
+   "titular": "Mina detenida, con una filtración pequeña activa",
+   "texto": "El 28, el ministro de Minería confirmó que sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo. La empresa dice que son restos del 19 de diciembre. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. El vaciado del tranque Pérez Caldera podría tardar unos 70 días. Las piscinas de ácido están al 52 % y seis de las 12 medidas de Sernageomin están listas.",
    "fecha": "2026-12-28",
    "fuentes": [
+    [
+     "El Mostrador: la comisión y las filtraciones",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
+    ],
+    [
+     "La Tercera: el ministro confirma las filtraciones",
+     "https://www.latercera.com/nacional/noticia/ministro-mas-confirma-que-siguen-filtraciones-de-liquido-acido-hacia-el-estero-san-francisco-es-una-minima-cantidad/"
+    ],
+    [
+     "BioBioChile: los informes de la empresa",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/anglo-american-reconoce-que-continuan-las-filtraciones-de-soluciones-industriales-hacia-el-rio-mapocho.shtml"
+    ],
     [
      "Pauta: especialistas de Codelco siguen las obras",
      "https://www.pauta.cl/actualidad/2026/12/28/gobierno-incorpora-a-especialistas-de-codelco-para-supervisar-medidas-de-control-en-los-bronces.html"
@@ -237,10 +253,18 @@
   },
   "autoridades": {
    "estado": "espera",
-   "titular": "Una comisión revisará qué hizo el Gobierno",
-   "texto": "El 28, el Gobierno descartó por ahora declarar estado de catástrofe. El 27, el Presidente Kast dijo que los equipos del Gobierno seguirán en terreno hasta que pase el riesgo del deshielo, hacia fines de enero. Trece diputados tienen 60 días para establecer si el Gobierno previno, fiscalizó y reaccionó a tiempo. La primera sesión es el lunes 28. El INDH pidió información a ocho organismos.",
+   "titular": "La comisión investigadora empezó a trabajar",
+   "texto": "El 28 fue la primera sesión de los diputados que revisan si el Estado previno, fiscalizó y reaccionó a tiempo. Tienen 60 días. Fueron los ministros del Interior, Minería y Medio Ambiente, y el gobernador Orrego. Él y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora. El Presidente Kast dijo que los equipos seguirán en terreno hasta fines de enero.",
    "fecha": "2026-12-28",
    "fuentes": [
+    [
+     "El Mostrador: la comisión y las filtraciones",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
+    ],
+    [
+     "Cooperativa: piden estado de catástrofe",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-gore-metropolitano-y-oposicion-piden-decretar/2026-12-28/141228.html"
+    ],
     [
      "T13: por qué no hay estado de catástrofe",
      "https://www.t13.cl/noticia/nacional/gobierno-rechaza-declarar-estado-catastrofe-por-contaminacion-al-mapocho-28-12-2026"
@@ -256,10 +280,6 @@
     [
      "Radio Paulina: la comisión investigadora",
      "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
-    ],
-    [
-     "BioBioChile: INDH oficia a ocho organismos",
-     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/indh-oficia-a-8-organismos-tras-derrame-de-los-bronces-piden-certezas-en-agua-alimentos-y-salud.shtml"
     ]
    ]
   },
@@ -417,7 +437,7 @@
  "dias": [
   {
    "fecha": "2026-12-28",
-   "titular": "El manganeso baja a 0,391 y el Gobierno dice que el riesgo de racionamiento es mínimo",
+   "titular": "El manganeso baja a 0,391, pero sigue una filtración ácida hacia un estero que llega al Mapocho",
    "puntos": [
     {
      "tema": "agua",
@@ -435,8 +455,20 @@
     },
     {
      "tema": "faena",
-     "texto": "El Gobierno informó que no hubo descargas de la mina en 24 horas, aunque sí aportes menores al estero San Francisco desde una trampa de piedras. Las piscinas de ácido bajaron del 60 % al 52 %. De 12 medidas pedidas por Sernageomin, seis están listas.",
+     "texto": "El ministro de Minería confirmó que sigue saliendo líquido ácido hacia el estero San Francisco: cerca de 1 litro por segundo. La empresa dice que son restos del 19 de diciembre. Sus informes suman unos 172.800 litros en 48 horas, según Radio Bío Bío. Las piscinas de ácido bajaron del 60 % al 52 %.",
      "fuentes": [
+      [
+       "El Mostrador: la comisión y las filtraciones",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
+      ],
+      [
+       "La Tercera: el ministro confirma las filtraciones",
+       "https://www.latercera.com/nacional/noticia/ministro-mas-confirma-que-siguen-filtraciones-de-liquido-acido-hacia-el-estero-san-francisco-es-una-minima-cantidad/"
+      ],
+      [
+       "BioBioChile: los informes de la empresa",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/anglo-american-reconoce-que-continuan-las-filtraciones-de-soluciones-industriales-hacia-el-rio-mapocho.shtml"
+      ],
       [
        "BioBioChile: la vocería del 28",
        "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
@@ -444,17 +476,21 @@
       [
        "Meganoticias: el balance del 28",
        "https://www.meganoticias.cl/nacional/539612-ministro-mas-los-bronces-baja-niveles-manganeso-reporte-emergencia-ambiental-28-12-2026.html"
-      ],
-      [
-       "Canal 9: agua segura y sin nuevas descargas",
-       "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
       ]
      ]
     },
     {
      "tema": "autoridades",
-     "texto": "El Gobierno decidió no declarar estado de catástrofe por ahora. Según el ministro de Minería, la emergencia está más estable, pero no controlada, y no cree que hayan llegado tarde. También nombró a dos especialistas de Codelco para seguir en terreno las obras de la planta de cátodos y del tranque Pérez Caldera.",
+     "texto": "Partió la comisión investigadora de la Cámara, con tres ministros y el gobernador Orrego. Él y la oposición piden estado de catástrofe. El Gobierno lo descarta por ahora: el ministro de Minería dice que la emergencia está más estable, aunque no controlada. Dos especialistas de Codelco seguirán las obras.",
      "fuentes": [
+      [
+       "El Mostrador: la comisión y las filtraciones",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
+      ],
+      [
+       "Cooperativa: piden estado de catástrofe",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-gore-metropolitano-y-oposicion-piden-decretar/2026-12-28/141228.html"
+      ],
       [
        "T13: por qué no hay estado de catástrofe",
        "https://www.t13.cl/noticia/nacional/gobierno-rechaza-declarar-estado-catastrofe-por-contaminacion-al-mapocho-28-12-2026"
@@ -462,20 +498,20 @@
       [
        "Pauta: especialistas de Codelco siguen las obras",
        "https://www.pauta.cl/actualidad/2026/12/28/gobierno-incorpora-a-especialistas-de-codelco-para-supervisar-medidas-de-control-en-los-bronces.html"
-      ],
-      [
-       "G5 Noticias: la reunión con el comité de expertos",
-       "https://g5noticias.cl/2026/12/28/presidente-kast-se-reune-con-comite-de-expertos-mineros-que-asesora-al-gobierno-en-la-emergencia-de-los-bronces/"
       ]
      ]
     },
     {
      "tema": "rio",
-     "texto": "El director de Sernageomin dijo que ya no llegan contaminantes de la mina al río. Aclaró que nunca se puede descartar que algo pase por debajo de la tierra. Se espera calor hasta mediados de enero, y revisan si la empresa podría manejar otra subida del agua.",
+     "texto": "En la mañana, el director de Sernageomin dijo que ya no llegaban contaminantes de la mina al río. En la tarde, el ministro de Minería confirmó que sigue una filtración pequeña hacia un estero que llega al Mapocho. Se espera calor hasta mediados de enero.",
      "fuentes": [
       [
        "Cooperativa: qué dice Sernageomin",
        "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-y-crisis-de-los-bronces-ya-no-llegan-contaminantes-al-mapocho/2026-12-28/092933.html"
+      ],
+      [
+       "El Mostrador: la comisión y las filtraciones",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
       ]
      ]
     },
@@ -1130,8 +1166,8 @@
    "titulo": "Primera sesión de la comisión investigadora",
    "texto": "En Santiago, a las 13:00 y a las 16:00. Citó a cinco ministros y al gobernador, y propuso visitar la mina y los campos afectados.",
    "tipo": "fijada",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "cumplido",
+   "nota": "Se hizo el 28. Fueron los ministros del Interior, Minería y Medio Ambiente, y el gobernador. Los de Salud y Agricultura estaban citados para la tarde del mismo día. La comisión planea visitar la mina y campos afectados.",
    "fuentes": [
     [
      "Radio Paulina: la comisión investigadora",
@@ -1140,6 +1176,10 @@
     [
      "Cámara de Diputados: primeros invitados",
      "https://www.camara.cl/cms/2026/12/24/los-bronces-se-constituyo-comision-investigadora-y-definio-primeros-invitados/"
+    ],
+    [
+     "El Mostrador: la comisión y las filtraciones",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
     ]
    ]
   },
@@ -1421,6 +1461,10 @@
   }
  ],
  "aprendido": [
+  {
+   "fecha": "2026-12-28",
+   "texto": "Que no haya un derrame nuevo no significa que no salga nada. El Gobierno informaba días sin descargas, pero seguía una filtración de cerca de 1 litro por segundo. En un día son unos 86 mil litros. Por eso conviene preguntar cuánto sale, y no solo si hubo descarga."
+  },
   {
    "fecha": "2026-12-27",
    "texto": "Una medición necesita su día y su hora. Aquí pusimos 0,601 en el 25 de diciembre, pero era del 26 a las 7:00. El valor del 25 era 0,693. Ya está corregido."
