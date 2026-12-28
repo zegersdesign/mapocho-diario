@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T21:22:50-03:00",
+ "actualizado": "2026-12-27T23:22:39-03:00",
  "resumen": "El manganeso del río bajó a 0,470 mg por litro y el Gobierno dice que un racionamiento es ahora mucho menos probable. El agua de la llave es segura y no hubo nuevas descargas. La mina seguirá detenida al menos hasta el 15 de enero. Ya empezó el vaciado del tranque con ácido, que podría tardar unos 70 días. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -214,9 +214,17 @@
   "autoridades": {
    "estado": "espera",
    "titular": "Una comisión revisará qué hizo el Gobierno",
-   "texto": "Trece diputados tienen 60 días para establecer si el Gobierno previno, fiscalizó y reaccionó a tiempo. La primera sesión es el lunes 28. El INDH pidió información a ocho organismos.",
-   "fecha": "2026-12-25",
+   "texto": "El 27, el Presidente Kast dijo que los equipos del Gobierno seguirán en terreno hasta que pase el riesgo del deshielo, hacia fines de enero. Trece diputados tienen 60 días para establecer si el Gobierno previno, fiscalizó y reaccionó a tiempo. La primera sesión es el lunes 28. El INDH pidió información a ocho organismos.",
+   "fecha": "2026-12-27",
    "fuentes": [
+    [
+     "Diario Financiero: Kast extiende el despliegue",
+     "https://www.df.cl/economia-y-politica/politica/los-bronces-kast-extiende-despliegue-ante-la-emergencia-y-gobierno"
+    ],
+    [
+     "Meganoticias: el balance del Presidente",
+     "https://www.meganoticias.cl/nacional/539590-presidente-jose-antonio-kast-culpa-anglo-american-derrame-contaminacion-rio-mapocho-27-12-2026.html"
+    ],
     [
      "Radio Paulina: la comisión investigadora",
      "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
@@ -433,8 +441,20 @@
     },
     {
      "tema": "autoridades",
-     "texto": "El Ejército instaló un puesto de mando en la mina. Desde ahí trabajarán juntos Sernageomin, la SMA y Salud. Además, el ministro de Minería dijo que el Gobierno deberá revisar la alianza entre Anglo American y Codelco, la minera del Estado, pero que ahora lo primero es la emergencia.",
+     "texto": "En la noche, el Presidente Kast dijo que los equipos del Gobierno seguirán desplegados hasta que pase el riesgo del deshielo, hacia fines de enero. Culpó a Anglo American de la crisis. El Ejército instaló un puesto de mando en la mina. El ministro de Minería dijo que habrá que revisar la alianza de Anglo con Codelco.",
      "fuentes": [
+      [
+       "Diario Financiero: Kast extiende el despliegue",
+       "https://www.df.cl/economia-y-politica/politica/los-bronces-kast-extiende-despliegue-ante-la-emergencia-y-gobierno"
+      ],
+      [
+       "Meganoticias: el balance del Presidente",
+       "https://www.meganoticias.cl/nacional/539590-presidente-jose-antonio-kast-culpa-anglo-american-derrame-contaminacion-rio-mapocho-27-12-2026.html"
+      ],
+      [
+       "El Mostrador: Kast reconoce que la crisis sigue",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/27/kast-reconoce-que-la-crisis-del-mapocho-continua-tenemos-que-encontrar-la-solucion"
+      ],
       [
        "Canal 9: agua segura y sin nuevas descargas",
        "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
