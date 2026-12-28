@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T11:22:49-03:00",
+ "actualizado": "2026-12-28T12:22:57-03:00",
  "resumen": "El manganeso del río bajó a 0,391 mg por litro y el Gobierno dice que el riesgo de racionamiento es mínimo. El agua de la llave es segura y no se informan nuevas descargas. La emergencia sigue y la mina estará detenida al menos hasta el 15 de enero. El vaciado del tranque con ácido podría tardar unos 70 días. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -262,9 +262,17 @@
   "plata": {
    "estado": "espera",
    "titular": "El Gobierno quiere las primeras ayudas en un mes",
-   "texto": "El ministro de Minería espera que las primeras ayudas a agricultores lleguen ojalá en un mes. Es una meta, no un plazo obligatorio. Agricultura tiene un primer conteo de ocho pequeños agricultores con cultivos dañados por falta de agua. A otros les cuesta vender por la desconfianza. Todavía no hay montos ni requisitos. La Sociedad Nacional de Agricultura (SNA) calcula que cerca de 5 mil agricultores dependen de esta agua.",
+   "texto": "El ministro de Minería espera que las primeras ayudas a agricultores lleguen ojalá en un mes. Es una meta, no un plazo obligatorio. Agricultura tiene un primer conteo de ocho pequeños agricultores con cultivos dañados por falta de agua. A otros les cuesta vender por la desconfianza. El 28, la empresa dijo que busca dar rápido la ayuda. Todavía no hay montos ni requisitos. La Sociedad Nacional de Agricultura (SNA) calcula que cerca de 5 mil agricultores dependen de esta agua.",
    "fecha": "2026-12-28",
    "fuentes": [
+    [
+     "CNN Chile: la empresa investigará las causas",
+     "https://www.cnnchile.com/pais/ceo-global-de-anglo-american-anuncia-investigacion-por-crisis-de-los-bronces-y-compromete-entrega-de-fondos-de-ayuda-a-afectados/"
+    ],
+    [
+     "Meganoticias: el comunicado desde Londres",
+     "https://www.meganoticias.cl/nacional/539648-ceo-de-anglo-american-aborda-desde-londres-la-crisis-del-mapocho-28-12-2026.html"
+    ],
     [
      "Cooperativa: cultivos dañados y ventas difíciles",
      "https://www.cooperativa.cl/noticias/economia/sectores-productivos/agricultura/derrame-estigmatizacion-de-las-hortalizas-impide-que-los-agricultores/2026-12-27/135233.html"
@@ -466,6 +474,20 @@
       [
        "T13: la ministra de Salud y los alimentos",
        "https://www.t13.cl/noticia/nacional/ministra-salud-asegura-son-seguros-alimentos-cosechados-region-metropolitana-28-12-2026"
+      ]
+     ]
+    },
+    {
+     "tema": "plata",
+     "texto": "El director ejecutivo mundial de Anglo American, Duncan Wanblad, anunció un equipo de la empresa para investigar las causas de la emergencia. No dijo quiénes lo formarán ni cuándo terminará. También dice que buscan la forma más rápida de entregar ayuda a los afectados. Aún no hay montos ni fechas.",
+     "fuentes": [
+      [
+       "CNN Chile: la empresa investigará las causas",
+       "https://www.cnnchile.com/pais/ceo-global-de-anglo-american-anuncia-investigacion-por-crisis-de-los-bronces-y-compromete-entrega-de-fondos-de-ayuda-a-afectados/"
+      ],
+      [
+       "Meganoticias: el comunicado desde Londres",
+       "https://www.meganoticias.cl/nacional/539648-ceo-de-anglo-american-aborda-desde-londres-la-crisis-del-mapocho-28-12-2026.html"
       ]
      ]
     }
