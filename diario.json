@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T12:22:57-03:00",
+ "actualizado": "2026-12-28T14:22:53-03:00",
  "resumen": "El manganeso del río bajó a 0,391 mg por litro y el Gobierno dice que el riesgo de racionamiento es mínimo. El agua de la llave es segura y no se informan nuevas descargas. La emergencia sigue y la mina estará detenida al menos hasta el 15 de enero. El vaciado del tranque con ácido podría tardar unos 70 días. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -134,9 +134,13 @@
   "faena": {
    "estado": "alerta",
    "titular": "Mina detenida y tranque en vaciado",
-   "texto": "El tribunal alargó la paralización hasta el 15 de enero. Es un límite, no una reapertura. El 27 empezó el vaciado del tranque Pérez Caldera, ocupado al 87 %. Podría tardar unos 70 días. La empresa dice que es estable. El 28, las piscinas de ácido estaban al 52 %, y seis de las 12 medidas pedidas por Sernageomin estaban listas. El Gobierno no informa nuevas descargas, solo aportes menores al estero. Antes dijo que no puede descartar otras.",
+   "texto": "La paralización sigue hasta el 15 de enero. Es un límite, no una reapertura. El 27 empezó el vaciado del tranque Pérez Caldera, ocupado al 87 %. Podría tardar unos 70 días. La empresa dice que es estable. El 28, las piscinas de ácido estaban al 52 %, y seis de las 12 medidas pedidas por Sernageomin estaban listas. El Gobierno no informa nuevas descargas, solo aportes menores al estero. Antes dijo que no puede descartar otras. Dos especialistas de Codelco siguen las obras.",
    "fecha": "2026-12-28",
    "fuentes": [
+    [
+     "Pauta: especialistas de Codelco siguen las obras",
+     "https://www.pauta.cl/actualidad/2026/12/28/gobierno-incorpora-a-especialistas-de-codelco-para-supervisar-medidas-de-control-en-los-bronces.html"
+    ],
     [
      "BioBioChile: la vocería del 28",
      "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
@@ -449,11 +453,19 @@
     },
     {
      "tema": "autoridades",
-     "texto": "El Gobierno decidió no declarar estado de catástrofe por ahora. El ministro de Minería dijo que esa medida ayuda a controlar el territorio, pero no da la solución. También dijo que la emergencia aún no está controlada, aunque está más estable, y que no cree que el Gobierno haya llegado tarde.",
+     "texto": "El Gobierno decidió no declarar estado de catástrofe por ahora. Según el ministro de Minería, la emergencia está más estable, pero no controlada, y no cree que hayan llegado tarde. También nombró a dos especialistas de Codelco para seguir en terreno las obras de la planta de cátodos y del tranque Pérez Caldera.",
      "fuentes": [
       [
        "T13: por qué no hay estado de catástrofe",
        "https://www.t13.cl/noticia/nacional/gobierno-rechaza-declarar-estado-catastrofe-por-contaminacion-al-mapocho-28-12-2026"
+      ],
+      [
+       "Pauta: especialistas de Codelco siguen las obras",
+       "https://www.pauta.cl/actualidad/2026/12/28/gobierno-incorpora-a-especialistas-de-codelco-para-supervisar-medidas-de-control-en-los-bronces.html"
+      ],
+      [
+       "G5 Noticias: la reunión con el comité de expertos",
+       "https://g5noticias.cl/2026/12/28/presidente-kast-se-reune-con-comite-de-expertos-mineros-que-asesora-al-gobierno-en-la-emergencia-de-los-bronces/"
       ]
      ]
     },
