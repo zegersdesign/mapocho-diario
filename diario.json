@@ -1,14 +1,22 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T07:29:06-03:00",
- "resumen": "El agua de la llave es segura y el manganeso del río bajó a 0,391 mg por litro. Pero el ministro de Minería confirmó que un líquido ácido sigue filtrándose hacia el estero San Francisco, que llega al Mapocho. Es cerca de 1 litro por segundo, mucho menos que en los derrames grandes. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
+ "actualizado": "2026-12-29T11:22:57-03:00",
+ "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que el deshielo arrastró restos del derrame del 19 y que lo más fuerte del deshielo será en estos días. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
-   "estado": "mejora",
+   "estado": "espera",
    "titular": "Agua segura en la llave, plantas aún detenidas",
-   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 28 a las 7:00, el manganeso en la toma San Enrique bajó a 0,391 mg por litro. El 27 había 0,470. El Gobierno dice que el riesgo de racionamiento es mínimo. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
-   "fecha": "2026-12-28",
+   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 29, el manganeso en la toma San Enrique subió a 0,582 mg por litro. El 28 había 0,391. El Gobierno dice que la posibilidad de racionamiento sigue bajando. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
+   "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "La Tercera: el manganeso sube el 29",
+     "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+    ],
+    [
+     "Nuevo Poder: el balance del 29",
+     "https://www.nuevopoder.cl/filtraciones-de-los-bronces-elevan-niveles-de-manganeso-en-bocatoma-san-enrique/"
+    ],
     [
      "BioBioChile: la vocería del 28",
      "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
@@ -93,10 +101,18 @@
   },
   "rio": {
    "estado": "alerta",
-   "titular": "El agua mejora, el daño de fondo no se conoce",
-   "texto": "El 28, el manganeso en San Enrique bajó a 0,391 mg por litro. Todavía es casi el doble del máximo para riego. Sigue una filtración ácida pequeña hacia el estero San Francisco. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes, sin relación confirmada con el derrame. En el río Maipo, Salud halló manganeso sobre la norma de riego, sin relación probada con el derrame. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar.",
+   "titular": "El manganeso volvió a subir y el daño de fondo no se conoce",
+   "texto": "El 29, el manganeso en San Enrique subió a 0,582 mg por litro. Es casi el triple del máximo para riego. Sigue una filtración ácida pequeña hacia el estero San Francisco. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes, sin relación confirmada con el derrame. En el río Maipo, Salud halló manganeso sobre la norma de riego, sin relación probada con el derrame. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar.",
    "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "La Tercera: el manganeso sube el 29",
+     "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+    ],
+    [
+     "Nuevo Poder: el balance del 29",
+     "https://www.nuevopoder.cl/filtraciones-de-los-bronces-elevan-niveles-de-manganeso-en-bocatoma-san-enrique/"
+    ],
     [
      "La Tercera: las nuevas exigencias de la SMA",
      "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
@@ -170,9 +186,17 @@
   "faena": {
    "estado": "alerta",
    "titular": "Mina detenida, con una filtración pequeña activa",
-   "texto": "Sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo, según el ministro de Minería el 28. La empresa informó que apareció el 23 y sumó unos 184 mil litros hasta el 25. Dice que son restos del 19. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera podría tardar unos 70 días. Las piscinas de ácido están al 52 %. La SMA dio cinco días para retirar el líquido de los diques.",
+   "texto": "Sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo, según el ministro de Minería. La empresa dice que son restos del 19. Además, una tubería no alcanzó a desviar todo el deshielo, y cerca del 5 % cayó al estero. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera podría tardar unos 70 días. Las piscinas de ácido están al 52 %. La SMA dio cinco días para retirar el líquido de los diques.",
    "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "La Tercera: el manganeso sube el 29",
+     "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+    ],
+    [
+     "Nuevo Poder: el balance del 29",
+     "https://www.nuevopoder.cl/filtraciones-de-los-bronces-elevan-niveles-de-manganeso-en-bocatoma-san-enrique/"
+    ],
     [
      "La Tercera: las nuevas exigencias de la SMA",
      "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
@@ -449,6 +473,10 @@
    {
     "fecha": "2026-12-28",
     "valor": 0.391
+   },
+   {
+    "fecha": "2026-12-29",
+    "valor": 0.582
    }
   ],
   "fuentes": [
@@ -483,10 +511,62 @@
    [
     "BioBioChile: la vocería del 28",
     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
+   ],
+   [
+    "La Tercera: el manganeso sube el 29",
+    "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
    ]
   ]
  },
  "dias": [
+  {
+   "fecha": "2026-12-29",
+   "titular": "El manganeso del río sube a 0,582, pero sigue bajo el límite para captar agua potable",
+   "puntos": [
+    {
+     "tema": "agua",
+     "texto": "El manganeso en la toma San Enrique subió a 0,582 mg por litro, según el Gobierno. El lunes había 0,391. El límite para captar agua potable es 0,6. La empresa de agua no está usando esa toma y espera que el río esté más estable. El ministro de Minería dijo que la posibilidad de racionamiento sigue bajando.",
+     "fuentes": [
+      [
+       "La Tercera: el manganeso sube el 29",
+       "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+      ],
+      [
+       "Nuevo Poder: el balance del 29",
+       "https://www.nuevopoder.cl/filtraciones-de-los-bronces-elevan-niveles-de-manganeso-en-bocatoma-san-enrique/"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "El ministro de Minería explicó el alza: una tubería que desvía el agua del deshielo no alcanzó a llevarla toda. Cerca del 5 % cayó al estero San Francisco y arrastró restos ácidos del derrame del 19. También sigue la filtración de cerca de 1 litro por segundo. El Gobierno exige a la empresa reforzar el desvío.",
+     "fuentes": [
+      [
+       "La Tercera: el manganeso sube el 29",
+       "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+      ],
+      [
+       "Nuevo Poder: el balance del 29",
+       "https://www.nuevopoder.cl/filtraciones-de-los-bronces-elevan-niveles-de-manganeso-en-bocatoma-san-enrique/"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "El deshielo aumentó: pasó de 4.182 metros cúbicos por hora el lunes a 4.492 el martes. El ministro de Minería dijo que lo más fuerte será en estos días y que después bajará. Antes se esperaba para mediados de enero.",
+     "fuentes": [
+      [
+       "La Tercera: el manganeso sube el 29",
+       "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+      ],
+      [
+       "Nuevo Poder: el balance del 29",
+       "https://www.nuevopoder.cl/filtraciones-de-los-bronces-elevan-niveles-de-manganeso-en-bocatoma-san-enrique/"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "fecha": "2026-12-28",
    "titular": "El manganeso baja a 0,391, pero sigue una filtración ácida hacia un estero que llega al Mapocho",
@@ -1343,8 +1423,12 @@
    "texto": "La prueba más dura para las piscinas y las bombas. Es cuando más probable sería otro derrame.",
    "tipo": "fijada",
    "estado": "cambio",
-   "nota": "El 26, el ministro de Minería dijo que lo más fuerte ya habría pasado, según la Dirección Meteorológica. Aún se esperan alzas con el calor, menores que las de diciembre.",
+   "nota": "El 29, el ministro de Minería dijo que lo más fuerte del deshielo será en estos días y que después bajará, no a mediados de enero. El 26 había dicho que lo peor ya habría pasado.",
    "fuentes": [
+    [
+     "La Tercera: el manganeso sube el 29",
+     "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+    ],
     [
      "La Tercera: el máximo de deshielo",
      "https://www.latercera.com/nacional/noticia/emergencia-en-los-bronces-tranque-perez-caldera-dejara-de-recibir-liquidos-y-gobierno-alerta-por-peak-de-deshielos-a-mediados-de-enero/"
