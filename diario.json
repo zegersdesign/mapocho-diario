@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T15:22:53-03:00",
+ "actualizado": "2026-12-29T16:05:01-03:00",
  "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que el deshielo arrastró restos del derrame del 19 y que lo más fuerte del deshielo será en estos días. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -1814,6 +1814,303 @@
   {
    "fecha": "2026-12-25",
    "texto": "Hay dos paralizaciones distintas, la del tribunal y la de Sernageomin. Que venza una no significa que la mina vuelva a operar."
+  }
+ ],
+ "voces": [
+  {
+   "fecha": "2026-12-29",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "El alza del manganeso se debió a que una tubería no alcanzó a desviar toda el agua del deshielo y arrastró restos ácidos del derrame del 19.",
+   "fuentes": [
+    [
+     "La Tercera: el manganeso sube el 29",
+     "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+    ],
+    [
+     "Nuevo Poder: el balance del 29",
+     "https://www.nuevopoder.cl/filtraciones-de-los-bronces-elevan-niveles-de-manganeso-en-bocatoma-san-enrique/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "Espera tener en enero un fondo para agricultores y que los primeros pagos lleguen en el verano. El fondo aún no existe.",
+   "fuentes": [
+    [
+     "Meganoticias: el fondo para agricultores",
+     "https://www.meganoticias.cl/nacional/539741-fondo-compensacion-agricultores-derrames-los-bronces-rio-mapocho-29-12-2026.html"
+    ],
+    [
+     "Nuevo Poder: el fondo sigue en estudio",
+     "https://www.nuevopoder.cl/gobierno-negocia-fondo-de-compensacion-con-anglo-american-y-espera-pagos-en-enero/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "quien": "Francisca Toledo",
+   "cargo": "Ministra del Medio Ambiente",
+   "grupo": "gobierno",
+   "dijo": "Espera tener hacia fines de marzo un primer informe del daño ambiental.",
+   "fuentes": [
+    [
+     "La Tercera: el informe del daño, a fines de marzo",
+     "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/"
+    ],
+    [
+     "Cooperativa: la vocería del 29",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/ministro-mas-califico-como-filtracion-nueva-caida-de-contaminantes-de/2026-12-29/105049.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "quien": "May Chomali",
+   "cargo": "Ministra de Salud",
+   "grupo": "gobierno",
+   "dijo": "Los alimentos cosechados en la Región Metropolitana son seguros y no hay reportes oficiales de intoxicados.",
+   "fuentes": [
+    [
+     "T13: la ministra de Salud y los alimentos",
+     "https://www.t13.cl/noticia/nacional/ministra-salud-asegura-son-seguros-alimentos-cosechados-region-metropolitana-28-12-2026"
+    ],
+    [
+     "BioBioChile: el plan de Salud para la cuenca",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/crisis-del-mapocho-chomali-anuncia-plan-enfocado-en-la-salud-seguridad-de-alimentos-y-medio-ambiente.shtml"
+    ],
+    [
+     "Diario Financiero: los ministros ante la comisión",
+     "https://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "quien": "Claudio Orrego",
+   "cargo": "Gobernador Metropolitano",
+   "grupo": "region",
+   "dijo": "Pide decretar estado de catástrofe, junto con la oposición.",
+   "fuentes": [
+    [
+     "Diario Financiero: los ministros ante la comisión",
+     "https://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros"
+    ],
+    [
+     "El Mostrador: la comisión y las filtraciones",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
+    ],
+    [
+     "Cooperativa: piden estado de catástrofe",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-gore-metropolitano-y-oposicion-piden-decretar/2026-12-28/141228.html"
+    ],
+    [
+     "T13: por qué no hay estado de catástrofe",
+     "https://www.t13.cl/noticia/nacional/gobierno-rechaza-declarar-estado-catastrofe-por-contaminacion-al-mapocho-28-12-2026"
+    ],
+    [
+     "Pauta: especialistas de Codelco siguen las obras",
+     "https://www.pauta.cl/actualidad/2026/12/28/gobierno-incorpora-a-especialistas-de-codelco-para-supervisar-medidas-de-control-en-los-bronces.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "quien": "Familia de la mujer herida",
+   "cargo": "Madre de la afectada",
+   "grupo": "ciudadanos",
+   "dijo": "Culpa a Carabineros por la herida de su hija en una protesta. No está confirmado quién disparó.",
+   "fuentes": [
+    [
+     "T13: qué dijo el fiscal sobre la mujer herida",
+     "https://www.t13.cl/noticia/nacional/mujer-recibe-perdigon-medio-marcha-ambientalista-contra-contaminacion-del-mapoc-29-12-2026"
+    ],
+    [
+     "BioBioChile: la mujer herida en la protesta",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml"
+    ],
+    [
+     "24 Horas: la herida y los disturbios",
+     "https://www.24horas.cl/actualidad/nacional/mujer-operada-recibir-perdigon-cuello-marcha-contaminacion-mapocho"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-27",
+   "quien": "José Antonio Kast",
+   "cargo": "Presidente de la República",
+   "grupo": "gobierno",
+   "dijo": "Los equipos del Gobierno seguirán desplegados hasta que pase el riesgo del deshielo. Culpó a Anglo American de la crisis.",
+   "fuentes": [
+    [
+     "Diario Financiero: Kast extiende el despliegue",
+     "https://www.df.cl/economia-y-politica/politica/los-bronces-kast-extiende-despliegue-ante-la-emergencia-y-gobierno"
+    ],
+    [
+     "Meganoticias: el balance del Presidente",
+     "https://www.meganoticias.cl/nacional/539590-presidente-jose-antonio-kast-culpa-anglo-american-derrame-contaminacion-rio-mapocho-27-12-2026.html"
+    ],
+    [
+     "El Mostrador: Kast reconoce que la crisis sigue",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/27/kast-reconoce-que-la-crisis-del-mapocho-continua-tenemos-que-encontrar-la-solucion"
+    ],
+    [
+     "Canal 9: agua segura y sin nuevas descargas",
+     "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
+    ],
+    [
+     "24 Horas: el puesto de mando del Ejército",
+     "https://www.24horas.cl/actualidad/nacional/ejercito-instala-puesto-de-mando-en-los-bronces-base-ya-esta-operativa"
+    ],
+    [
+     "BioBioChile: la vocería del 27",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1.shtml"
+    ],
+    [
+     "Diario Financiero: la vocería del 27",
+     "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-27",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "Empezó el vaciado del tranque Pérez Caldera, que al ritmo previsto tardaría unos 70 días.",
+   "fuentes": [
+    [
+     "La Tercera: empieza el bombeo del tranque",
+     "https://www.latercera.com/nacional/noticia/los-bronces-inicia-el-bombeo-en-el-tranque-perez-caldera-y-mas-estima-que-el-proceso-podria-tardar-70-dias/"
+    ],
+    [
+     "Pauta: el ministro confirma el bombeo",
+     "https://www.pauta.cl/actualidad/2026/12/27/los-bronces-mas-confirma-inicio-del-bombeo-en-tranque-perez-caldera-que-esta-al-87-de-su-capacidad.html"
+    ],
+    [
+     "Diario Financiero: la vocería del 27",
+     "https://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo"
+    ],
+    [
+     "Canal 9: agua segura y sin nuevas descargas",
+     "https://www.canal9.cl/episodios/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-27",
+   "quien": "May Chomali",
+   "cargo": "Ministra de Salud",
+   "grupo": "gobierno",
+   "dijo": "Se abrió el riego porque el cobre y el manganeso están igual o más bajos que en los últimos diez años.",
+   "fuentes": [
+    [
+     "Redimin: por qué Salud abrió el riego",
+     "https://www.redimin.cl/chomali-defiende-acotar-a-un-predio-el-veto-a-lechugas-regadas-con-agua-del-mapocho"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "quien": "Anglo American",
+   "cargo": "La empresa",
+   "grupo": "empresa",
+   "dijo": "El pago a los afectados será aparte de lo que la justicia decida sobre su responsabilidad.",
+   "fuentes": [
+    [
+     "BioBioChile: acuerdo para definir compensaciones",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/crisis-del-mapocho-anglo-american-y-gobierno-acuerdan-trabajar-en-compensaciones-para-afectados.shtml"
+    ],
+    [
+     "La Tercera: conversaciones por las compensaciones",
+     "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-inicia-conversaciones-con-el-gobierno-para-establecer-compensaciones-a-afectados-por-emergencia/"
+    ],
+    [
+     "Meganoticias: la reunión por los agricultores",
+     "https://www.meganoticias.cl/nacional/539548-reunion-gobierno-anglo-american-compensaciones-agricultores-afectados-derrames-rio-mapocho-27-12-2026.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "quien": "Gabriel Boric",
+   "cargo": "Expresidente de la República",
+   "grupo": "oposicion",
+   "dijo": "Ofreció ayuda y propuso, con diez exministros, un fondo de compensación y evaluar un estado de catástrofe.",
+   "fuentes": [
+    [
+     "BioBioChile: las propuestas de Boric",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/boric-ofrece-colaboracion-a-kast-por-crisis-del-mapocho-y-plantea-nuevas-exigencias-a-anglo-american.shtml"
+    ],
+    [
+     "BioBioChile: la respuesta del Gobierno",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/gobierno-responde-a-propuesta-de-boric-por-crisis-del-mapocho-y-cuestiona-actuar-de-su-administracion.shtml"
+    ],
+    [
+     "Duplos: la propuesta y la respuesta",
+     "https://duplos.cl/actualidad/boric-kast-mapocho-propuestas-exministros-anglo-american-respuesta-gobierno/298599/2026/12/27/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "quien": "Lo Barnechea, Vitacura y Las Condes",
+   "cargo": "Municipalidades querellantes",
+   "grupo": "region",
+   "dijo": "Acusan daño a las aguas y entrega de información incompleta a la SMA. Es una acusación que debe probarse.",
+   "fuentes": [
+    [
+     "BioBioChile: la querella de tres municipios",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/municipios-de-lo-barnechea-vitacura-y-las-condes-interponen-querella-criminal-contra-anglo-american.shtml"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "quien": "Dirección General de Aguas",
+   "cargo": "Organismo del Estado",
+   "grupo": "gobierno",
+   "dijo": "Los niveles de cobre y manganeso hallados en el río Maipo ya se habían visto antes y no prueban que vengan del derrame.",
+   "fuentes": [
+    [
+     "T13: la DGA responde por el río Maipo",
+     "https://www.t13.cl/noticia/nacional/dga-responde-estudios-por-contaminacion-del-rio-maipo-advierte-diferencias-hast-25-12-2026"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "quien": "Duncan Wanblad",
+   "cargo": "Director ejecutivo de Anglo American",
+   "grupo": "empresa",
+   "dijo": "Pidió perdón y declaró como imputado ante la Fiscalía. Eso no significa que sea culpable.",
+   "fuentes": [
+    [
+     "Euronews: un mes de derrames",
+     "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "quien": "Anglo American",
+   "cargo": "La empresa",
+   "grupo": "empresa",
+   "dijo": "Las medidas urgentes que pide el CDE chocan con órdenes de otros organismos. Niega haber actuado con culpa o intención.",
+   "fuentes": [
+    [
+     "CNN Chile: la respuesta de la empresa al CDE",
+     "https://www.cnnchile.com/pais/anglo-american-responde-a-acusaciones-del-cde-por-emergencia-en-el-rio-mapocho-rechazo-la-existencia-de-culpa-o-dolo-en-los-cargos-en-su-contra/"
+    ],
+    [
+     "Nuevo Poder: el tribunal inspecciona la mina",
+     "https://www.nuevopoder.cl/anglo-american-rechaza-medidas-del-cde-y-tribunal-ambiental-inspecciona-los-bronces/"
+    ]
+   ]
   }
  ]
 }
