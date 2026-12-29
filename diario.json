@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T17:23:18-03:00",
- "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que el deshielo arrastró restos del derrame del 19 y que lo más fuerte del deshielo será en estos días. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
+ "actualizado": "2026-12-29T20:23:01-03:00",
+ "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que ya terminó la filtración ácida, pero que el deshielo aún puede arrastrar restos. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
    "estado": "espera",
@@ -102,9 +102,13 @@
   "rio": {
    "estado": "alerta",
    "titular": "El manganeso volvió a subir y el daño de fondo no se conoce",
-   "texto": "El 29, el manganeso en San Enrique subió a 0,582 mg por litro. Es casi el triple del máximo para riego. Sigue una filtración ácida pequeña al estero San Francisco. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Se investiga la muerte de aves y peces en una laguna de Las Condes, y Salud halló manganeso sobre la norma de riego en el Maipo. Ningún caso tiene relación probada con el derrame.",
+   "texto": "El 29, el manganeso en San Enrique subió a 0,582 mg por litro. Es casi el triple del máximo para riego. El ministro de Minería dice que ya no hay filtración ácida. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Se investiga la muerte de aves y peces en una laguna de Las Condes, y Salud halló manganeso sobre la norma de riego en el Maipo. Ningún caso tiene relación probada con el derrame.",
    "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "24 Horas: el ministro dice que terminó la filtración",
+     "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
+    ],
     [
      "La Tercera: el informe del daño, a fines de marzo",
      "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/"
@@ -189,10 +193,18 @@
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Mina detenida, con una filtración pequeña activa",
-   "texto": "Siguen saliendo restos ácidos hacia el estero San Francisco, cerca de 1 litro por segundo, según el ministro de Minería. La empresa aún no puede apartar el agua limpia de Los Machos. Espera tener listas otra tubería y bombas el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera podría tardar unos 70 días. Sernageomin quiere terminar en enero. La SMA dio cinco días para retirar el líquido de los diques.",
+   "titular": "Mina detenida, y el ministro dice que terminó la filtración",
+   "texto": "El 29, el ministro de Minería dijo que ya no hay filtración ácida al estero San Francisco. El deshielo aún puede arrastrar restos. La empresa aún no puede apartar el agua limpia de Los Machos. Espera lograrlo el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera podría tardar unos 70 días. Sernageomin quiere terminar en enero. La SMA dio cinco días para retirar el líquido de los diques.",
    "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "24 Horas: el ministro dice que terminó la filtración",
+     "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
+    ],
+    [
+     "Diario Financiero: la nueva visita a la mina",
+     "https://www.df.cl/empresas/medio-ambiente/tras-nueva-visita-a-los-bronces-ministro-mas-asegura-que-ya-no-hay"
+    ],
     [
      "Diario Financiero: la SMA y Sernageomin ante la comisión",
      "https://www.df.cl/empresas/actualidad/sma-contabiliza-16-derrames-en-los-bronces-y-junto-a-sernageomin-alertan"
@@ -346,9 +358,17 @@
   "autoridades": {
    "estado": "espera",
    "titular": "La SMA y Sernageomin dicen que les faltan recursos",
-   "texto": "Una comisión de diputados revisa si el Estado previno, fiscalizó y reaccionó a tiempo. Tiene 60 días. El 28 fueron cinco ministros y el gobernador Orrego. El 29, la SMA dijo que con su personal es imposible fiscalizar para prevenir, y Sernageomin contó que hace menos fiscalizaciones. Orrego y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora. El Gobierno propone duplicar las multas ambientales más altas. Es un proyecto, no una ley vigente.",
+   "texto": "Una comisión de diputados revisa si el Estado previno, fiscalizó y reaccionó a tiempo. Tiene 60 días. El 29, la SMA dijo que con su personal es imposible fiscalizar para prevenir, y Sernageomin contó que hace menos fiscalizaciones. El ministro de Minería dice que no faltan recursos. Orrego y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora. El Gobierno propone duplicar las multas ambientales más altas. Es un proyecto, no una ley vigente.",
    "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "24 Horas: el ministro dice que terminó la filtración",
+     "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
+    ],
+    [
+     "Diario Financiero: la nueva visita a la mina",
+     "https://www.df.cl/empresas/medio-ambiente/tras-nueva-visita-a-los-bronces-ministro-mas-asegura-que-ya-no-hay"
+    ],
     [
      "Diario Financiero: la SMA y Sernageomin ante la comisión",
      "https://www.df.cl/empresas/actualidad/sma-contabiliza-16-derrames-en-los-bronces-y-junto-a-sernageomin-alertan"
@@ -583,8 +603,20 @@
     },
     {
      "tema": "faena",
-     "texto": "El ministro de Minería dice que la tubería que desvía el deshielo no dio abasto. El lunes, cerca del 5 % cayó al estero San Francisco y arrastró restos ácidos del 19. Sigue la filtración de cerca de 1 litro por segundo. El deshielo subió de 4.182 a 4.492 metros cúbicos por hora. Lo más fuerte será estos días.",
+     "texto": "El ministro de Minería visitó la mina en la tarde y dijo que ya no hay filtración ácida al estero San Francisco. Pero el deshielo superó la tubería que lo desvía. Esa agua corre por el cauce antiguo y puede tocar restos ácidos. Antes contó que el lunes cayó al estero cerca del 5 %. Lo más fuerte será estos días.",
      "fuentes": [
+      [
+       "24 Horas: el ministro dice que terminó la filtración",
+       "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
+      ],
+      [
+       "Diario Financiero: la nueva visita a la mina",
+       "https://www.df.cl/empresas/medio-ambiente/tras-nueva-visita-a-los-bronces-ministro-mas-asegura-que-ya-no-hay"
+      ],
+      [
+       "El Mostrador: el video y la visita del 29",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/29/registro-inedito-en-faena-los-bronces-confirma-que-emergencia-no-ha-sido-superada"
+      ],
       [
        "La Tercera: el manganeso sube el 29",
        "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
@@ -625,11 +657,19 @@
     },
     {
      "tema": "autoridades",
-     "texto": "El jefe de la SMA dijo a los diputados que, con su personal, es imposible fiscalizar para prevenir. Tiene 10 fiscalizadores para toda la Región Metropolitana. El director interino de Sernageomin dijo que sus fiscalizaciones bajaron de 13.000 al año a 9.500 este año, con recortes que vienen desde la pandemia.",
+     "texto": "El jefe de la SMA dijo a los diputados que, con su personal, es imposible fiscalizar para prevenir: hay 10 fiscalizadores para toda la Región Metropolitana. Sernageomin contó que bajó de 13.000 fiscalizaciones al año a 9.500. El ministro de Minería respondió que no faltan recursos para fiscalizar un caso así.",
      "fuentes": [
       [
        "Diario Financiero: la SMA y Sernageomin ante la comisión",
        "https://www.df.cl/empresas/actualidad/sma-contabiliza-16-derrames-en-los-bronces-y-junto-a-sernageomin-alertan"
+      ],
+      [
+       "24 Horas: el ministro dice que terminó la filtración",
+       "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
+      ],
+      [
+       "Diario Financiero: la nueva visita a la mina",
+       "https://www.df.cl/empresas/medio-ambiente/tras-nueva-visita-a-los-bronces-ministro-mas-asegura-que-ya-no-hay"
       ]
      ]
     },
@@ -1845,6 +1885,53 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2026-12-29",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "Ya no hay filtración ácida en el punto donde la había el día anterior. El riesgo sigue, porque el agua del deshielo puede tocar zonas con restos de ácido.",
+   "fuentes": [
+    [
+     "24 Horas: el ministro dice que terminó la filtración",
+     "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
+    ],
+    [
+     "Diario Financiero: la nueva visita a la mina",
+     "https://www.df.cl/empresas/medio-ambiente/tras-nueva-visita-a-los-bronces-ministro-mas-asegura-que-ya-no-hay"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "No faltan recursos para una fiscalización como esta, y eso no sirve de excusa. Fue su respuesta al jefe de la SMA.",
+   "fuentes": [
+    [
+     "24 Horas: el ministro dice que terminó la filtración",
+     "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
+    ],
+    [
+     "Diario Financiero: la nueva visita a la mina",
+     "https://www.df.cl/empresas/medio-ambiente/tras-nueva-visita-a-los-bronces-ministro-mas-asegura-que-ya-no-hay"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "La situación no está controlada, aunque está bastante más estable. Los próximos días importan por la fuerza del deshielo.",
+   "fuentes": [
+    [
+     "BioBioChile: el ministro dice que no está controlada",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/29/mas-sale-al-paso-de-dichos-de-manalich-por-bomba-atomica-y-reconoce-que-situacion-no-esta-controlada.shtml"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-29",
    "quien": "Emanuel Ibarra",
