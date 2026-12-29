@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T23:23:00-03:00",
+ "actualizado": "2026-12-29T01:23:06-03:00",
  "resumen": "El agua de la llave es segura y el manganeso del río bajó a 0,391 mg por litro. Pero el ministro de Minería confirmó que un líquido ácido sigue filtrándose hacia el estero San Francisco, que llega al Mapocho. Es cerca de 1 litro por segundo, mucho menos que en los derrames grandes. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -94,9 +94,13 @@
   "rio": {
    "estado": "alerta",
    "titular": "El agua mejora, el daño de fondo no se conoce",
-   "texto": "El 28, el manganeso en San Enrique bajó a 0,391 mg por litro. Todavía es casi el doble del máximo para riego. Sigue una filtración ácida pequeña hacia el estero San Francisco. Un experto de la UC advierte que recuperar el ecosistema puede tardar años. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes, sin relación confirmada con el derrame. En el río Maipo, Salud halló manganeso sobre la norma de riego, sin relación probada con el derrame.",
-   "fecha": "2026-12-28",
+   "texto": "El 28, el manganeso en San Enrique bajó a 0,391 mg por litro. Todavía es casi el doble del máximo para riego. Sigue una filtración ácida pequeña hacia el estero San Francisco. La Fiscalía investiga la muerte de patos, cisnes y peces en una laguna de Las Condes, sin relación confirmada con el derrame. En el río Maipo, Salud halló manganeso sobre la norma de riego, sin relación probada con el derrame. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar.",
+   "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "La Tercera: las nuevas exigencias de la SMA",
+     "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+    ],
     [
      "BioBioChile: la vocería del 28",
      "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
@@ -162,9 +166,13 @@
   "faena": {
    "estado": "alerta",
    "titular": "Mina detenida, con una filtración pequeña activa",
-   "texto": "El 28, el ministro de Minería confirmó que sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo. La empresa dice que son restos del 19 de diciembre. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. El vaciado del tranque Pérez Caldera podría tardar unos 70 días. Las piscinas de ácido están al 52 % y seis de las 12 medidas de Sernageomin están listas.",
-   "fecha": "2026-12-28",
+   "texto": "El 28, el ministro de Minería confirmó que sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo. La empresa dice que son restos del 19 de diciembre. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. El vaciado del tranque Pérez Caldera podría tardar unos 70 días. Las piscinas de ácido están al 52 %. La SMA dio cinco días para retirar el líquido que queda en los diques.",
+   "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "La Tercera: las nuevas exigencias de la SMA",
+     "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+    ],
     [
      "El Mostrador: la comisión y las filtraciones",
      "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
@@ -516,6 +524,16 @@
      ]
     },
     {
+     "tema": "rio",
+     "texto": "La SMA ordenó a la empresa medir metales desde la zona de la mina hasta donde el río Maipo llega al mar. Incluye agua, barro del fondo, suelos agrícolas, pozos y humedales. También debe retirar en cinco días el líquido que queda en los diques. El primer informe es para el 4 de enero, según La Tercera.",
+     "fuentes": [
+      [
+       "La Tercera: las nuevas exigencias de la SMA",
+       "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+      ]
+     ]
+    },
+    {
      "tema": "autoridades",
      "texto": "Partió la comisión investigadora de la Cámara, con tres ministros y el gobernador Orrego. Él y la oposición piden estado de catástrofe. El Gobierno lo descarta por ahora: el ministro de Minería dice que la emergencia está más estable, aunque no controlada. Dos especialistas de Codelco seguirán las obras.",
      "fuentes": [
@@ -562,24 +580,6 @@
       [
        "Meganoticias: el comunicado desde Londres",
        "https://www.meganoticias.cl/nacional/539648-ceo-de-anglo-american-aborda-desde-londres-la-crisis-del-mapocho-28-12-2026.html"
-      ]
-     ]
-    },
-    {
-     "tema": "informacion",
-     "texto": "En la tarde hubo otra protesta por el río en Plaza Baquedano. No tenía autorización, y Carabineros le cerró el paso. Partió tranquila, según T13. Después hubo objetos lanzados contra Carabineros, que usó agua y gases. Las notas revisadas no dan cifras de asistentes, detenidos ni heridos.",
-     "fuentes": [
-      [
-       "T13: la protesta en Plaza Baquedano",
-       "https://www.t13.cl/noticia/nacional/realizan-protesta-por-contaminacion-rio-mapocho-plaza-baquedano-28-12-2026"
-      ],
-      [
-       "Meganoticias: los incidentes",
-       "https://www.meganoticias.cl/nacional/539692-protestas-anglo-american-desmanes-enfrentamientos-plaza-baquedano-28-12-2026.html"
-      ],
-      [
-       "La Tercera: la protesta y sus motivos",
-       "https://www.latercera.com/nacional/noticia/protesta-contra-anglo-american-y-ataque-de-eeuu-a-cuba-deriva-en-incidentes-en-plaza-baquedano/"
       ]
      ]
     }
@@ -1241,6 +1241,38 @@
     [
      "Redimin: las medidas que ordenó el tribunal",
      "https://www.redimin.cl/tribunal-ambiental-ordena-nuevas-medidas-contra-anglo-american-y-advierte-riesgo-de-dano-irreparable-en-el-rio-mapocho"
+    ]
+   ],
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "retiro-diques",
+   "fecha": "2027-01-02",
+   "cuando": "Hacia el 2 de enero",
+   "titulo": "Retirar el líquido que queda en los diques",
+   "texto": "La SMA dio cinco días corridos a la empresa, en una resolución del 28 de diciembre. La fecha exacta depende de cuándo se notificó.",
+   "fuentes": [
+    [
+     "La Tercera: las nuevas exigencias de la SMA",
+     "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+    ]
+   ],
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "informe-monitoreo",
+   "fecha": "2027-01-04",
+   "cuando": "4 de enero",
+   "titulo": "Primer informe del agua, los suelos y los pozos",
+   "texto": "La empresa debe entregar a la SMA las mediciones hechas desde la zona de la mina hasta la desembocadura del Maipo. Después habrá un informe cada semana.",
+   "fuentes": [
+    [
+     "La Tercera: las nuevas exigencias de la SMA",
+     "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
     ]
    ],
    "tipo": "fijada",
