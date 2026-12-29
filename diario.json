@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T16:05:01-03:00",
+ "actualizado": "2026-12-29T16:27:45-03:00",
  "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que el deshielo arrastró restos del derrame del 19 y que lo más fuerte del deshielo será en estos días. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -433,10 +433,22 @@
   },
   "informacion": {
    "estado": "espera",
-   "titular": "Hay reporte diario, pero los laboratorios difieren",
-   "texto": "El Gobierno publica cada día el estado del agua, y la DGA suma 14 campañas de muestreo públicas. En el río Maipo, la DGA advirtió que dos laboratorios difieren cerca de 700 % en el cobre medido en un mismo punto. No encontré publicados resultados de suelos ni de sedimentos.",
-   "fecha": "2026-12-25",
+   "titular": "Salud abre un sitio con las mediciones del agua",
+   "texto": "El 29, Salud abrió un sitio público que junta mediciones de la cuenca del Mapocho. Ya trae datos de metales en el agua. Faltan varios organismos y se irán sumando análisis de alimentos, suelos y sedimentos. El Gobierno también publica un reporte diario. En el río Maipo, la DGA advirtió que dos laboratorios difieren cerca de 700 % en el cobre de un mismo punto. No pude revisar el sitio nuevo por dentro.",
+   "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "La Tercera: cómo funciona la plataforma",
+     "https://www.latercera.com/nacional/noticia/como-funcionara-la-plataforma-publica-con-mediciones-del-mapocho-que-kast-le-instruyo-a-chomali/"
+    ],
+    [
+     "BioBioChile: el nuevo sitio de Salud",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/nuevo-sitio-del-minsal-permitira-revisar-datos-del-rio-mapocho-en-medio-de-emergencia-ambiental.shtml"
+    ],
+    [
+     "Cooperativa: Salud lanza la plataforma",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/minsal-lanza-plataforma-de-monitoreo-del-rio-mapocho/2026-12-29/132458.html"
+    ],
     [
      "Gobierno: Reporte Mapocho",
      "https://www.gob.cl/reportemapocho/"
@@ -563,7 +575,7 @@
     },
     {
      "tema": "faena",
-     "texto": "El ministro de Minería explicó el alza: una tubería que desvía el agua del deshielo no alcanzó a llevarla toda. El lunes, cerca del 5 % cayó al estero San Francisco y arrastró restos ácidos del derrame del 19. Sigue la filtración de cerca de 1 litro por segundo. El Gobierno exige a la empresa reforzar el desvío.",
+     "texto": "El ministro de Minería dice que la tubería que desvía el deshielo no dio abasto. El lunes, cerca del 5 % cayó al estero San Francisco y arrastró restos ácidos del 19. Sigue la filtración de cerca de 1 litro por segundo. El deshielo subió de 4.182 a 4.492 metros cúbicos por hora. Lo más fuerte será estos días.",
      "fuentes": [
       [
        "La Tercera: el manganeso sube el 29",
@@ -586,20 +598,6 @@
       [
        "BioBioChile: las fallas del desvío y la tubería",
        "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/29/agua-limpia-que-se-vuelve-acido-y-tuberia-que-se-rompe-a-diario-las-fallas-cronicas-de-anglo-american.shtml"
-      ]
-     ]
-    },
-    {
-     "tema": "rio",
-     "texto": "El deshielo aumentó: pasó de 4.182 metros cúbicos por hora el lunes a 4.492 el martes. El ministro de Minería dijo que lo más fuerte será en estos días y que después bajará. Antes se esperaba para mediados de enero.",
-     "fuentes": [
-      [
-       "La Tercera: el manganeso sube el 29",
-       "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
-      ],
-      [
-       "Nuevo Poder: el balance del 29",
-       "https://www.nuevopoder.cl/filtraciones-de-los-bronces-elevan-niveles-de-manganeso-en-bocatoma-san-enrique/"
       ]
      ]
     },
@@ -628,6 +626,24 @@
       [
        "Cooperativa: la vocería del 29",
        "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/ministro-mas-califico-como-filtracion-nueva-caida-de-contaminantes-de/2026-12-29/105049.html"
+      ]
+     ]
+    },
+    {
+     "tema": "informacion",
+     "texto": "El Ministerio de Salud abrió un sitio público con las mediciones de la cuenca del Mapocho. Partió con datos de Salud de la Región Metropolitana y de la DGA. Después sumará los de otros organismos, con análisis de alimentos, suelos y sedimentos. Reúne 2.555 resultados de 81 puntos hasta el 27, según La Tercera.",
+     "fuentes": [
+      [
+       "La Tercera: cómo funciona la plataforma",
+       "https://www.latercera.com/nacional/noticia/como-funcionara-la-plataforma-publica-con-mediciones-del-mapocho-que-kast-le-instruyo-a-chomali/"
+      ],
+      [
+       "BioBioChile: el nuevo sitio de Salud",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/nuevo-sitio-del-minsal-permitira-revisar-datos-del-rio-mapocho-en-medio-de-emergencia-ambiental.shtml"
+      ],
+      [
+       "Cooperativa: Salud lanza la plataforma",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/minsal-lanza-plataforma-de-monitoreo-del-rio-mapocho/2026-12-29/132458.html"
       ]
      ]
     }
@@ -1817,6 +1833,36 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2026-12-29",
+   "quien": "May Chomali",
+   "cargo": "Ministra de Salud",
+   "grupo": "gobierno",
+   "dijo": "El agua potable es segura. Las tomas de Aguas Andinas seguirán cerradas hasta tener certeza sobre el cobre y el manganeso. También revisarán la norma del agua de riego.",
+   "fuentes": [
+    [
+     "Cooperativa: Salud lanza la plataforma",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/minsal-lanza-plataforma-de-monitoreo-del-rio-mapocho/2026-12-29/132458.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "quien": "Claudio Orrego",
+   "cargo": "Gobernador Metropolitano",
+   "grupo": "region",
+   "dijo": "Reunió a más de 100 expertos para preparar un plan de recuperación del río. Pide que Anglo American pague todos los costos y dice que la emergencia no está controlada.",
+   "fuentes": [
+    [
+     "Gobierno de Santiago: el plan de recuperación",
+     "https://www.gobiernosantiago.cl/2026/12/29/gobernador-orrego-convoca-a-mas-100-expertos-para-elaborar-plan-de-recuperacion-ambiental-del-rio-mapocho/"
+    ],
+    [
+     "Cooperativa: Salud lanza la plataforma",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/minsal-lanza-plataforma-de-monitoreo-del-rio-mapocho/2026-12-29/132458.html"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-29",
    "quien": "Daniel Mas",
