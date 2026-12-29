@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T20:22:00-03:00",
+ "actualizado": "2026-12-28T23:23:00-03:00",
  "resumen": "El agua de la llave es segura y el manganeso del río bajó a 0,391 mg por litro. Pero el ministro de Minería confirmó que un líquido ácido sigue filtrándose hacia el estero San Francisco, que llega al Mapocho. Es cerca de 1 litro por segundo, mucho menos que en los derrames grandes. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -44,11 +44,31 @@
    ]
   },
   "alimentos": {
-   "estado": "mejora",
-   "titular": "Se pueden vender lechugas, salvo de un predio",
-   "texto": "El 26, Salud levantó la prohibición de vender lechugas regadas con agua del Mapocho, salvo las de un predio de María Pinto con cobre alto. Según Agricultura, esas lechugas no se iban a vender. No se sabe si ese cobre viene del derrame. Las 19 tomas de riego están abiertas. Salud comparó los metales con los de los últimos diez años, y eso no prueba que se cumpla la norma de riego. No encontré los resultados toma por toma, ni si 36 agricultores aún deben botar sus lechugas.",
-   "fecha": "2026-12-27",
+   "estado": "alerta",
+   "titular": "Se pueden vender lechugas, pero falta medir el riego",
+   "texto": "Se pueden vender lechugas regadas con agua del Mapocho, salvo las de un predio de María Pinto. Achipia calcula un riesgo insignificante por el cadmio de las verduras. Pero del 23 al 25, el manganeso superó la norma de riego en 40 de 48 muestras, y el cobre en 26 de 35. Al 26, faltaba medir tras abrir todas las tomas. El 28, el ministro de Minería dijo que se cumple la norma de riego, pero el manganeso en San Enrique era 0,391 y el máximo es 0,20.",
+   "fecha": "2026-12-28",
    "fuentes": [
+    [
+     "Achipia: minuta técnica 15, con el agua de las tomas",
+     "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf"
+    ],
+    [
+     "BioBioChile: el Gobierno exige reforzar tuberías",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-exige-reforzar-tuberias-en-los-bronces-ante-deshielos-y-anglo-american-admite-infiltraciones.shtml"
+    ],
+    [
+     "BioBioChile: la vocería del 28",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
+    ],
+    [
+     "Cooperativa: el máximo de manganeso para riego",
+     "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/valparaiso-seremi-de-salud-refuerza-controles-sanitarios-ante/2026-12-27/134646.html"
+    ],
+    [
+     "El Mostrador: el Gobierno abre todas las tomas",
+     "https://www.elmostrador.cl/noticias/2026/12/25/gobierno-tomo-la-decision-de-abrir-todas-las-bocatomas-del-mapocho-que-permanecian-cerradas/"
+    ],
     [
      "T13: el predio de la lechuga con cobre",
      "https://www.t13.cl/noticia/nacional/gobierno-da-detalles-sobre-produccion-del-predio-una-lechuga-contaminada-no-iba-27-12-2026"
@@ -459,8 +479,16 @@
     },
     {
      "tema": "faena",
-     "texto": "Sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo, confirmó el ministro de Minería en la tarde. En la mañana, el director de Sernageomin había dicho que ya no llegaban contaminantes al río. La empresa dice que son restos del 19. Las piscinas de ácido bajaron del 60 % al 52 %.",
+     "texto": "Sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo. El ministro de Minería y la empresa dicen que son restos del 19, no una descarga nueva. Las piscinas de ácido bajaron del 60 % al 52 %. El Gobierno exigió reforzar el desvío de dos esteros: cerca del 5 % del agua lo sobrepasa.",
      "fuentes": [
+      [
+       "BioBioChile: el Gobierno exige reforzar tuberías",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-exige-reforzar-tuberias-en-los-bronces-ante-deshielos-y-anglo-american-admite-infiltraciones.shtml"
+      ],
+      [
+       "Meganoticias: el ministro descarta nuevas descargas",
+       "https://www.meganoticias.cl/nacional/539693-ministro-daniel-mas-descargas-los-bronces-filtraciones-anglo-american-contaminacion-28-12-2026.html"
+      ],
       [
        "El Mostrador: la comisión y las filtraciones",
        "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
@@ -735,8 +763,12 @@
     },
     {
      "tema": "alimentos",
-     "texto": "Salud levantó la prohibición de vender lechugas regadas con agua del Mapocho, salvo las de un predio en María Pinto. De 12 muestras tomadas el 11 de diciembre, una tenía cobre alto. Las 19 tomas de riego ya están abiertas.",
+     "texto": "Salud volvió a permitir la venta de lechugas regadas con agua del Mapocho, salvo las de un predio en María Pinto. Las 19 tomas de riego ya están abiertas. Un informe de Achipia muestra que, del 23 al 25, el manganeso superó la norma de riego en 40 de 48 muestras, y el cobre en 26 de 35. Faltaba medir tras la apertura.",
      "fuentes": [
+      [
+       "Achipia: minuta técnica 15, con el agua de las tomas",
+       "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf"
+      ],
       [
        "Pauta: levantan la restricción a las lechugas",
        "https://www.pauta.cl/actualidad/2026/12/26/gobierno-levanta-restriccion-para-comercializar-lechugas-regadas-con-aguas-del-mapocho-un-predio-queda-excluido.html"
