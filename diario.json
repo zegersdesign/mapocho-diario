@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T03:22:32-03:00",
+ "actualizado": "2026-12-29T07:29:06-03:00",
  "resumen": "El agua de la llave es segura y el manganeso del río bajó a 0,391 mg por litro. Pero el ministro de Minería confirmó que un líquido ácido sigue filtrándose hacia el estero San Francisco, que llega al Mapocho. Es cerca de 1 litro por segundo, mucho menos que en los derrames grandes. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -142,9 +142,13 @@
   "salud": {
    "estado": "mejora",
    "titular": "Sin personas intoxicadas registradas",
-   "texto": "Salud recomienda lavar frutas y verduras con agua potable. Abrir los canales de riego no significa que el agua del río sirva para beber o bañarse. La agencia de inocuidad de alimentos, Achipia, estima en menos de 1 % el riesgo de efectos dañinos, incluso con alta exposición. Los controles seguirán varios meses. El 28, Salud presentó un plan de largo plazo para la cuenca, junto con Agricultura y Medio Ambiente, todavía sin plazos conocidos.",
-   "fecha": "2026-12-28",
+   "texto": "El 28, la ministra de Salud dijo que no hay denuncias ni reportes oficiales de intoxicados. Las urgencias por problemas del estómago eran 39,1 de cada mil atenciones. Lo esperado era 45,2. Salud recomienda lavar frutas y verduras con agua potable. Abrir los canales de riego no significa que el agua del río sirva para beber o bañarse. Achipia estima en menos de 1 % el riesgo de efectos dañinos por los alimentos. Los controles seguirán varios meses.",
+   "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "Diario Financiero: los ministros ante la comisión",
+     "https://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros"
+    ],
     [
      "Redimin: la excepción y los consejos de Salud",
      "https://www.redimin.cl/minsal-levanta-prohibicion-de-venta-de-lechugas-regadas-con-aguas-del-mapocho-salvo-en-un-predio"
@@ -249,10 +253,14 @@
   },
   "penal": {
    "estado": "espera",
-   "titular": "Una querella más, nadie formalizado",
-   "texto": "Lo Barnechea, Vitacura y Las Condes presentaron una querella contra la empresa Anglo American Sur. Se suma a las del Consejo de Defensa del Estado y del Gobierno, dirigidas a dos ejecutivos de la mina. El director ejecutivo mundial declaró como imputado el 23. No encontré a nadie formalizado, y todos se presumen inocentes.",
-   "fecha": "2026-12-26",
+   "titular": "La PDI reúne correos, nadie formalizado",
+   "texto": "El 28, la PDI obtuvo correos y registros de cámaras en oficinas de gerencia de la empresa, según Meganoticias. La empresa los entregó de forma voluntaria. Hay querellas del Consejo de Defensa del Estado, del Gobierno y de tres municipios. El director ejecutivo mundial declaró como imputado el 23. No encontré a nadie formalizado, y todos se presumen inocentes.",
+   "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "Meganoticias: la PDI obtiene correos y cámaras",
+     "https://www.meganoticias.cl/nacional/539697-pdi-oficinas-gerenciales-anglo-american-correos-electronicos-camaras-28-12-2026.html"
+    ],
     [
      "BioBioChile: la querella de tres municipios",
      "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/municipios-de-lo-barnechea-vitacura-y-las-condes-interponen-querella-criminal-contra-anglo-american.shtml"
@@ -294,9 +302,13 @@
   "autoridades": {
    "estado": "espera",
    "titular": "La comisión investigadora empezó a trabajar",
-   "texto": "El 28 fue la primera sesión de los diputados que revisan si el Estado previno, fiscalizó y reaccionó a tiempo. Tienen 60 días. Fueron los ministros del Interior, Minería y Medio Ambiente, y el gobernador Orrego. Él y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora. El Presidente Kast dijo que los equipos seguirán en terreno hasta fines de enero.",
-   "fecha": "2026-12-28",
+   "texto": "El 28 fue la primera sesión de los diputados que revisan si el Estado previno, fiscalizó y reaccionó a tiempo. Tienen 60 días. Fueron cinco ministros y el gobernador Orrego. Él y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora. El Gobierno propone duplicar las multas ambientales más altas, de 10 mil a 20 mil UTA. Es un proyecto, no una ley vigente. El Presidente Kast dijo que los equipos seguirán hasta fines de enero.",
+   "fecha": "2026-12-29",
    "fuentes": [
+    [
+     "Diario Financiero: los ministros ante la comisión",
+     "https://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros"
+    ],
     [
      "El Mostrador: la comisión y las filtraciones",
      "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
@@ -495,8 +507,12 @@
     },
     {
      "tema": "faena",
-     "texto": "Sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo. El ministro de Minería y la empresa dicen que son restos del 19, no una descarga nueva. Las piscinas de ácido bajaron del 60 % al 52 %. El Gobierno exigió reforzar el desvío de dos esteros: cerca del 5 % del agua lo sobrepasa.",
+     "texto": "Sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo. El ministro de Minería y la empresa dicen que son restos del 19. La SMA contó al menos 17 derrames o aportes desde el 25 de noviembre. Ordenó retirar el líquido de los diques en cinco días y medir metales hasta el mar.",
      "fuentes": [
+      [
+       "La Tercera: las nuevas exigencias de la SMA",
+       "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+      ],
       [
        "BioBioChile: el Gobierno exige reforzar tuberías",
        "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-exige-reforzar-tuberias-en-los-bronces-ante-deshielos-y-anglo-american-admite-infiltraciones.shtml"
@@ -532,19 +548,31 @@
      ]
     },
     {
-     "tema": "rio",
-     "texto": "La SMA ordenó a la empresa medir metales desde la zona de la mina hasta donde el río Maipo llega al mar. Incluye agua, barro del fondo, suelos agrícolas, pozos y humedales. También debe retirar en cinco días el líquido que queda en los diques. El primer informe es para el 4 de enero, según La Tercera.",
+     "tema": "informacion",
+     "texto": "Una mujer de 31 años quedó grave tras recibir un proyectil en el cuello en una protesta por el río. La operaron y está estable, en cuidados intensivos, dijo un fiscal a T13. Su madre culpa a Carabineros. No está confirmado quién disparó, y las notas no traen la versión de Carabineros. La PDI investiga.",
      "fuentes": [
       [
-       "La Tercera: las nuevas exigencias de la SMA",
-       "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+       "T13: qué dijo el fiscal sobre la mujer herida",
+       "https://www.t13.cl/noticia/nacional/mujer-recibe-perdigon-medio-marcha-ambientalista-contra-contaminacion-del-mapoc-29-12-2026"
+      ],
+      [
+       "BioBioChile: la mujer herida en la protesta",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml"
+      ],
+      [
+       "24 Horas: la herida y los disturbios",
+       "https://www.24horas.cl/actualidad/nacional/mujer-operada-recibir-perdigon-cuello-marcha-contaminacion-mapocho"
       ]
      ]
     },
     {
      "tema": "autoridades",
-     "texto": "Partió la comisión investigadora de la Cámara, con tres ministros y el gobernador Orrego. Él y la oposición piden estado de catástrofe. El Gobierno lo descarta por ahora: el ministro de Minería dice que la emergencia está más estable, aunque no controlada. Dos especialistas de Codelco seguirán las obras.",
+     "texto": "Partió la comisión investigadora de la Cámara, con cinco ministros y el gobernador Orrego. Él y la oposición piden estado de catástrofe. El Gobierno lo descarta por ahora. La ministra de Medio Ambiente dijo que aún no se sabe hasta dónde llega el daño al río. El Gobierno propone duplicar las multas máximas.",
      "fuentes": [
+      [
+       "Diario Financiero: los ministros ante la comisión",
+       "https://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros"
+      ],
       [
        "El Mostrador: la comisión y las filtraciones",
        "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
@@ -565,7 +593,7 @@
     },
     {
      "tema": "alimentos",
-     "texto": "La ministra de Salud dijo que son seguros los alimentos cosechados en la Región Metropolitana. También presentó un plan de mediano y largo plazo para la cuenca del Mapocho, con Agricultura y Medio Ambiente. Busca prevenir riesgos, vigilar y mejorar las normas. No encontré plazos ni presupuesto.",
+     "texto": "La ministra de Salud dijo que son seguros los alimentos cosechados en la Región Metropolitana y que no hay reportes oficiales de intoxicados. Las urgencias por problemas del estómago están bajo lo esperado. Presentó un plan de largo plazo para la cuenca del Mapocho. No encontré plazos ni presupuesto.",
      "fuentes": [
       [
        "T13: la ministra de Salud y los alimentos",
@@ -574,13 +602,21 @@
       [
        "BioBioChile: el plan de Salud para la cuenca",
        "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/crisis-del-mapocho-chomali-anuncia-plan-enfocado-en-la-salud-seguridad-de-alimentos-y-medio-ambiente.shtml"
+      ],
+      [
+       "Diario Financiero: los ministros ante la comisión",
+       "https://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros"
       ]
      ]
     },
     {
-     "tema": "plata",
-     "texto": "El director ejecutivo mundial de Anglo American, Duncan Wanblad, anunció un equipo de la empresa para investigar las causas de la emergencia. No dijo quiénes lo formarán ni cuándo terminará. También dice que buscan la forma más rápida de entregar ayuda a los afectados. Aún no hay montos ni fechas.",
+     "tema": "penal",
+     "texto": "La PDI obtuvo correos y registros de cámaras en oficinas de gerencia de Anglo American, según Meganoticias. La empresa los entregó de forma voluntaria. Aparte, su director ejecutivo mundial anunció un equipo propio para investigar las causas y dijo que busca dar ayuda rápido. Aún no hay montos ni fechas.",
      "fuentes": [
+      [
+       "Meganoticias: la PDI obtiene correos y cámaras",
+       "https://www.meganoticias.cl/nacional/539697-pdi-oficinas-gerenciales-anglo-american-correos-electronicos-camaras-28-12-2026.html"
+      ],
       [
        "CNN Chile: la empresa investigará las causas",
        "https://www.cnnchile.com/pais/ceo-global-de-anglo-american-anuncia-investigacion-por-crisis-de-los-bronces-y-compromete-entrega-de-fondos-de-ayuda-a-afectados/"
@@ -1231,7 +1267,7 @@
    "texto": "En Santiago, a las 13:00 y a las 16:00. Citó a cinco ministros y al gobernador, y propuso visitar la mina y los campos afectados.",
    "tipo": "fijada",
    "estado": "cumplido",
-   "nota": "Se hizo el 28. Fueron los ministros del Interior, Minería y Medio Ambiente, y el gobernador. Los de Salud y Agricultura estaban citados para la tarde del mismo día. La comisión planea visitar la mina y campos afectados.",
+   "nota": "Se hizo el 28. Fueron los ministros del Interior, Minería, Medio Ambiente, Salud y Agricultura, y el gobernador. La comisión planea visitar la mina y campos afectados.",
    "fuentes": [
     [
      "Radio Paulina: la comisión investigadora",
@@ -1244,6 +1280,10 @@
     [
      "El Mostrador: la comisión y las filtraciones",
      "https://www.elmostrador.cl/noticias/pais/2026/12/28/los-bronces-gobierno-enfrenta-criticas-en-comision-investigadora-y-confirma-nuevas-filtraciones"
+    ],
+    [
+     "Diario Financiero: los ministros ante la comisión",
+     "https://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros"
     ]
    ]
   },
