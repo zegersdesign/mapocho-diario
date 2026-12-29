@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T11:22:57-03:00",
+ "actualizado": "2026-12-29T11:24:01-03:00",
  "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que el deshielo arrastró restos del derrame del 19 y que lo más fuerte del deshielo será en estos días. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -539,7 +539,7 @@
     },
     {
      "tema": "faena",
-     "texto": "El ministro de Minería explicó el alza: una tubería que desvía el agua del deshielo no alcanzó a llevarla toda. Cerca del 5 % cayó al estero San Francisco y arrastró restos ácidos del derrame del 19. También sigue la filtración de cerca de 1 litro por segundo. El Gobierno exige a la empresa reforzar el desvío.",
+     "texto": "El ministro de Minería explicó el alza: una tubería que desvía el agua del deshielo no alcanzó a llevarla toda. El lunes, cerca del 5 % cayó al estero San Francisco y arrastró restos ácidos del derrame del 19. Sigue la filtración de cerca de 1 litro por segundo. El Gobierno exige a la empresa reforzar el desvío.",
      "fuentes": [
       [
        "La Tercera: el manganeso sube el 29",
