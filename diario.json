@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T01:23:06-03:00",
+ "actualizado": "2026-12-29T03:22:32-03:00",
  "resumen": "El agua de la llave es segura y el manganeso del río bajó a 0,391 mg por litro. Pero el ministro de Minería confirmó que un líquido ácido sigue filtrándose hacia el estero San Francisco, que llega al Mapocho. Es cerca de 1 litro por segundo, mucho menos que en los derrames grandes. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -166,7 +166,7 @@
   "faena": {
    "estado": "alerta",
    "titular": "Mina detenida, con una filtración pequeña activa",
-   "texto": "El 28, el ministro de Minería confirmó que sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo. La empresa dice que son restos del 19 de diciembre. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. El vaciado del tranque Pérez Caldera podría tardar unos 70 días. Las piscinas de ácido están al 52 %. La SMA dio cinco días para retirar el líquido que queda en los diques.",
+   "texto": "Sigue saliendo líquido ácido hacia el estero San Francisco, cerca de 1 litro por segundo, según el ministro de Minería el 28. La empresa informó que apareció el 23 y sumó unos 184 mil litros hasta el 25. Dice que son restos del 19. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera podría tardar unos 70 días. Las piscinas de ácido están al 52 %. La SMA dio cinco días para retirar el líquido de los diques.",
    "fecha": "2026-12-29",
    "fuentes": [
     [
@@ -236,6 +236,14 @@
     [
      "BioBioChile: la vocería del 27",
      "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1.shtml"
+    ],
+    [
+     "BioBioChile: el informe de la empresa a la SMA",
+     "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/28/parche-de-anglo-american-duro-menos-de-16-horas-acido-volvio-a-filtrarse-a-afluente-del-mapocho.shtml"
+    ],
+    [
+     "La Tercera: la descarga durante Navidad",
+     "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-reporto-descarga-de-86-mil-litros-de-solucion-acida-al-estero-san-francisco-durante-navidad/"
     ]
    ]
   },
@@ -889,7 +897,7 @@
     },
     {
      "tema": "faena",
-     "texto": "El ministro de Minería dijo que la mina dejó de verter hacia el Mapocho. El Gobierno pedirá al tribunal 30 días más de paralización.",
+     "texto": "El ministro de Minería dijo que la mina dejó de verter hacia el Mapocho. Pero ese día la empresa informó a la SMA que seguía saliendo líquido ácido al estero San Francisco: unos 184 mil litros en total entre el 23 y el 25. Dice que eran restos del 19. En el estero midió 108 mg de manganeso por litro. Se supo el 28.",
      "fuentes": [
       [
        "Euronews: un mes de derrames",
@@ -898,6 +906,14 @@
       [
        "Redimin: piden 30 días más y ayuda de la ONU",
        "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho"
+      ],
+      [
+       "BioBioChile: el informe de la empresa a la SMA",
+       "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/28/parche-de-anglo-american-duro-menos-de-16-horas-acido-volvio-a-filtrarse-a-afluente-del-mapocho.shtml"
+      ],
+      [
+       "La Tercera: la descarga durante Navidad",
+       "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-reporto-descarga-de-86-mil-litros-de-solucion-acida-al-estero-san-francisco-durante-navidad/"
       ]
      ]
     },
