@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T07:24:23-03:00",
+ "actualizado": "2026-12-30T11:23:06-03:00",
  "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que ya terminó la filtración ácida, pero que el deshielo aún puede arrastrar restos. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -310,8 +310,8 @@
   "penal": {
    "estado": "espera",
    "titular": "La PDI reúne correos, nadie formalizado",
-   "texto": "El 28, la PDI obtuvo correos y registros de cámaras en oficinas de gerencia de la empresa, según Meganoticias. La empresa los entregó de forma voluntaria. Hay querellas del Consejo de Defensa del Estado, del Gobierno y de tres municipios. El director ejecutivo mundial declaró como imputado el 23. No encontré a nadie formalizado, y todos se presumen inocentes.",
-   "fecha": "2026-12-29",
+   "texto": "El 28, la PDI obtuvo correos y registros de cámaras en oficinas de gerencia de la empresa, según Meganoticias. La empresa los entregó de forma voluntaria. Hay querellas del Consejo de Defensa del Estado, del Gobierno y de tres municipios. Sernapesca también presentó una denuncia, por posible daño a los peces. El director ejecutivo mundial declaró como imputado el 23. No encontré a nadie formalizado, y todos se presumen inocentes.",
+   "fecha": "2026-12-30",
    "fuentes": [
     [
      "Meganoticias: la PDI obtiene correos y cámaras",
@@ -328,6 +328,10 @@
     [
      "Radio Concierto: las líneas de la Fiscalía",
      "https://www.concierto.cl/2026/12/ciberataque-muerte-de-animales-y-derrames-las-nuevas-lineas-de-investigacion-que-complican-a-anglo-american"
+    ],
+    [
+     "T13: los peces nativos en riesgo",
+     "https://www.t13.cl/noticia/nacional/derrame-bronces-sernapesca-advierte-posibles-danos-especies-24-12-2026"
     ]
    ]
   },
@@ -1395,7 +1399,7 @@
   },
   {
    "fecha": "2026-12-22",
-   "titular": "La empresa responde a la demanda del Estado",
+   "titular": "La empresa responde a la demanda del Estado y Sernapesca pide investigar daños a los peces",
    "puntos": [
     {
      "tema": "reparacion",
@@ -1408,6 +1412,24 @@
       [
        "Nuevo Poder: el tribunal inspecciona la mina",
        "https://www.nuevopoder.cl/anglo-american-rechaza-medidas-del-cde-y-tribunal-ambiental-inspecciona-los-bronces/"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "Se supo que Sernapesca denunció los derrames ante la justicia. Pide investigar si dañaron a los peces. Hay cuatro especies nativas en riesgo, como la carmelita y el pejerrey chileno. Ese día no vio peces muertos en las orillas que revisó. Hay reportes de peces muertos en El Monte, pero no los ha podido confirmar.",
+     "fuentes": [
+      [
+       "BioBioChile: la denuncia de Sernapesca",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/sernapesca-presenta-denuncia-por-descargas-de-los-bronces-a-rio-san-francisco-por-presencia-de-metales.shtml"
+      ],
+      [
+       "T13: los peces nativos en riesgo",
+       "https://www.t13.cl/noticia/nacional/derrame-bronces-sernapesca-advierte-posibles-danos-especies-24-12-2026"
+      ],
+      [
+       "La Tercera: el informe de Sernapesca",
+       "https://www.latercera.com/pulso/noticia/informe-de-sernapesca-advierte-sobre-acidez-y-metales-en-rios-tras-descargas-de-los-bronces-y-deriva-en-denuncia-penal/"
       ]
      ]
     }
