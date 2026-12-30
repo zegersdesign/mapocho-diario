@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T21:22:56-03:00",
+ "actualizado": "2026-12-30T00:22:31-03:00",
  "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que ya terminó la filtración ácida, pero que el deshielo aún puede arrastrar restos. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -2249,6 +2249,75 @@
    ]
   },
   {
+   "fecha": "2026-12-26",
+   "quien": "Felipe Alessandri",
+   "cargo": "Alcalde de Lo Barnechea",
+   "grupo": "region",
+   "dijo": "Los tres municipios se querellaron para buscar responsables. Quiere saber quién autorizó las descargas que llegaron al río.",
+   "fuentes": [
+    [
+     "BioBioChile: la querella de tres municipios",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/municipios-de-lo-barnechea-vitacura-y-las-condes-interponen-querella-criminal-contra-anglo-american.shtml"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "quien": "Mario Desbordes",
+   "cargo": "Alcalde de Santiago",
+   "grupo": "region",
+   "dijo": "Un daño de este tamaño muestra, a su juicio, que el trabajo se hizo mal. Su municipio actúa por la vía penal, ambiental y administrativa.",
+   "fuentes": [
+    [
+     "BioBioChile: Desbordes defiende la acción legal",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/desbordes-y-querella-contra-anglo-american-un-dano-de-esta-magnitud-evidencia-un-trabajo-mal-hecho.shtml"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "quien": "Zandra Maulén",
+   "cargo": "Alcaldesa de El Monte",
+   "grupo": "region",
+   "dijo": "Pide que el Estado mida todos los días. Dice que los mensajes cambiantes sobre las lechugas dañan la imagen de los agricultores, y que en su comuna muchos dependen de pozos.",
+   "fuentes": [
+    [
+     "Cooperativa: El Monte pide monitoreo diario",
+     "https://cooperativa.cl/noticias/pais/salud/alimentos/el-monte-exigio-monitoreo-diario-a-hortalizas-tras-reapertura-de-bocatomas/2026-12-26/192425.html"
+    ],
+    [
+     "T13: el agua en sectores rurales",
+     "https://www.t13.cl/noticia/nacional/alcaldesa-monte-advierte-no-puede-garantizar-calidad-del-agua-sectores-rurales-26-12-2026"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "quien": "Lorena Parra",
+   "cargo": "Fiscal regional Metropolitana Oriente",
+   "grupo": "justicia",
+   "dijo": "Subió a la mina con peritos de la PDI y otros fiscales para terminar pruebas que considera importantes para la investigación.",
+   "fuentes": [
+    [
+     "Meganoticias: nuevos peritajes en la mina",
+     "https://www.meganoticias.cl/nacional/539508-pdi-y-fiscalia-llegaron-a-minera-los-bronces-para-realizar-nuevos-peritajes-video-26-12-2026.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "quien": "Jaime Campos",
+   "cargo": "Ministro de Agricultura",
+   "grupo": "gobierno",
+   "dijo": "Las hortalizas de la región se pueden regar y vender. Llama a la calma y a no guiarse por mensajes alarmistas.",
+   "fuentes": [
+    [
+     "La Tercera: Campos y la reapertura del riego",
+     "https://www.latercera.com/nacional/noticia/campos-respalda-reapertura-de-bocatomas-del-mapocho-y-descarta-riesgo-en-comercializacion-de-lechugas/"
+    ]
+   ]
+  },
+  {
    "fecha": "2026-12-25",
    "quien": "Dirección General de Aguas",
    "cargo": "Organismo del Estado",
@@ -2258,6 +2327,71 @@
     [
      "T13: la DGA responde por el río Maipo",
      "https://www.t13.cl/noticia/nacional/dga-responde-estudios-por-contaminacion-del-rio-maipo-advierte-diferencias-hast-25-12-2026"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "quien": "Sebastián Rosas",
+   "cargo": "Alcalde de Talagante",
+   "grupo": "region",
+   "dijo": "Cree que los ministros de Medio Ambiente y de Agricultura deberían dejar sus cargos por cómo respondieron a la emergencia.",
+   "fuentes": [
+    [
+     "El Mostrador: el alcalde de Talagante",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/25/alcalde-de-talagante-apunta-a-dos-ministros-por-crisis-de-los-bronces-eso-es-impresentable/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "Anunció la querella del Gobierno por Ley de Seguridad del Estado. Dijo que ninguna empresa tiene más poder que el Estado.",
+   "fuentes": [
+    [
+     "Cooperativa: la querella del Gobierno",
+     "https://cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-se-querella-contra-anglo-american-por-ley-de-seguridad-del-estado/2026-12-24/124453.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "quien": "Camila Merino",
+   "cargo": "Alcaldesa de Vitacura",
+   "grupo": "region",
+   "dijo": "Duda de que el equipo a cargo de la emergencia dé abasto. Pide que las autoridades pongan las soluciones antes que las fiscalizaciones.",
+   "fuentes": [
+    [
+     "The Clinic: la alcaldesa de Vitacura",
+     "https://www.theclinic.cl/2026/12/24/alcaldesa-de-vitacura-emplaza-a-anglo-american-por-crisis-en-los-bronces-que-no-seamos-el-plan-b-los-habitantes-de-santiago/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "quien": "Andrea Barrera Valenzuela",
+   "cargo": "Académica de Salud, Universidad de Talca",
+   "grupo": "expertos",
+   "dijo": "Lactantes, niños, embarazadas y quienes trabajan en el campo o en minería son los más vulnerables a estos metales, que se acumulan en suelos y sedimentos.",
+   "fuentes": [
+    [
+     "24 Horas: los riesgos de los metales",
+     "https://www.24horas.cl/actualidad/nacional/contaminacion-rio-mapocho-metales-"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "quien": "Fernando Torres",
+   "cargo": "Toxicólogo, Universidad Andrés Bello",
+   "grupo": "expertos",
+   "dijo": "Que bajen los metales en el agua no asegura que el problema esté resuelto. Cuando la orilla se seque, el viento puede levantar polvo, y eso también hay que medirlo.",
+   "fuentes": [
+    [
+     "BioBioChile: los riesgos del manganeso",
+     "https://www.biobiochile.cl/noticias/salud-y-bienestar/cuerpo/2026/12/24/los-riesgos-reales-del-manganeso-expertos-aclaran-origen-de-antiguo-brote-de-manganismo-en-chile.shtml"
     ]
    ]
   },
@@ -2275,6 +2409,36 @@
    ]
   },
   {
+   "fecha": "2026-12-23",
+   "quien": "Cristián Araya",
+   "cargo": "Diputado republicano, preside la comisión investigadora",
+   "grupo": "justicia",
+   "dijo": "La comisión revisará los actos de este Gobierno y del anterior. Pidió a los medios informar con responsabilidad y dijo que el agua potable no está afectada.",
+   "fuentes": [
+    [
+     "BioBioChile: Araya y los medios",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/23/araya-rep-presidente-de-comision-por-los-bronces-opta-por-criticar-la-cobertura-de-los-medios.shtml"
+    ],
+    [
+     "G5 Noticias: Araya presidirá la comisión",
+     "https://g5noticias.cl/2026/12/23/es-un-problema-muy-grave-diputado-araya-prep-presidira-comision-investigadora-por-vertimiento-desde-minera-los-bronces-al-mapocho/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "quien": "Catalina San Martín",
+   "cargo": "Alcaldesa de Las Condes",
+   "grupo": "region",
+   "dijo": "Pide mediciones más precisas tras la muerte de aves en un club de golf. Aclara que aún no se sabe si se debe a los derrames.",
+   "fuentes": [
+    [
+     "El Mostrador: Las Condes y la muerte de aves",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/23/crisis-del-mapocho-alcaldesa-de-las-condes-emplaza-al-gobierno-tras-muerte-de-aves-y-peces/"
+    ]
+   ]
+  },
+  {
    "fecha": "2026-12-22",
    "quien": "Anglo American",
    "cargo": "La empresa",
@@ -2288,6 +2452,213 @@
     [
      "Nuevo Poder: el tribunal inspecciona la mina",
      "https://www.nuevopoder.cl/anglo-american-rechaza-medidas-del-cde-y-tribunal-ambiental-inspecciona-los-bronces/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "quien": "Ángel Valencia",
+   "cargo": "Fiscal nacional",
+   "grupo": "justicia",
+   "dijo": "Creó un equipo permanente de fiscales para delitos ambientales. Su primera tarea es apoyar la investigación de Los Bronces.",
+   "fuentes": [
+    [
+     "BioBioChile: el equipo especializado",
+     "https://biobiochile.cl/noticias/nacional/chile/2026/12/22/fiscalia-crea-equipo-especializado-en-delitos-ambientales-su-primera-tarea-es-desastre-de-los-bronces-2.shtml"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "quien": "Jaime Campos",
+   "cargo": "Ministro de Agricultura",
+   "grupo": "gobierno",
+   "dijo": "Reconoció que se regaron hortalizas con agua contaminada desde el 25 de noviembre. Según él, no en niveles que dañen la salud.",
+   "fuentes": [
+    [
+     "BioBioChile: el riego de cultivos",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/22/ministro-campos-confirma-cultivos-fueron-regados-con-agua-contaminada-pero-no-a-niveles-perjudiciales.shtml"
+    ],
+    [
+     "24 Horas: el ministro Campos",
+     "https://www.24horas.cl/actualidad/politica/gobierno-confirma-riego-con-agua-contaminada-pero-descarta-amenaza"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "quien": "José Sáez",
+   "cargo": "Gerente general de Aguas Andinas",
+   "grupo": "agua",
+   "dijo": "La empresa no espera cortes en Navidad ni Año Nuevo, pero no puede asegurar que todo siga igual en tres semanas más.",
+   "fuentes": [
+    [
+     "24 Horas: el agua en las fiestas",
+     "https://www.24horas.cl/actualidad/nacional/aguas-andinas-navidad-ano-nuevo"
+    ],
+    [
+     "Emol: Aguas Andinas y el calor",
+     "https://www.emol.com/noticias/Nacional/2026/12/22/1220702/aguas-andinas-racionamiento-los-bronces.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "quien": "Daniel Reyes",
+   "cargo": "Alcalde de La Florida",
+   "grupo": "region",
+   "dijo": "Cree que falló el Estado y apunta a los gobiernos de Bachelet, Piñera, Boric y Kast. Opina que la mina no debe volver a operar.",
+   "fuentes": [
+    [
+     "BioBioChile: el alcalde de La Florida",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/alcalde-reyes-apunta-al-estado-por-crisis-en-los-bronces-bachelet-pinera-y-boric-tampoco-se-salvaron.shtml"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "quien": "Claudio Orrego",
+   "cargo": "Gobernador Metropolitano",
+   "grupo": "region",
+   "dijo": "Acusa a la empresa de cometer delitos y de mentir durante cuatro semanas al decir que todo estaba controlado. Es su acusación, no un fallo.",
+   "fuentes": [
+    [
+     "El Desconcierto: alcaldes y Orrego",
+     "https://eldesconcierto.cl/medio-ambiente/emergencia-del-mapocho-41-alcaldes-exigen-frenar-los-bronces-y-orrego-acusa-anglo-american-acciones-delictuales-n5465082"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-20",
+   "quien": "Sebastián Rosas",
+   "cargo": "Alcalde de Talagante",
+   "grupo": "region",
+   "dijo": "Teme que los agricultores de su comuna pierdan toda la siembra. Cerró campings junto al río y llevó el caso a la Corte.",
+   "fuentes": [
+    [
+     "T13: Talagante y las siembras",
+     "https://www.t13.cl/noticia/nacional/talagante-advierte-agricultores-perderan-toda-su-siembra-por-contaminacion-del-20-12-2026"
+    ],
+    [
+     "24 Horas: el recurso de Talagante",
+     "https://www.24horas.cl/actualidad/nacional/alcalde-de-talagante-derrame-los-bronces-chernobil"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "quien": "Felipe Rau Parot",
+   "cargo": "Gerente general de Los Bronces",
+   "grupo": "empresa",
+   "dijo": "Pidió disculpas y reconoció que la empresa aún no lograba contener la descarga. Dijo que el deshielo superó la capacidad de las piscinas.",
+   "fuentes": [
+    [
+     "24 Horas: la empresa pide disculpas",
+     "https://24horas.cl/actualidad/nacional/anglo-american-reconoce-que-no-logra-contener-descarga-los-bronces"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "quien": "Felipe Alessandri",
+   "cargo": "Alcalde de Lo Barnechea",
+   "grupo": "region",
+   "dijo": "Exigió que la autoridad ambiental intervenga la mina y detenga las operaciones ligadas a los derrames.",
+   "fuentes": [
+    [
+     "T13: el alcalde de Lo Barnechea",
+     "https://t13.cl/noticia/nacional/alcalde-lo-barnechea-exige-paralizar-operaciones-bronces-tras-nuevo-derrame-est-19-12-2026"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "quien": "Felipe Rau Parot",
+   "cargo": "Gerente general de Los Bronces",
+   "grupo": "empresa",
+   "dijo": "Ante el Senado, culpó a un clima nunca visto en los 46 años de registros de la mina. Dijo que no tenían otra opción que enviar el líquido a la planta de tratamiento.",
+   "fuentes": [
+    [
+     "Emol: Los Bronces en el Senado",
+     "https://www.emol.com/noticias/Economia/2026/12/14/1219956/anglo-american-bronces-sma-senado.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "quien": "José Sáez",
+   "cargo": "Gerente general de Aguas Andinas",
+   "grupo": "agua",
+   "dijo": "Seis plantas de agua potable no volverán a tomar agua del Mapocho hasta que el río recupere y mantenga una buena calidad.",
+   "fuentes": [
+    [
+     "24 Horas: seis plantas detenidas",
+     "https://www.24horas.cl/actualidad/nacional/aguas-andinas-seis-plantas-detenidas-manganeso-mapocho-descarta-riesgo"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "quien": "Germán Codina",
+   "cargo": "Delegado presidencial de la Región Metropolitana",
+   "grupo": "gobierno",
+   "dijo": "La situación no está superada. Pidió a la empresa tomar medidas e invertir lo necesario para recuperar el agua del río.",
+   "fuentes": [
+    [
+     "Emol: Codina y Lo Barnechea",
+     "https://www.emol.com/noticias/Economia/2026/12/11/1219745/activan-ofensiva-anglo.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "quien": "Fernando Torres",
+   "cargo": "Toxicólogo, Universidad Andrés Bello",
+   "grupo": "expertos",
+   "dijo": "Lo que se midió es agua del río, no la que llega a las casas, así que no se puede decir que haya gente intoxicada. Advierte que hervir el agua no saca el manganeso.",
+   "fuentes": [
+    [
+     "El Dínamo: el toxicólogo",
+     "https://www.eldinamo.cl/pais/2026/12/09/manganeso-en-el-mapocho-toxicologo-alerta-por-danos-neurologicos-en-menores/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-08",
+   "quien": "Emanuel Ibarra",
+   "cargo": "Superintendente del Medio Ambiente",
+   "grupo": "gobierno",
+   "dijo": "Tras fiscalizar la mina, informó que la descarga al río San Francisco estaba detenida. Después hubo nuevos derrames.",
+   "fuentes": [
+    [
+     "Emol: el Gobierno dice que cesaron las descargas",
+     "https://www.emol.com/noticias/Nacional/2026/12/08/1219396/sma-barnechea-agua-mapocho-francisco.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "quien": "Anglo American",
+   "cargo": "La empresa",
+   "grupo": "empresa",
+   "dijo": "Atribuyó los problemas a una acumulación extraordinaria de agua, luego de que la autoridad ambiental le ordenara reducir las descargas.",
+   "fuentes": [
+    [
+     "Emol: la respuesta a la SMA",
+     "https://www.emol.com/noticias/Economia/2026/12/02/1218914/anglo-american-acumulacion-agua-sma.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-11-25",
+   "quien": "Anglo American",
+   "cargo": "La empresa",
+   "grupo": "empresa",
+   "dijo": "Informó que una falla eléctrica en las bombas causó la primera descarga al estero San Francisco, y dijo que avisó a tiempo a las autoridades.",
+   "fuentes": [
+    [
+     "MCH: la primera descarga",
+     "https://www.mch.cl/anglo-american-activa-plan-de-emergencia-tras-incidente-operacional-en-los-bronces/"
     ]
    ]
   }
