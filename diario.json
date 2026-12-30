@@ -1,14 +1,22 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T14:22:55-03:00",
- "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. Sigue bajo 0,6, el límite para captar agua potable. El 30, Anglo American anunció US$100 millones para los afectados. Falta saber cómo y cuándo se entregarán. La mina estará detenida al menos hasta el 15 de enero, y el deshielo aún puede arrastrar restos ácidos.",
+ "actualizado": "2026-12-30T15:22:52-03:00",
+ "resumen": "El agua de la llave es segura. El 30, el manganeso del río bajó a 0,485 mg por litro. Está bajo 0,6, el límite para captar agua potable. Ese día, Anglo American anunció US$100 millones para los afectados. Falta saber cómo y cuándo se entregarán. La mina estará detenida al menos hasta el 15 de enero, y el deshielo aún puede arrastrar restos ácidos.",
  "temas": {
   "agua": {
    "estado": "espera",
    "titular": "Agua segura en la llave, plantas aún detenidas",
-   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 29, el manganeso en la toma San Enrique subió a 0,582 mg por litro. El 28 había 0,391. El Gobierno dice que la posibilidad de racionamiento sigue bajando. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
-   "fecha": "2026-12-29",
+   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 30, el manganeso en la toma San Enrique bajó a 0,485 mg por litro. El 29 había 0,582. El Gobierno dice que por ahora no hay riesgo de racionamiento. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
+   "fecha": "2026-12-30",
    "fuentes": [
+    [
+     "Meganoticias: el manganeso del 30",
+     "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
+    ],
+    [
+     "Radio U. de Chile: el balance del 30",
+     "https://radio.uchile.cl/2026/12/30/ministro-mas-asegura-que-infraestructura-de-los-bronces-debiera-operar-de-buena-forma-frente-a-deshielos/"
+    ],
     [
      "La Tercera: el manganeso sube el 29",
      "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
@@ -101,10 +109,14 @@
   },
   "rio": {
    "estado": "alerta",
-   "titular": "El manganeso volvió a subir y el daño de fondo no se conoce",
-   "texto": "El 29, el manganeso en San Enrique subió a 0,582 mg por litro. Es casi el triple del máximo para riego. El ministro de Minería dice que ya no hay filtración ácida. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Se investiga la muerte de aves y peces en una laguna de Las Condes, y Salud halló manganeso sobre la norma de riego en el Maipo. Ningún caso tiene relación probada con el derrame.",
-   "fecha": "2026-12-29",
+   "titular": "El manganeso bajó un poco, pero el daño de fondo no se conoce",
+   "texto": "El 30, el manganeso en San Enrique bajó a 0,485 mg por litro. Es más del doble del máximo para riego. El ministro de Minería dice que ya no hay filtración ácida. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Se investiga la muerte de aves y peces en una laguna de Las Condes, y Salud halló manganeso sobre la norma de riego en el Maipo. Ningún caso tiene relación probada con el derrame.",
+   "fecha": "2026-12-30",
    "fuentes": [
+    [
+     "Meganoticias: el manganeso del 30",
+     "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
+    ],
     [
      "24 Horas: el ministro dice que terminó la filtración",
      "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
@@ -581,6 +593,10 @@
    {
     "fecha": "2026-12-29",
     "valor": 0.582
+   },
+   {
+    "fecha": "2026-12-30",
+    "valor": 0.485
    }
   ],
   "fuentes": [
@@ -619,6 +635,10 @@
    [
     "La Tercera: el manganeso sube el 29",
     "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+   ],
+   [
+    "Meganoticias: el manganeso del 30",
+    "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
    ]
   ]
  },
@@ -646,6 +666,20 @@
       [
        "Meganoticias: el anuncio del fondo",
        "https://www.meganoticias.cl/nacional/539827-anglo-american-anuncia-fondo-de-ayuda-a-chile-por-us100-millones-los-bronces-rio-mapocho-contaminacion-30-12-2026.html"
+      ]
+     ]
+    },
+    {
+     "tema": "agua",
+     "texto": "A las 7:00, el manganeso en la toma San Enrique estaba en 0,485 mg por litro. El 29 había 0,582. El límite para captar agua potable es 0,6. El ministro de Minería dijo que por ahora no hay riesgo de racionamiento, pero que la emergencia no ha terminado. El deshielo subió un poco. Las piscinas de la mina están al 52 %.",
+     "fuentes": [
+      [
+       "Meganoticias: el manganeso del 30",
+       "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
+      ],
+      [
+       "Radio U. de Chile: el balance del 30",
+       "https://radio.uchile.cl/2026/12/30/ministro-mas-asegura-que-infraestructura-de-los-bronces-debiera-operar-de-buena-forma-frente-a-deshielos/"
       ]
      ]
     },
@@ -2065,6 +2099,23 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2026-12-30",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "Por ahora no hay riesgo de racionamiento y las instalaciones de la mina resisten el deshielo actual. La emergencia no ha terminado y se seguirá revisando cada día.",
+   "fuentes": [
+    [
+     "Radio U. de Chile: el balance del 30",
+     "https://radio.uchile.cl/2026/12/30/ministro-mas-asegura-que-infraestructura-de-los-bronces-debiera-operar-de-buena-forma-frente-a-deshielos/"
+    ],
+    [
+     "Meganoticias: el manganeso del 30",
+     "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-30",
    "quien": "Daniel Mas",
