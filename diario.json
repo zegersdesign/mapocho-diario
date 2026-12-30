@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T11:23:06-03:00",
- "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que ya terminó la filtración ácida, pero que el deshielo aún puede arrastrar restos. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
+ "actualizado": "2026-12-30T12:22:56-03:00",
+ "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. Sigue bajo 0,6, el límite para captar agua potable. El 30, Anglo American anunció US$100 millones para los afectados. Falta saber cómo y cuándo se entregarán. La mina estará detenida al menos hasta el 15 de enero, y el deshielo aún puede arrastrar restos ácidos.",
  "temas": {
   "agua": {
    "estado": "espera",
@@ -417,10 +417,26 @@
   },
   "plata": {
    "estado": "espera",
-   "titular": "Estudian un fondo para los agricultores, aún sin montos",
-   "texto": "El Gobierno y la empresa estudian un fondo para compensar a los agricultores. El ministro de Minería espera tenerlo listo en enero y que los primeros pagos lleguen en el verano. Es una meta, no un plazo obligatorio. Todavía no hay montos ni requisitos. Agricultura tiene un primer conteo de ocho pequeños agricultores con cultivos dañados por falta de agua. La Sociedad Nacional de Agricultura (SNA) calcula que cerca de 5 mil agricultores dependen de esta agua.",
-   "fecha": "2026-12-29",
+   "titular": "La empresa anuncia US$100 millones, falta saber cómo se pagan",
+   "texto": "El 30, Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que es una primera etapa y que no significa aceptar responsabilidad legal. Aún no se sabe quién lo administrará, cómo pedir la ayuda ni cuánto recibirá cada uno. El 29, el ministro de Minería esperaba que los primeros pagos llegaran en el verano. La Sociedad Nacional de Agricultura (SNA) calcula que cerca de 5 mil agricultores dependen de esta agua.",
+   "fecha": "2026-12-30",
    "fuentes": [
+    [
+     "La Tercera: el fondo de US$100 millones",
+     "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-el-derrame-de-los-bronces/"
+    ],
+    [
+     "Radio U. de Chile: qué incluye el fondo",
+     "https://radio.uchile.cl/2026/12/30/anglo-american-anuncia-fondo-de-ayuda-por-us100-millones-para-afectados-por-emergencia-del-rio-mapocho/"
+    ],
+    [
+     "CNN Chile: el fondo de ayuda urgente",
+     "https://www.cnnchile.com/pais/crisis-del-rio-mapocho-anglo-american-anuncia-fondo-de-ayuda-urgente-de-100-millones-de-dolares-para-chile/"
+    ],
+    [
+     "G5 Noticias: qué dijo el Gobierno sobre el fondo",
+     "https://g5noticias.cl/2026/12/30/tras-exigencias-del-gobierno-anglo-american-dispone-fondo-de-us-100-millones-para-afectados-por-emergencia-de-los-bronces/"
+    ],
     [
      "Meganoticias: el fondo para agricultores",
      "https://www.meganoticias.cl/nacional/539741-fondo-compensacion-agricultores-derrames-los-bronces-rio-mapocho-29-12-2026.html"
@@ -597,8 +613,30 @@
  "dias": [
   {
    "fecha": "2026-12-30",
-   "titular": "Las obras de emergencia en la mina terminarían en febrero, y el arreglo de fondo vendrá después",
+   "titular": "Anglo American anuncia US$100 millones para los afectados, sin decir aún cómo se repartirán",
    "puntos": [
+    {
+     "tema": "plata",
+     "texto": "Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que es una primera etapa y que no significa aceptar responsabilidad legal. También pagaría expertos y un plan para recuperar el río. Aún no hay fechas, requisitos ni montos por persona.",
+     "fuentes": [
+      [
+       "La Tercera: el fondo de US$100 millones",
+       "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-el-derrame-de-los-bronces/"
+      ],
+      [
+       "Radio U. de Chile: qué incluye el fondo",
+       "https://radio.uchile.cl/2026/12/30/anglo-american-anuncia-fondo-de-ayuda-por-us100-millones-para-afectados-por-emergencia-del-rio-mapocho/"
+      ],
+      [
+       "CNN Chile: el fondo de ayuda urgente",
+       "https://www.cnnchile.com/pais/crisis-del-rio-mapocho-anglo-american-anuncia-fondo-de-ayuda-urgente-de-100-millones-de-dolares-para-chile/"
+      ],
+      [
+       "Meganoticias: el anuncio del fondo",
+       "https://www.meganoticias.cl/nacional/539827-anglo-american-anuncia-fondo-de-ayuda-a-chile-por-us100-millones-los-bronces-rio-mapocho-contaminacion-30-12-2026.html"
+      ]
+     ]
+    },
     {
      "tema": "faena",
      "texto": "Hay 22 medidas para controlar la emergencia en la mina, y 14 ya están listas, según datos del subsecretario de Minería. De las 22, 21 deberían estar en enero. La última, cambiar una tubería, terminaría en febrero. Sirven para estabilizar la mina. El arreglo de fondo queda para después.",
@@ -1874,8 +1912,16 @@
    "texto": "Es lo que habría que exigir. En otros casos los primeros pagos no cubrieron las pérdidas.",
    "tipo": "estimada",
    "estado": "pendiente",
-   "nota": "El 29 de diciembre, el ministro de Minería dijo que estudian un fondo con la empresa. Espera tenerlo listo en enero y que los primeros pagos lleguen en el verano. Es una meta del Gobierno. Aún no hay montos.",
+   "nota": "El 30 de diciembre, la empresa anunció un fondo de 100 millones de dólares, sin fechas de pago. El 29, el ministro de Minería dijo que espera los primeros pagos en el verano. Es una meta del Gobierno, no un plazo obligatorio.",
    "fuentes": [
+    [
+     "La Tercera: el fondo de US$100 millones",
+     "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-el-derrame-de-los-bronces/"
+    ],
+    [
+     "Radio U. de Chile: qué incluye el fondo",
+     "https://radio.uchile.cl/2026/12/30/anglo-american-anuncia-fondo-de-ayuda-por-us100-millones-para-afectados-por-emergencia-del-rio-mapocho/"
+    ],
     [
      "Meganoticias: el fondo para agricultores",
      "https://www.meganoticias.cl/nacional/539741-fondo-compensacion-agricultores-derrames-los-bronces-rio-mapocho-29-12-2026.html"
@@ -1991,6 +2037,40 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2026-12-30",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "El fondo de la empresa es un primer paso y lo mínimo que corresponde. Compensar a los afectados es un asunto de justicia. Las investigaciones y los procesos legales siguen por su lado.",
+   "fuentes": [
+    [
+     "G5 Noticias: qué dijo el Gobierno sobre el fondo",
+     "https://g5noticias.cl/2026/12/30/tras-exigencias-del-gobierno-anglo-american-dispone-fondo-de-us-100-millones-para-afectados-por-emergencia-de-los-bronces/"
+    ],
+    [
+     "Radio U. de Chile: qué incluye el fondo",
+     "https://radio.uchile.cl/2026/12/30/anglo-american-anuncia-fondo-de-ayuda-por-us100-millones-para-afectados-por-emergencia-del-rio-mapocho/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "quien": "Duncan Wanblad",
+   "cargo": "Director ejecutivo de Anglo American",
+   "grupo": "empresa",
+   "dijo": "La empresa quiere que la ayuda llegue pronto a los afectados. Se comprometió con el ministro de Minería a apoyarlos y a hacerse cargo del daño ambiental. Reconoce que el dinero por sí solo no basta.",
+   "fuentes": [
+    [
+     "La Tercera: el fondo de US$100 millones",
+     "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-el-derrame-de-los-bronces/"
+    ],
+    [
+     "Radio U. de Chile: qué incluye el fondo",
+     "https://radio.uchile.cl/2026/12/30/anglo-american-anuncia-fondo-de-ayuda-por-us100-millones-para-afectados-por-emergencia-del-rio-mapocho/"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-30",
    "quien": "Álvaro González",
