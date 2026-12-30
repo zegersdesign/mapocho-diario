@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T15:22:52-03:00",
+ "actualizado": "2026-12-30T16:22:55-03:00",
  "resumen": "El agua de la llave es segura. El 30, el manganeso del río bajó a 0,485 mg por litro. Está bajo 0,6, el límite para captar agua potable. Ese día, Anglo American anunció US$100 millones para los afectados. Falta saber cómo y cuándo se entregarán. La mina estará detenida al menos hasta el 15 de enero, y el deshielo aún puede arrastrar restos ácidos.",
  "temas": {
   "agua": {
@@ -110,7 +110,7 @@
   "rio": {
    "estado": "alerta",
    "titular": "El manganeso bajó un poco, pero el daño de fondo no se conoce",
-   "texto": "El 30, el manganeso en San Enrique bajó a 0,485 mg por litro. Es más del doble del máximo para riego. El ministro de Minería dice que ya no hay filtración ácida. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Se investiga la muerte de aves y peces en una laguna de Las Condes, y Salud halló manganeso sobre la norma de riego en el Maipo. Ningún caso tiene relación probada con el derrame.",
+   "texto": "El 30, el manganeso en San Enrique bajó a 0,485 mg por litro. Es más del doble del máximo para riego. Según Agricultura, el SAG no vio daños en plantas ni animales. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Salud halló manganeso sobre la norma de riego en el Maipo. Se investigan aves y peces muertos en una laguna de Las Condes, sin relación probada con el derrame.",
    "fecha": "2026-12-30",
    "fuentes": [
     [
@@ -118,12 +118,12 @@
      "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
     ],
     [
-     "24 Horas: el ministro dice que terminó la filtración",
-     "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
-    ],
-    [
      "La Tercera: el informe del daño, a fines de marzo",
      "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/"
+    ],
+    [
+     "El Pingüino: qué vio el SAG en los ríos",
+     "https://www.elpinguino.com/politica/gobierno-descarta-dano-a-flora-y-fauna-por-derrame-en-los-bronces-y-cifra-en-38-los-agricultores-afectados"
     ],
     [
      "La Tercera: el manganeso sube el 29",
@@ -442,7 +442,7 @@
   "plata": {
    "estado": "espera",
    "titular": "La empresa anuncia US$100 millones, falta saber cómo se pagan",
-   "texto": "El 30, Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que es una primera etapa y que no significa aceptar responsabilidad legal. Aún no se sabe quién lo administrará, cómo pedir la ayuda ni cuánto recibirá cada uno. El 29, el ministro de Minería esperaba que los primeros pagos llegaran en el verano. La Sociedad Nacional de Agricultura (SNA) calcula que cerca de 5 mil agricultores dependen de esta agua.",
+   "texto": "El 30, Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que es una primera etapa y que no significa aceptar responsabilidad legal. No se sabe aún cómo pedir la ayuda ni cuánto recibirá cada uno. El 29, el ministro de Minería esperaba los primeros pagos en el verano. El Gobierno contó 38 pequeños agricultores con problemas y confirmó daños en 10. La ficha para anotar los casos estará abierta hasta el 15 de enero.",
    "fecha": "2026-12-30",
    "fuentes": [
     [
@@ -460,6 +460,10 @@
     [
      "G5 Noticias: qué dijo el Gobierno sobre el fondo",
      "https://g5noticias.cl/2026/12/30/tras-exigencias-del-gobierno-anglo-american-dispone-fondo-de-us-100-millones-para-afectados-por-emergencia-de-los-bronces/"
+    ],
+    [
+     "El Pingüino: los 38 agricultores y la ficha",
+     "https://www.elpinguino.com/politica/gobierno-descarta-dano-a-flora-y-fauna-por-derrame-en-los-bronces-y-cifra-en-38-los-agricultores-afectados"
     ],
     [
      "Meganoticias: el fondo para agricultores",
@@ -496,10 +500,6 @@
     [
      "La Tercera: conversaciones por las compensaciones",
      "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-inicia-conversaciones-con-el-gobierno-para-establecer-compensaciones-a-afectados-por-emergencia/"
-    ],
-    [
-     "BioBioChile: la SNA y las pérdidas",
-     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/sna-valora-apertura-de-bocatomas-pero-cree-que-para-algunos-agricultores-podria-ser-demasiado-tarde.shtml"
     ],
     [
      "Pauta: levantan la restricción a las lechugas",
@@ -690,6 +690,30 @@
       [
        "Diario Financiero: las 22 medidas en la mina",
        "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
+      ]
+     ]
+    },
+    {
+     "tema": "plata",
+     "texto": "El Gobierno contó 38 pequeños agricultores con algún problema, hasta la mañana del lunes 28. Visitó a 15 y confirmó daños en 10. Falta saber si se deben al corte de agua de casi cinco días. Los casos revisados se anotan en una ficha que recibe la empresa. Estará abierta hasta el 15 de enero y podría alargarse.",
+     "fuentes": [
+      [
+       "El Pingüino: los 38 agricultores y la ficha",
+       "https://www.elpinguino.com/politica/gobierno-descarta-dano-a-flora-y-fauna-por-derrame-en-los-bronces-y-cifra-en-38-los-agricultores-afectados"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "El subsecretario de Agricultura dijo que el SAG no vio daños en plantas ni animales. Revisó el Maipo el 26 y el 27, y el Mapocho el 21. Seguirá mirando esta semana. No es el estudio completo: Medio Ambiente espera un primer informe del daño a fines de marzo.",
+     "fuentes": [
+      [
+       "El Pingüino: qué vio el SAG en los ríos",
+       "https://www.elpinguino.com/politica/gobierno-descarta-dano-a-flora-y-fauna-por-derrame-en-los-bronces-y-cifra-en-38-los-agricultores-afectados"
+      ],
+      [
+       "La Tercera: el informe del daño, a fines de marzo",
+       "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/"
       ]
      ]
     }
@@ -1816,6 +1840,22 @@
    ]
   },
   {
+   "id": "ficha-agricultores",
+   "fecha": "2027-01-15",
+   "cuando": "15 de enero",
+   "titulo": "Cierra la ficha para agricultores afectados",
+   "texto": "Ahí se anotan los daños que revisa el Ministerio de Agricultura. Después se entrega a la empresa. El Gobierno dijo que el plazo podría alargarse.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "El Pingüino: los 38 agricultores y la ficha",
+     "https://www.elpinguino.com/politica/gobierno-descarta-dano-a-flora-y-fauna-por-derrame-en-los-bronces-y-cifra-en-38-los-agricultores-afectados"
+    ]
+   ]
+  },
+  {
    "id": "piscina",
    "fecha": "2027-01-18",
    "cuando": "18 de enero",
@@ -2099,6 +2139,19 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2026-12-30",
+   "quien": "Francesco Venezian",
+   "cargo": "Subsecretario de Agricultura",
+   "grupo": "gobierno",
+   "dijo": "El SAG no vio daños en plantas ni animales en las zonas que revisó. Hay 38 pequeños agricultores con algún problema y 10 casos ya confirmados. No se han devuelto camiones por mala calidad en Lo Valledor.",
+   "fuentes": [
+    [
+     "El Pingüino: los 38 agricultores y la ficha",
+     "https://www.elpinguino.com/politica/gobierno-descarta-dano-a-flora-y-fauna-por-derrame-en-los-bronces-y-cifra-en-38-los-agricultores-afectados"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-30",
    "quien": "Daniel Mas",
