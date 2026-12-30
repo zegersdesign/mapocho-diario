@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T00:22:31-03:00",
+ "actualizado": "2026-12-30T07:24:23-03:00",
  "resumen": "El agua de la llave es segura. El 29, el manganeso del río subió a 0,582 mg por litro. El lunes había 0,391. Sigue bajo 0,6, el límite para captar agua potable. El ministro de Minería dice que ya terminó la filtración ácida, pero que el deshielo aún puede arrastrar restos. La mina estará detenida al menos hasta el 15 de enero. Falta saber cuánto daño quedó.",
  "temas": {
   "agua": {
@@ -193,10 +193,14 @@
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Mina detenida, y el ministro dice que terminó la filtración",
-   "texto": "El 29, el ministro de Minería dijo que ya no hay filtración ácida al estero San Francisco. El deshielo aún puede arrastrar restos. La empresa aún no puede apartar el agua limpia de Los Machos. Espera lograrlo el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera podría tardar unos 70 días. Sernageomin quiere terminar en enero. La SMA dio cinco días para retirar el líquido de los diques.",
-   "fecha": "2026-12-29",
+   "titular": "Mina detenida, con obras de emergencia hasta febrero",
+   "texto": "El 29, el ministro de Minería dijo que ya no hay filtración ácida al estero San Francisco. El deshielo aún puede arrastrar restos. De 22 medidas para controlar la emergencia, 14 están listas. La última terminaría en febrero, y el arreglo de fondo vendrá después. La empresa espera apartar el agua limpia de Los Machos el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera podría tardar unos 70 días.",
+   "fecha": "2026-12-30",
    "fuentes": [
+    [
+     "Diario Financiero: las 22 medidas en la mina",
+     "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
+    ],
     [
      "24 Horas: el ministro dice que terminó la filtración",
      "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
@@ -358,9 +362,13 @@
   "autoridades": {
    "estado": "espera",
    "titular": "La SMA y Sernageomin dicen que les faltan recursos",
-   "texto": "Una comisión de diputados revisa si el Estado previno, fiscalizó y reaccionó a tiempo. Tiene 60 días. El 29, la SMA dijo que con su personal es imposible fiscalizar para prevenir, y Sernageomin contó que hace menos fiscalizaciones. El ministro de Minería dice que no faltan recursos. Orrego y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora. El Gobierno propone duplicar las multas ambientales más altas. Es un proyecto, no una ley vigente.",
-   "fecha": "2026-12-29",
+   "texto": "Una comisión de diputados revisa si el Estado previno, fiscalizó y reaccionó a tiempo, desde marzo de 2022. Tiene 60 días. La Contraloría también investiga desde el 9 de diciembre. El 29, la SMA dijo que con su personal es imposible fiscalizar para prevenir. El ministro de Minería dice que no faltan recursos. Orrego y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora. Propone duplicar las multas ambientales más altas. Es un proyecto, no una ley.",
+   "fecha": "2026-12-30",
    "fuentes": [
+    [
+     "T13 y Ex-Ante: qué revisa la comisión",
+     "https://www.t13.cl/noticia/ex-ante/politica/los-bronces-comision-investigadora-pone-bajo-mira-al-gobierno-boric-por-contami-29-12-2026"
+    ],
     [
      "24 Horas: el ministro dice que terminó la filtración",
      "https://www.24horas.cl/actualidad/nacional/mineria-confirma-fin-de-filtraciones-en-los-bronces-y-asegura-que-no-faltan-recursos"
@@ -584,6 +592,22 @@
  },
  "dias": [
   {
+   "fecha": "2026-12-30",
+   "titular": "Las obras de emergencia en la mina terminarían en febrero, y el arreglo de fondo vendrá después",
+   "puntos": [
+    {
+     "tema": "faena",
+     "texto": "Hay 22 medidas para controlar la emergencia en la mina, y 14 ya están listas, según datos del subsecretario de Minería. De las 22, 21 deberían estar en enero. La última, cambiar una tubería, terminaría en febrero. Sirven para estabilizar la mina. El arreglo de fondo queda para después.",
+     "fuentes": [
+      [
+       "Diario Financiero: las 22 medidas en la mina",
+       "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-29",
    "titular": "El manganeso del río sube a 0,582, pero sigue bajo el límite para captar agua potable",
    "puntos": [
@@ -669,7 +693,7 @@
     },
     {
      "tema": "informacion",
-     "texto": "Salud abrió un sitio público con mediciones de la cuenca del Mapocho. Reúne 2.555 resultados de 81 puntos hasta el 27, según La Tercera. Después sumará alimentos, suelos y sedimentos. Aparte, la ministra de Medio Ambiente espera tener hacia fines de marzo un primer informe del daño a los ríos Mapocho y Maipo.",
+     "texto": "Salud abrió un sitio público con mediciones de la cuenca del Mapocho. Reúne 2.555 resultados de 81 puntos hasta el 27, según La Tercera. Después sumará alimentos y suelos. Aparte, evacuaron el edificio de Anglo American por un sobre sospechoso. No había peligro: era una carta que pedía apoyo para un proyecto social.",
      "fuentes": [
       [
        "La Tercera: cómo funciona la plataforma",
@@ -684,19 +708,35 @@
        "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/minsal-lanza-plataforma-de-monitoreo-del-rio-mapocho/2026-12-29/132458.html"
       ],
       [
+       "Emol: qué había en el sobre",
+       "https://www.emol.com/noticias/Nacional/2026/12/29/1221269/carta-ejecutivos-anglo-american-gope.html"
+      ],
+      [
+       "Cooperativa: evacúan el edificio por los sobres",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sobres-sospechosos-dirigidos-a-ejecutivos-de-anglo-american-obligan-a/2026-12-29/100236.html"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "La ministra de Medio Ambiente espera un primer informe del daño hacia fines de marzo. El gobernador Orrego pondrá recursos para medirlo, sin dar montos. Aparte, un estudio con satélites vio que el agua del tranque Pérez Caldera creció 63 % en superficie entre marzo y mayo de 2025. No prueba que eso contaminara el río.",
+     "fuentes": [
+      [
        "La Tercera: el informe del daño, a fines de marzo",
        "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/"
       ],
       [
        "Cooperativa: la vocería del 29",
        "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/ministro-mas-califico-como-filtracion-nueva-caida-de-contaminantes-de/2026-12-29/105049.html"
-      ]
-     ]
-    },
-    {
-     "tema": "rio",
-     "texto": "Un estudio con satélites de la Universidad Católica de Valparaíso dice que el agua del tranque Pérez Caldera creció 63 % en superficie entre marzo y mayo de 2025. Ese año, el manganeso marcó un récord en el río San Francisco. Los autores aclaran que eso no prueba que una cosa causó la otra.",
-     "fuentes": [
+      ],
+      [
+       "La Tercera: Orrego y los recursos para medir el daño",
+       "https://www.latercera.com/nacional/noticia/orrego-compromete-financiamiento-para-evaluar-el-dano-en-el-mapocho-y-advierte-que-perseguira-a-anglo-american/"
+      ],
+      [
+       "El Dínamo: el anuncio de Orrego",
+       "https://www.eldinamo.cl/pais/2026/12/30/crisis-del-mapocho-orrego-compromete-recursos-para-evaluar-danos-y-anuncia-acciones-contra-anglo-american"
+      ],
       [
        "Emol: el estudio satelital del tranque",
        "https://www.emol.com/noticias/Nacional/2026/12/29/1221217/mena-denuncia-tranque-los-bronces.html"
@@ -771,7 +811,7 @@
     },
     {
      "tema": "informacion",
-     "texto": "Una mujer de 31 años quedó grave tras recibir un proyectil en el cuello en una protesta por el río. La operaron y está estable, en cuidados intensivos, dijo un fiscal a T13. Su madre culpa a Carabineros. No está confirmado quién disparó, y las notas no traen la versión de Carabineros. La PDI investiga.",
+     "texto": "Una mujer de 31 años quedó grave por un proyectil en el cuello en una protesta por el río. El 29, el hospital dijo que está estable y fuera de riesgo vital. Su madre culpa a Carabineros. La institución se denunció a sí misma y revisa si usó escopetas antidisturbios. No está confirmado quién disparó. La PDI investiga.",
      "fuentes": [
       [
        "T13: qué dijo el fiscal sobre la mujer herida",
@@ -784,6 +824,14 @@
       [
        "24 Horas: la herida y los disturbios",
        "https://www.24horas.cl/actualidad/nacional/mujer-operada-recibir-perdigon-cuello-marcha-contaminacion-mapocho"
+      ],
+      [
+       "24 Horas: el estado de salud de la mujer",
+       "https://www.24horas.cl/actualidad/nacional/actualizan-estado-de-salud-de-mujer-herida-en-marcha-contra-anglo-american"
+      ],
+      [
+       "T13: Carabineros se denunció a sí mismo",
+       "https://www.t13.cl/noticia/nacional/carabineros-se-autodenuncio-por-caso-mujer-resulto-herida-durante-manifestacion-29-12-2026"
       ]
      ]
     },
@@ -1293,11 +1341,19 @@
     },
     {
      "tema": "autoridades",
-     "texto": "La Cámara formó la comisión que investigará la actuación del Gobierno.",
+     "texto": "La Cámara formó la comisión que investigará la actuación del Gobierno. Además, el Presidente Kast pidió la renuncia al presidente de Enap, Cristián Muga, porque también asesoraba como abogado a Anglo American. El 29 nombró en su lugar a Andrés Roccatagliata.",
      "fuentes": [
       [
        "Radio Paulina: la comisión investigadora",
        "https://radiopaulina.cl/2026/12/24/los-bronces-comision-investigara-gobierno-derrames-mapocho"
+      ],
+      [
+       "T13: el nuevo presidente de Enap",
+       "https://www.t13.cl/noticia/politica/tras-polemica-salida-muga-presidente-kast-elige-andres-roccatagliata-para-lider-29-12-2026"
+      ],
+      [
+       "T13: por qué salió Cristián Muga",
+       "https://www.t13.cl/noticia/nacional/quien-cristian-muga-enap-quien-kast-le-pidio-renuncia-por-su-defensa-23-12-2026"
       ]
      ]
     },
@@ -1773,6 +1829,22 @@
    "fuentes": []
   },
   {
+   "id": "obras-emergencia",
+   "fecha": "2027-02-28",
+   "cuando": "Durante febrero",
+   "titulo": "Terminan las obras de emergencia en la mina",
+   "texto": "Son 22 medidas. El subsecretario de Minería dijo que 21 estarían en enero y la última, cambiar una tubería, en febrero. Es una fecha anunciada, no un plazo legal. El arreglo de fondo queda para después.",
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": "",
+   "fuentes": [
+    [
+     "Diario Financiero: las 22 medidas en la mina",
+     "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
+    ]
+   ]
+  },
+  {
    "id": "pagos",
    "fecha": "2027-03-25",
    "cuando": "Hacia fines de marzo",
@@ -1872,6 +1944,10 @@
  ],
  "aprendido": [
   {
+   "fecha": "2026-12-30",
+   "texto": "Controlar la emergencia no es lo mismo que arreglar la mina. Las 22 medidas buscan que no salga más ácido por ahora. Cuando terminen, conviene preguntar cuál es el arreglo de fondo, quién lo revisa y para cuándo."
+  },
+  {
    "fecha": "2026-12-28",
    "texto": "Que no haya un derrame nuevo no significa que no salga nada. El Gobierno informaba días sin descargas, pero seguía una filtración de cerca de 1 litro por segundo. En un día son unos 86 mil litros. Por eso conviene preguntar cuánto sale, y no solo si hubo descarga."
   },
@@ -1893,6 +1969,49 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2026-12-30",
+   "quien": "Álvaro González",
+   "cargo": "Subsecretario de Minería",
+   "grupo": "gobierno",
+   "dijo": "De 22 medidas para la emergencia, 21 estarían en enero y una en febrero. El Gobierno no bajará sus exigencias a la empresa por el costo que tengan.",
+   "fuentes": [
+    [
+     "Diario Financiero: las 22 medidas en la mina",
+     "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "quien": "Claudio Orrego",
+   "cargo": "Gobernador Metropolitano",
+   "grupo": "region",
+   "dijo": "Pondrá recursos de su administración para medir el daño y proponer cómo recuperar el río. Buscará que Anglo American pague todo el costo. Pide un control del agua que no dependa de las empresas.",
+   "fuentes": [
+    [
+     "La Tercera: Orrego y los recursos para medir el daño",
+     "https://www.latercera.com/nacional/noticia/orrego-compromete-financiamiento-para-evaluar-el-dano-en-el-mapocho-y-advierte-que-perseguira-a-anglo-american/"
+    ],
+    [
+     "El Dínamo: el anuncio de Orrego",
+     "https://www.eldinamo.cl/pais/2026/12/30/crisis-del-mapocho-orrego-compromete-recursos-para-evaluar-danos-y-anuncia-acciones-contra-anglo-american"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "quien": "Manuel Cifuentes",
+   "cargo": "Jefe de la Zona Metropolitana de Carabineros",
+   "grupo": "gobierno",
+   "dijo": "Carabineros se denunció a sí mismo por el caso de la mujer herida en la protesta del 28 y dice que no tiene nada que ocultar. Revisa si se usaron escopetas antidisturbios.",
+   "fuentes": [
+    [
+     "T13: Carabineros se denunció a sí mismo",
+     "https://www.t13.cl/noticia/nacional/carabineros-se-autodenuncio-por-caso-mujer-resulto-herida-durante-manifestacion-29-12-2026"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-29",
    "quien": "Daniel Mas",
