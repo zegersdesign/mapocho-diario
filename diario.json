@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T16:22:55-03:00",
- "resumen": "El agua de la llave es segura. El 30, el manganeso del río bajó a 0,485 mg por litro. Está bajo 0,6, el límite para captar agua potable. Ese día, Anglo American anunció US$100 millones para los afectados. Falta saber cómo y cuándo se entregarán. La mina estará detenida al menos hasta el 15 de enero, y el deshielo aún puede arrastrar restos ácidos.",
+ "actualizado": "2026-12-31T09:33:55-03:00",
+ "resumen": "El agua de la llave es segura. El 30, el manganeso del río bajó a 0,485 mg por litro. Está bajo 0,6, el límite para captar agua potable. Ese día, Anglo American anunció US$100 millones para los afectados. El Gobierno pide los primeros pagos en enero, pero faltan las reglas. La mina estará detenida al menos hasta el 15 de enero, y el deshielo aún puede arrastrar restos ácidos.",
  "temas": {
   "agua": {
    "estado": "espera",
@@ -110,9 +110,17 @@
   "rio": {
    "estado": "alerta",
    "titular": "El manganeso bajó un poco, pero el daño de fondo no se conoce",
-   "texto": "El 30, el manganeso en San Enrique bajó a 0,485 mg por litro. Es más del doble del máximo para riego. Según Agricultura, el SAG no vio daños en plantas ni animales. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Salud halló manganeso sobre la norma de riego en el Maipo. Se investigan aves y peces muertos en una laguna de Las Condes, sin relación probada con el derrame.",
-   "fecha": "2026-12-30",
+   "texto": "El 30, el manganeso en San Enrique bajó a 0,485 mg por litro. Es más del doble del máximo para riego. Según Agricultura, el SAG no vio daños en plantas ni animales. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Salud halló manganeso sobre la norma de riego en el Maipo. Se investigan aves y peces muertos en Las Condes, y hay avisos de otros lugares. No hay relación probada con el derrame.",
+   "fecha": "2026-12-31",
    "fuentes": [
+    [
+     "T13: la entrevista a la fiscal",
+     "https://www.t13.cl/noticia/reportajes-teletrece/exclusivo-fiscal-revela-nuevos-hallazgos-por-contaminacion-existirian-otros-lug-30-12-2026"
+    ],
+    [
+     "BioBioChile: los avisos de animales muertos",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/nuevos-reportes-por-animales-muertos-se-suman-a-investigacion-por-contaminacion-del-rio-mapocho.shtml"
+    ],
     [
      "Meganoticias: el manganeso del 30",
      "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
@@ -206,9 +214,17 @@
   "faena": {
    "estado": "alerta",
    "titular": "Mina detenida, con obras de emergencia hasta febrero",
-   "texto": "El 29, el ministro de Minería dijo que ya no hay filtración ácida al estero San Francisco. El deshielo aún puede arrastrar restos. De 22 medidas para controlar la emergencia, 14 están listas. La última terminaría en febrero, y el arreglo de fondo vendrá después. La empresa espera apartar el agua limpia de Los Machos el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera podría tardar unos 70 días.",
-   "fecha": "2026-12-30",
+   "texto": "El 29, el ministro de Minería dijo que ya no hay filtración ácida al estero San Francisco. El deshielo aún puede arrastrar restos. De 22 medidas para controlar la emergencia, 14 están listas. Los plazos llegan al 15 de febrero, y el arreglo de fondo vendrá después. La empresa espera apartar el agua limpia de Los Machos el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera tardaría unos 70 días.",
+   "fecha": "2026-12-31",
    "fuentes": [
+    [
+     "La Tercera: el balance del 30",
+     "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
+    ],
+    [
+     "El Mostrador: el ministro dice que el fondo no alcanza",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/30/los-bronces-ministro-mas-considera-insuficiente-fondo-de-us100-millones-anunciado-por-anglo-americ/"
+    ],
     [
      "Diario Financiero: las 22 medidas en la mina",
      "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
@@ -322,9 +338,13 @@
   "penal": {
    "estado": "espera",
    "titular": "Una jueza autorizó incautar correos, nadie formalizado",
-   "texto": "El 28, una jueza autorizó incautar correos de 15 cargos de la empresa. Antes, Meganoticias dijo que la entrega fue voluntaria. El fiscal sostiene que el aviso a la SMA llegó 45 horas después de iniciado el derrame. El plazo era de 24. Hay querellas del CDE, del Gobierno y de tres municipios, y una denuncia de Sernapesca. El director ejecutivo mundial declaró como imputado el 23. No encontré a nadie formalizado, y todos se presumen inocentes.",
-   "fecha": "2026-12-30",
+   "texto": "El 28, una jueza autorizó incautar correos de 15 cargos de la empresa. El fiscal sostiene que el aviso a la SMA llegó 45 horas después de iniciado el derrame. El plazo era de 24. Hay querellas del CDE, del Gobierno y de tres municipios, y una denuncia de Sernapesca. El director ejecutivo mundial declaró como imputado el 23. La fiscal espera análisis sobre animales muertos. No encontré a nadie formalizado, y todos se presumen inocentes.",
+   "fecha": "2026-12-31",
    "fuentes": [
+    [
+     "T13: la entrevista a la fiscal",
+     "https://www.t13.cl/noticia/reportajes-teletrece/exclusivo-fiscal-revela-nuevos-hallazgos-por-contaminacion-existirian-otros-lug-30-12-2026"
+    ],
     [
      "T13: la orden de la jueza",
      "https://www.t13.cl/noticia/reportajes-teletrece/exclusivo-jueza-autorizo-incautacion-correos-15-ejecutivos-anglo-american-fijo-30-12-2026"
@@ -442,9 +462,21 @@
   "plata": {
    "estado": "espera",
    "titular": "La empresa anuncia US$100 millones, falta saber cómo se pagan",
-   "texto": "El 30, Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que es una primera etapa y que no significa aceptar responsabilidad legal. No se sabe aún cómo pedir la ayuda ni cuánto recibirá cada uno. El 29, el ministro de Minería esperaba los primeros pagos en el verano. El Gobierno contó 38 pequeños agricultores con problemas y confirmó daños en 10. La ficha para anotar los casos estará abierta hasta el 15 de enero.",
-   "fecha": "2026-12-30",
+   "texto": "El 30, Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que es una primera etapa y que no significa aceptar responsabilidad legal. Aún no se sabe cómo pedirlo ni cuánto será. El ministro de Minería cree que los daños son mayores y pidió los primeros pagos en enero. El Gobierno contó 38 pequeños agricultores con problemas y confirmó daños en 10. La ficha para anotar casos seguirá abierta hasta el 15 de enero.",
+   "fecha": "2026-12-31",
    "fuentes": [
+    [
+     "El Mostrador: el ministro dice que el fondo no alcanza",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/30/los-bronces-ministro-mas-considera-insuficiente-fondo-de-us100-millones-anunciado-por-anglo-americ/"
+    ],
+    [
+     "El Dínamo: el fondo, los pagos y las obras",
+     "https://www.eldinamo.cl/politica/2026/12/30/mas-advierte-que-fondo-de-usd-100-millones-de-anglo-american-no-es-suficiente-nuestras-estimaciones-son-que-los-danos-son-mayores/"
+    ],
+    [
+     "Anglo American: el nuevo cargo",
+     "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-30a"
+    ],
     [
      "La Tercera: el fondo de US$100 millones",
      "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-el-derrame-de-los-bronces/"
@@ -649,7 +681,7 @@
    "puntos": [
     {
      "tema": "plata",
-     "texto": "Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que es una primera etapa y que no significa aceptar responsabilidad legal. También pagaría expertos y un plan para recuperar el río. Aún no hay fechas, requisitos ni montos por persona.",
+     "texto": "Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que no significa aceptar responsabilidad legal. El ministro de Minería cree que los daños son mayores y pidió los primeros pagos en enero. La empresa creó un cargo para dirigir la ayuda. Faltan las reglas.",
      "fuentes": [
       [
        "La Tercera: el fondo de US$100 millones",
@@ -666,6 +698,18 @@
       [
        "Meganoticias: el anuncio del fondo",
        "https://www.meganoticias.cl/nacional/539827-anglo-american-anuncia-fondo-de-ayuda-a-chile-por-us100-millones-los-bronces-rio-mapocho-contaminacion-30-12-2026.html"
+      ],
+      [
+       "El Mostrador: el ministro dice que el fondo no alcanza",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/30/los-bronces-ministro-mas-considera-insuficiente-fondo-de-us100-millones-anunciado-por-anglo-americ/"
+      ],
+      [
+       "El Dínamo: el fondo, los pagos y las obras",
+       "https://www.eldinamo.cl/politica/2026/12/30/mas-advierte-que-fondo-de-usd-100-millones-de-anglo-american-no-es-suficiente-nuestras-estimaciones-son-que-los-danos-son-mayores/"
+      ],
+      [
+       "Anglo American: el nuevo cargo",
+       "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-30a"
       ]
      ]
     },
@@ -685,11 +729,33 @@
     },
     {
      "tema": "faena",
-     "texto": "Hay 22 medidas para controlar la emergencia en la mina, y 14 ya están listas, según datos del subsecretario de Minería. De las 22, 21 deberían estar en enero. La última, cambiar una tubería, terminaría en febrero. Sirven para estabilizar la mina. El arreglo de fondo queda para después.",
+     "texto": "De 22 medidas de emergencia, 14 están listas, según el subsecretario de Minería. El ministro da plazos hasta el 15 de febrero y dice que las obras resisten. El deshielo subió a 4.660 metros cúbicos por hora. El 19, con el derrame, había unos 5.100. La empresa prueba soda cáustica para bajar la acidez del tranque.",
      "fuentes": [
       [
        "Diario Financiero: las 22 medidas en la mina",
        "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
+      ],
+      [
+       "La Tercera: el balance del 30",
+       "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
+      ],
+      [
+       "El Mostrador: el ministro dice que el fondo no alcanza",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/30/los-bronces-ministro-mas-considera-insuficiente-fondo-de-us100-millones-anunciado-por-anglo-americ/"
+      ]
+     ]
+    },
+    {
+     "tema": "penal",
+     "texto": "La fiscal regional dijo a T13 que hay avisos de animales muertos en otros lugares, además de un club de golf. La Fiscalía aún no los recibe formalmente. Murieron peces, patos y cisnes. Faltan análisis de expertos para saber si fue por la contaminación. Si se prueba, dice que podría imputar un delito.",
+     "fuentes": [
+      [
+       "T13: la entrevista a la fiscal",
+       "https://www.t13.cl/noticia/reportajes-teletrece/exclusivo-fiscal-revela-nuevos-hallazgos-por-contaminacion-existirian-otros-lug-30-12-2026"
+      ],
+      [
+       "BioBioChile: los avisos de animales muertos",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/nuevos-reportes-por-animales-muertos-se-suman-a-investigacion-por-contaminacion-del-rio-mapocho.shtml"
       ]
      ]
     },
@@ -1992,17 +2058,29 @@
   },
   {
    "id": "obras-emergencia",
-   "fecha": "2027-02-28",
-   "cuando": "Durante febrero",
+   "fecha": "2027-02-15",
+   "cuando": "15 de febrero",
    "titulo": "Terminan las obras de emergencia en la mina",
    "texto": "Son 22 medidas. El subsecretario de Minería dijo que 21 estarían en enero y la última, cambiar una tubería, en febrero. Es una fecha anunciada, no un plazo legal. El arreglo de fondo queda para después.",
    "tipo": "fijada",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "cambio",
+   "nota": "Antes figuraba durante febrero. El 30 de diciembre, el ministro de Minería dijo que los plazos llegan al 15 de febrero y que algunas obras se atrasaron o cambiaron. Las cuentas varían: La Tercera habla de 17 soluciones, con 11 listas el 29.",
    "fuentes": [
     [
      "Diario Financiero: las 22 medidas en la mina",
      "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
+    ],
+    [
+     "El Mostrador: el ministro dice que el fondo no alcanza",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/30/los-bronces-ministro-mas-considera-insuficiente-fondo-de-us100-millones-anunciado-por-anglo-americ/"
+    ],
+    [
+     "El Dínamo: el fondo, los pagos y las obras",
+     "https://www.eldinamo.cl/politica/2026/12/30/mas-advierte-que-fondo-de-usd-100-millones-de-anglo-american-no-es-suficiente-nuestras-estimaciones-son-que-los-danos-son-mayores/"
+    ],
+    [
+     "La Tercera: el balance del 30",
+     "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
     ]
    ]
   },
@@ -2014,8 +2092,16 @@
    "texto": "Es lo que habría que exigir. En otros casos los primeros pagos no cubrieron las pérdidas.",
    "tipo": "estimada",
    "estado": "pendiente",
-   "nota": "El 30 de diciembre, la empresa anunció un fondo de 100 millones de dólares, sin fechas de pago. El 29, el ministro de Minería dijo que espera los primeros pagos en el verano. Es una meta del Gobierno, no un plazo obligatorio.",
+   "nota": "El 30 de diciembre, la empresa anunció un fondo de 100 millones de dólares, sin fechas de pago. Ese día, el ministro de Minería pidió que los primeros pagos sean en enero. El 29 había hablado del verano. Es una meta del Gobierno, no un plazo obligatorio.",
    "fuentes": [
+    [
+     "El Mostrador: el ministro dice que el fondo no alcanza",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/30/los-bronces-ministro-mas-considera-insuficiente-fondo-de-us100-millones-anunciado-por-anglo-americ/"
+    ],
+    [
+     "El Dínamo: el fondo, los pagos y las obras",
+     "https://www.eldinamo.cl/politica/2026/12/30/mas-advierte-que-fondo-de-usd-100-millones-de-anglo-american-no-es-suficiente-nuestras-estimaciones-son-que-los-danos-son-mayores/"
+    ],
     [
      "La Tercera: el fondo de US$100 millones",
      "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-el-derrame-de-los-bronces/"
@@ -2139,6 +2225,70 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2026-12-30",
+   "quien": "Lorena Parra",
+   "cargo": "Fiscal regional Metropolitana Oriente",
+   "grupo": "justicia",
+   "dijo": "Hay avisos de animales muertos en más lugares, pero la Fiscalía aún no los recibe formalmente. Faltan análisis para saber si fue por la contaminación. Si se prueba, podría imputar un delito.",
+   "fuentes": [
+    [
+     "T13: la entrevista a la fiscal",
+     "https://www.t13.cl/noticia/reportajes-teletrece/exclusivo-fiscal-revela-nuevos-hallazgos-por-contaminacion-existirian-otros-lug-30-12-2026"
+    ],
+    [
+     "BioBioChile: los avisos de animales muertos",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/nuevos-reportes-por-animales-muertos-se-suman-a-investigacion-por-contaminacion-del-rio-mapocho.shtml"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "quien": "René Aguilar",
+   "cargo": "Vicepresidente de Recuperación Ambiental y Social de Anglo American",
+   "grupo": "empresa",
+   "dijo": "Su primera tarea será diseñar, con el Ministerio de Minería, la forma más rápida de ayudar a quienes lo necesitan. También partirán estudios más detallados sobre los daños.",
+   "fuentes": [
+    [
+     "Anglo American: el nuevo cargo",
+     "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-30a"
+    ],
+    [
+     "Meganoticias: quién dirigirá la recuperación",
+     "https://www.meganoticias.cl/nacional/539903-anglo-american-nombra-a-encargado-de-recuperacion-ambiental-rene-aguilar-31-12-2026.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "El Gobierno calcula que los daños son mayores que los 100 millones de dólares del fondo. Pide definir las reglas y que los primeros pagos se hagan en enero.",
+   "fuentes": [
+    [
+     "El Mostrador: el ministro dice que el fondo no alcanza",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/30/los-bronces-ministro-mas-considera-insuficiente-fondo-de-us100-millones-anunciado-por-anglo-americ/"
+    ],
+    [
+     "El Dínamo: el fondo, los pagos y las obras",
+     "https://www.eldinamo.cl/politica/2026/12/30/mas-advierte-que-fondo-de-usd-100-millones-de-anglo-american-no-es-suficiente-nuestras-estimaciones-son-que-los-danos-son-mayores/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "quien": "Matías Asún",
+   "cargo": "Director ejecutivo de Greenpeace",
+   "grupo": "ciudadanos",
+   "dijo": "Greenpeace amplió su querella. Acusa a la empresa de usar el tranque Pérez Caldera como botadero sin permiso, según información filtrada. Dice que el daño supera los 100 millones de dólares. La nota no trae respuesta de la empresa.",
+   "fuentes": [
+    [
+     "Cooperativa: Greenpeace amplía su querella",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/greenpeace-anglo-american-utilizo-el-tranque-perez-caldera-para/2026-12-30/132057.html"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-30",
    "quien": "Francesco Venezian",
