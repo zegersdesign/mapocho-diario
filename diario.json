@@ -1,14 +1,22 @@
 {
  "version": 1,
- "actualizado": "2026-12-31T09:33:55-03:00",
- "resumen": "El agua de la llave es segura. El 30, el manganeso del río bajó a 0,485 mg por litro. Está bajo 0,6, el límite para captar agua potable. Ese día, Anglo American anunció US$100 millones para los afectados. El Gobierno pide los primeros pagos en enero, pero faltan las reglas. La mina estará detenida al menos hasta el 15 de enero, y el deshielo aún puede arrastrar restos ácidos.",
+ "actualizado": "2027-01-01T09:24:36-03:00",
+ "resumen": "El agua de la llave es segura. El 31, el manganeso del río bajó a 0,400 mg por litro. El límite para captar agua potable es 0,6. Once lechugas analizadas cumplen la norma, pero falta medir lo regado desde el 25. El Gobierno dice que no hay filtraciones nuevas y pide los primeros pagos en enero. La mina estará detenida al menos hasta el 15 de enero.",
  "temas": {
   "agua": {
    "estado": "espera",
    "titular": "Agua segura en la llave, plantas aún detenidas",
-   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 30, el manganeso en la toma San Enrique bajó a 0,485 mg por litro. El 29 había 0,582. El Gobierno dice que por ahora no hay riesgo de racionamiento. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
-   "fecha": "2026-12-30",
+   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 31, el manganeso en la toma San Enrique bajó a 0,400 mg por litro. El 30 había 0,485. El Gobierno dice que no hay racionamiento. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
+   "fecha": "2027-01-01",
    "fuentes": [
+    [
+     "Diario Estrategia: el balance del 31",
+     "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+    ],
+    [
+     "Chilevisión: el balance del 31",
+     "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+    ],
     [
      "Meganoticias: el manganeso del 30",
      "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
@@ -61,10 +69,26 @@
   },
   "alimentos": {
    "estado": "alerta",
-   "titular": "Se pueden vender lechugas, pero falta medir el riego",
-   "texto": "Se pueden vender lechugas regadas con agua del Mapocho, salvo las de un predio de María Pinto. Achipia calcula un riesgo insignificante por el cadmio de las verduras. Pero del 23 al 25, el manganeso superó la norma de riego en 40 de 48 muestras, y el cobre en 26 de 35. Al 26, faltaba medir tras abrir todas las tomas. El 28, el ministro de Minería dijo que se cumple la norma de riego, pero el manganeso en San Enrique era 0,391 y el máximo es 0,20.",
-   "fecha": "2026-12-28",
+   "titular": "Las lechugas analizadas cumplen, pero faltan más muestras",
+   "texto": "Se pueden vender lechugas regadas con agua del Mapocho, salvo las de un predio de María Pinto. El 31, Salud informó que 11 lechugas cumplen la norma. Son del 21, antes de reabrir el riego. El INTA dice que faltan datos para asegurar que todas las verduras son seguras. En Curacaví halló agua de riego con 12,6 veces el máximo de manganeso, y más metales en los suelos regados. Chile no tiene límites para metales en suelos agrícolas.",
+   "fecha": "2027-01-01",
    "fuentes": [
+    [
+     "T13: los resultados de las lechugas",
+     "https://www.t13.cl/noticia/nacional/minsal-revela-resultados-muestras-lechugas-regadas-aguas-del-mapocho-31-12-2026"
+    ],
+    [
+     "CNN Chile: qué dijo Salud sobre las lechugas",
+     "https://www.cnnchile.com/pais/tras-analisis-minsal-informa-que-hortalizas-regadas-con-aguas-del-mapocho-tienen-niveles-de-cobre-y-zinc-bajo-los-limites-permitidos/"
+    ],
+    [
+     "BioBioChile: el estudio del INTA",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
+    ],
+    [
+     "El Mostrador: el INTA pide cautela",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/31/mapocho-inta-detecta-126-veces-el-limite-de-manganeso-en-agua-de-riego-y-pide-cautela-con-lechugas"
+    ],
     [
      "Achipia: minuta técnica 15, con el agua de las tomas",
      "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf"
@@ -109,10 +133,26 @@
   },
   "rio": {
    "estado": "alerta",
-   "titular": "El manganeso bajó un poco, pero el daño de fondo no se conoce",
-   "texto": "El 30, el manganeso en San Enrique bajó a 0,485 mg por litro. Es más del doble del máximo para riego. Según Agricultura, el SAG no vio daños en plantas ni animales. Medio Ambiente espera un primer informe del daño hacia fines de marzo. La SMA ordenó medir agua, fondo, suelos y pozos hasta el mar. Salud halló manganeso sobre la norma de riego en el Maipo. Se investigan aves y peces muertos en Las Condes, y hay avisos de otros lugares. No hay relación probada con el derrame.",
-   "fecha": "2026-12-31",
+   "titular": "El manganeso bajó, pero el daño de fondo no se conoce",
+   "texto": "El 31, el manganeso en San Enrique bajó a 0,400 mg por litro. Es el doble del máximo para riego. Según Agricultura, el SAG no vio daños en plantas ni animales del río. Medio Ambiente espera un primer informe hacia fines de marzo. La SMA ordenó medir agua, suelos y pozos hasta el mar. En aves muertas en un club de golf de Las Condes hay indicios de gripe aviar, pero la causa no está confirmada. La Fiscalía también investiga.",
+   "fecha": "2027-01-01",
    "fuentes": [
+    [
+     "Diario Estrategia: el balance del 31",
+     "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+    ],
+    [
+     "Chilevisión: el balance del 31",
+     "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+    ],
+    [
+     "CNN Chile: sin filtraciones y las aves muertas",
+     "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
+    ],
+    [
+     "T13: la posible gripe aviar",
+     "https://www.t13.cl/noticia/nacional/gobierno-no-descarta-muerte-cisnes-club-golf-haya-sido-por-gripe-aviar-31-12-2026"
+    ],
     [
      "T13: la entrevista a la fiscal",
      "https://www.t13.cl/noticia/reportajes-teletrece/exclusivo-fiscal-revela-nuevos-hallazgos-por-contaminacion-existirian-otros-lug-30-12-2026"
@@ -186,9 +226,21 @@
   "salud": {
    "estado": "mejora",
    "titular": "Sin personas intoxicadas registradas",
-   "texto": "El 28, la ministra de Salud dijo que no hay denuncias ni reportes oficiales de intoxicados. Las urgencias por problemas del estómago eran 39,1 de cada mil atenciones. Lo esperado era 45,2. Salud recomienda lavar frutas y verduras con agua potable. Abrir los canales de riego no significa que el agua del río sirva para beber o bañarse. Achipia estima en menos de 1 % el riesgo de efectos dañinos por los alimentos. Los controles seguirán varios meses.",
-   "fecha": "2026-12-29",
+   "texto": "El 31, el Gobierno dijo que no hay casos de intoxicación aguda por metales. Salud no ve cambios en las atenciones que se deban a la emergencia. Recomienda lavar frutas y verduras con agua potable. Abrir los canales de riego no significa que el agua del río sirva para beber o bañarse. Achipia estima en menos de 1 % el riesgo de efectos dañinos por los alimentos. Los controles seguirán varios meses.",
+   "fecha": "2027-01-01",
    "fuentes": [
+    [
+     "CNN Chile: sin filtraciones y las aves muertas",
+     "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
+    ],
+    [
+     "Diario Estrategia: el balance del 31",
+     "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+    ],
+    [
+     "T13: los resultados de las lechugas",
+     "https://www.t13.cl/noticia/nacional/minsal-revela-resultados-muestras-lechugas-regadas-aguas-del-mapocho-31-12-2026"
+    ],
     [
      "Diario Financiero: los ministros ante la comisión",
      "https://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros"
@@ -213,10 +265,26 @@
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Mina detenida, con obras de emergencia hasta febrero",
-   "texto": "El 29, el ministro de Minería dijo que ya no hay filtración ácida al estero San Francisco. El deshielo aún puede arrastrar restos. De 22 medidas para controlar la emergencia, 14 están listas. Los plazos llegan al 15 de febrero, y el arreglo de fondo vendrá después. La empresa espera apartar el agua limpia de Los Machos el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura. Vaciar el tranque Pérez Caldera tardaría unos 70 días.",
-   "fecha": "2026-12-31",
+   "titular": "Mina detenida, con 16 de 22 medidas de emergencia listas",
+   "texto": "El 31, el ministro de Minería dijo que no hay derrames ni filtraciones nuevas. De 22 medidas de emergencia, 16 están listas. Los plazos llegan al 15 de febrero, y el arreglo de fondo vendrá después. La DGA cree que lo más fuerte del deshielo ya pasó, pero el agua sigue alta. La empresa espera apartar el agua limpia de Los Machos el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura.",
+   "fecha": "2027-01-01",
    "fuentes": [
+    [
+     "Diario Estrategia: el balance del 31",
+     "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+    ],
+    [
+     "Chilevisión: el balance del 31",
+     "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+    ],
+    [
+     "CNN Chile: sin filtraciones y las aves muertas",
+     "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
+    ],
+    [
+     "El Mostrador: la mesa técnica por el calor",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/31/mesa-tecnica-del-gobierno-descarta-nuevos-desbordes-en-los-bronces-ante-ola-de-calor/"
+    ],
     [
      "La Tercera: el balance del 30",
      "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
@@ -337,10 +405,18 @@
   },
   "penal": {
    "estado": "espera",
-   "titular": "Una jueza autorizó incautar correos, nadie formalizado",
-   "texto": "El 28, una jueza autorizó incautar correos de 15 cargos de la empresa. El fiscal sostiene que el aviso a la SMA llegó 45 horas después de iniciado el derrame. El plazo era de 24. Hay querellas del CDE, del Gobierno y de tres municipios, y una denuncia de Sernapesca. El director ejecutivo mundial declaró como imputado el 23. La fiscal espera análisis sobre animales muertos. No encontré a nadie formalizado, y todos se presumen inocentes.",
-   "fecha": "2026-12-31",
+   "titular": "La Fiscalía suma ayuda científica, nadie formalizado",
+   "texto": "Una jueza autorizó incautar correos de 15 cargos de la empresa. El director ejecutivo mundial declaró como imputado el 23 y peritos revisan su celular. El fiscal sostiene que el aviso a la SMA llegó 45 horas después de iniciado el derrame. El plazo era de 24. La Universidad de Chile hará estudios para la Fiscalía. Hay querellas del CDE, del Gobierno y de tres municipios. No encontré a nadie formalizado, y todos se presumen inocentes.",
+   "fecha": "2027-01-01",
    "fuentes": [
+    [
+     "La Tercera: el convenio con la U. de Chile",
+     "https://www.latercera.com/nacional/noticia/descargas-de-los-bronces-al-mapocho-fiscalia-suscribe-convenio-con-u-de-chile-para-apoyo-cientifico-en-investigaciones/"
+    ],
+    [
+     "T13: el celular del director ejecutivo",
+     "https://www.t13.cl/noticia/nacional/quedo-chile-ya-extrajeron-contenido-busca-fiscalia-celular-ceo-anglo-american-31-12-2026"
+    ],
     [
      "T13: la entrevista a la fiscal",
      "https://www.t13.cl/noticia/reportajes-teletrece/exclusivo-fiscal-revela-nuevos-hallazgos-por-contaminacion-existirian-otros-lug-30-12-2026"
@@ -409,10 +485,18 @@
   },
   "autoridades": {
    "estado": "espera",
-   "titular": "La SMA y Sernageomin dicen que les faltan recursos",
-   "texto": "Una comisión de diputados revisa si el Estado previno, fiscalizó y reaccionó a tiempo, desde marzo de 2022. Tiene 60 días. La Contraloría también investiga desde el 9 de diciembre. El 29, la SMA dijo que con su personal es imposible fiscalizar para prevenir. El ministro de Minería dice que no faltan recursos. Orrego y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora. Propone duplicar las multas ambientales más altas. Es un proyecto, no una ley.",
-   "fecha": "2026-12-30",
+   "titular": "La SMA responde por un trabajo anterior de su jefe",
+   "texto": "Una comisión de diputados revisa si el Estado previno y reaccionó a tiempo. La Contraloría también investiga. La SMA dice que le falta personal para prevenir, y el ministro de Minería, que no faltan recursos. En mayo, antes de asumir, el jefe de la SMA representó a Collahuasi, minera que en parte es de Anglo American. La SMA descarta un conflicto de interés. Orrego y la oposición piden estado de catástrofe, y el Gobierno lo descartó por ahora.",
+   "fecha": "2027-01-01",
    "fuentes": [
+    [
+     "T13 y Ex-Ante: el superintendente y Collahuasi",
+     "https://www.t13.cl/noticia/ex-ante/nacional/superintendente-medioambiente-acudio-como-representante-collahuasi-minera-cual-30-12-2026"
+    ],
+    [
+     "BioBioChile: el superintendente y Collahuasi",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/superintendente-que-investiga-derrames-de-los-bronces-represento-a-minera-ligada-a-anglo-american.shtml"
+    ],
     [
      "T13 y Ex-Ante: qué revisa la comisión",
      "https://www.t13.cl/noticia/ex-ante/politica/los-bronces-comision-investigadora-pone-bajo-mira-al-gobierno-boric-por-contami-29-12-2026"
@@ -461,10 +545,22 @@
   },
   "plata": {
    "estado": "espera",
-   "titular": "La empresa anuncia US$100 millones, falta saber cómo se pagan",
-   "texto": "El 30, Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que es una primera etapa y que no significa aceptar responsabilidad legal. Aún no se sabe cómo pedirlo ni cuánto será. El ministro de Minería cree que los daños son mayores y pidió los primeros pagos en enero. El Gobierno contó 38 pequeños agricultores con problemas y confirmó daños en 10. La ficha para anotar casos seguirá abierta hasta el 15 de enero.",
-   "fecha": "2026-12-31",
+   "titular": "Hay US$100 millones anunciados, falta saber cómo se pagan",
+   "texto": "El 30, Anglo American anunció un fondo de 100 millones de dólares para agricultores, empresas y personas afectadas. Dice que no significa aceptar responsabilidad legal. Aún no se sabe cómo pedirlo. El ministro de Minería cree que los daños son mayores y pide los primeros pagos en enero. El 31, el Gobierno contaba 46 pequeños agricultores afectados. La ficha para anotar casos seguirá abierta hasta el 15 de enero.",
+   "fecha": "2027-01-01",
    "fuentes": [
+    [
+     "Cooperativa: los 46 agricultores y los pagos",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-pidio-a-anglo-american-que-primeros-pagos-a-agricultores-sean/2026-12-31/112258.html"
+    ],
+    [
+     "Meganoticias: los pagos que pide el Gobierno",
+     "https://www.meganoticias.cl/nacional/539936-gobierno-pide-a-anglo-american-que-compensaciones-a-agricultores-comiencen-a-entregarse-en-enero-31-12-2026.html"
+    ],
+    [
+     "Diario Estrategia: el balance del 31",
+     "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+    ],
     [
      "El Mostrador: el ministro dice que el fondo no alcanza",
      "https://www.elmostrador.cl/noticias/pais/2026/12/30/los-bronces-ministro-mas-considera-insuficiente-fondo-de-us100-millones-anunciado-por-anglo-americ/"
@@ -629,6 +725,10 @@
    {
     "fecha": "2026-12-30",
     "valor": 0.485
+   },
+   {
+    "fecha": "2026-12-31",
+    "valor": 0.4
    }
   ],
   "fuentes": [
@@ -671,10 +771,136 @@
    [
     "Meganoticias: el manganeso del 30",
     "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
+   ],
+   [
+    "Diario Estrategia: el balance del 31",
+    "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
    ]
   ]
  },
  "dias": [
+  {
+   "fecha": "2026-12-31",
+   "titular": "Once lechugas analizadas cumplen la norma, pero faltan muestras de lo regado desde el 25",
+   "puntos": [
+    {
+     "tema": "alimentos",
+     "texto": "Salud dijo que 11 lechugas de Curacaví y María Pinto cumplen la norma de alimentos. Son del 21, antes de reabrir el riego. El INTA, de la Universidad de Chile, dice que aún no basta para asegurar que todas las verduras son seguras. En un agua de riego de Curacaví halló 12,6 veces el máximo de manganeso.",
+     "fuentes": [
+      [
+       "T13: los resultados de las lechugas",
+       "https://www.t13.cl/noticia/nacional/minsal-revela-resultados-muestras-lechugas-regadas-aguas-del-mapocho-31-12-2026"
+      ],
+      [
+       "CNN Chile: qué dijo Salud sobre las lechugas",
+       "https://www.cnnchile.com/pais/tras-analisis-minsal-informa-que-hortalizas-regadas-con-aguas-del-mapocho-tienen-niveles-de-cobre-y-zinc-bajo-los-limites-permitidos/"
+      ],
+      [
+       "BioBioChile: el estudio del INTA",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
+      ],
+      [
+       "El Mostrador: el INTA pide cautela",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/31/mapocho-inta-detecta-126-veces-el-limite-de-manganeso-en-agua-de-riego-y-pide-cautela-con-lechugas"
+      ]
+     ]
+    },
+    {
+     "tema": "agua",
+     "texto": "En la mañana, el manganeso en la toma San Enrique estaba en 0,400 mg por litro, según el Gobierno. El 30 había 0,485. El límite para captar agua potable es 0,6. El ministro de Minería dijo que el agua de la llave es segura y que no hay racionamiento.",
+     "fuentes": [
+      [
+       "Diario Estrategia: el balance del 31",
+       "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+      ],
+      [
+       "Chilevisión: el balance del 31",
+       "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+      ],
+      [
+       "CNN Chile: sin filtraciones y las aves muertas",
+       "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "El ministro de Minería dijo que no hay derrames ni filtraciones nuevas. Ya están listas 16 de las 22 medidas de emergencia. Para la DGA, lo más fuerte del deshielo ya habría pasado, aunque el agua sigue alta. Se espera calor de hasta 37 grados entre Coquimbo y Los Lagos. El Gobierno no prevé desbordes.",
+     "fuentes": [
+      [
+       "Diario Estrategia: el balance del 31",
+       "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+      ],
+      [
+       "Chilevisión: el balance del 31",
+       "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+      ],
+      [
+       "CNN Chile: sin filtraciones y las aves muertas",
+       "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
+      ],
+      [
+       "El Mostrador: la mesa técnica por el calor",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/31/mesa-tecnica-del-gobierno-descarta-nuevos-desbordes-en-los-bronces-ante-ola-de-calor/"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "El SAG halló indicios de gripe aviar en muestras de aves muertas en un club de golf de Las Condes. Aún no se sabe de qué murieron. Tres de los seis cisnes ya estaban enterrados y no se pudieron analizar. La Fiscalía también investiga esas muertes, por si se deben a la contaminación.",
+     "fuentes": [
+      [
+       "CNN Chile: sin filtraciones y las aves muertas",
+       "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
+      ],
+      [
+       "T13: la posible gripe aviar",
+       "https://www.t13.cl/noticia/nacional/gobierno-no-descarta-muerte-cisnes-club-golf-haya-sido-por-gripe-aviar-31-12-2026"
+      ],
+      [
+       "T13: el celular del director ejecutivo",
+       "https://www.t13.cl/noticia/nacional/quedo-chile-ya-extrajeron-contenido-busca-fiscalia-celular-ceo-anglo-american-31-12-2026"
+      ]
+     ]
+    },
+    {
+     "tema": "plata",
+     "texto": "El Gobierno ya cuenta 46 pequeños agricultores afectados. El día anterior hablaba de 38. Perdieron una semana de riego. La revisión de las compensaciones parte la primera semana de enero. El ministro insistió en que los primeros pagos sean ese mes. La empresa y los afectados deben acordar cómo se hará.",
+     "fuentes": [
+      [
+       "Cooperativa: los 46 agricultores y los pagos",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-pidio-a-anglo-american-que-primeros-pagos-a-agricultores-sean/2026-12-31/112258.html"
+      ],
+      [
+       "Meganoticias: los pagos que pide el Gobierno",
+       "https://www.meganoticias.cl/nacional/539936-gobierno-pide-a-anglo-american-que-compensaciones-a-agricultores-comiencen-a-entregarse-en-enero-31-12-2026.html"
+      ],
+      [
+       "Diario Estrategia: el balance del 31",
+       "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+      ]
+     ]
+    },
+    {
+     "tema": "autoridades",
+     "texto": "El jefe de la SMA representó en mayo, como abogado, a Collahuasi, una minera que es en parte de Anglo American, según Ex-Ante. Aún no dirigía la SMA. La SMA descarta un conflicto de interés. Aparte, la Universidad de Chile ayudará a la Fiscalía con estudios y laboratorios.",
+     "fuentes": [
+      [
+       "T13 y Ex-Ante: el superintendente y Collahuasi",
+       "https://www.t13.cl/noticia/ex-ante/nacional/superintendente-medioambiente-acudio-como-representante-collahuasi-minera-cual-30-12-2026"
+      ],
+      [
+       "BioBioChile: el superintendente y Collahuasi",
+       "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/superintendente-que-investiga-derrames-de-los-bronces-represento-a-minera-ligada-a-anglo-american.shtml"
+      ],
+      [
+       "La Tercera: el convenio con la U. de Chile",
+       "https://www.latercera.com/nacional/noticia/descargas-de-los-bronces-al-mapocho-fiscalia-suscribe-convenio-con-u-de-chile-para-apoyo-cientifico-en-investigaciones/"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "fecha": "2026-12-30",
    "titular": "Anglo American anuncia US$100 millones para los afectados, sin decir aún cómo se repartirán",
@@ -1833,7 +2059,7 @@
    "texto": "La prueba más dura para las piscinas y las bombas. Es cuando más probable sería otro derrame.",
    "tipo": "fijada",
    "estado": "cambio",
-   "nota": "El 29, el ministro de Minería dijo que lo más fuerte del deshielo será en estos días y que después bajará, no a mediados de enero. El 26 había dicho que lo peor ya habría pasado.",
+   "nota": "El 31 de diciembre, la DGA dijo que los caudales más altos ya habrían pasado, en noviembre y diciembre. El 29, el ministro de Minería esperaba lo más fuerte para esos días. Las autoridades piden cautela, porque los pronósticos pueden cambiar.",
    "fuentes": [
     [
      "La Tercera: el manganeso sube el 29",
@@ -1850,6 +2076,10 @@
     [
      "El Diario Santiago: el deshielo, según el Gobierno",
      "https://eldiariosantiago.cl/2026/12/26/contaminacion-rio-mapocho-baja-manganeso-lechugas"
+    ],
+    [
+     "El Mostrador: la mesa técnica por el calor",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/31/mesa-tecnica-del-gobierno-descarta-nuevos-desbordes-en-los-bronces-ante-ola-de-calor/"
     ]
    ]
   },
@@ -2064,7 +2294,7 @@
    "texto": "Son 22 medidas. El subsecretario de Minería dijo que 21 estarían en enero y la última, cambiar una tubería, en febrero. Es una fecha anunciada, no un plazo legal. El arreglo de fondo queda para después.",
    "tipo": "fijada",
    "estado": "cambio",
-   "nota": "Antes figuraba durante febrero. El 30 de diciembre, el ministro de Minería dijo que los plazos llegan al 15 de febrero y que algunas obras se atrasaron o cambiaron. Las cuentas varían: La Tercera habla de 17 soluciones, con 11 listas el 29.",
+   "nota": "Antes figuraba durante febrero. El 30 de diciembre, el ministro de Minería dijo que los plazos llegan al 15 de febrero y que algunas obras se atrasaron o cambiaron. El 31, el Gobierno contaba 16 medidas listas.",
    "fuentes": [
     [
      "Diario Financiero: las 22 medidas en la mina",
@@ -2081,6 +2311,10 @@
     [
      "La Tercera: el balance del 30",
      "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
+    ],
+    [
+     "Diario Estrategia: el balance del 31",
+     "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
     ]
    ]
   },
@@ -2092,7 +2326,7 @@
    "texto": "Es lo que habría que exigir. En otros casos los primeros pagos no cubrieron las pérdidas.",
    "tipo": "estimada",
    "estado": "pendiente",
-   "nota": "El 30 de diciembre, la empresa anunció un fondo de 100 millones de dólares, sin fechas de pago. Ese día, el ministro de Minería pidió que los primeros pagos sean en enero. El 29 había hablado del verano. Es una meta del Gobierno, no un plazo obligatorio.",
+   "nota": "El 30 de diciembre, la empresa anunció un fondo de 100 millones de dólares, sin fechas de pago. El 31, el Gobierno insistió en que los primeros pagos sean en enero. La revisión partiría la primera semana. Es una meta, no un plazo obligatorio.",
    "fuentes": [
     [
      "El Mostrador: el ministro dice que el fondo no alcanza",
@@ -2125,6 +2359,14 @@
     [
      "T13: primeras compensaciones a agricultores",
      "https://www.t13.cl/noticia/nacional/gobierno-da-fecha-tentativa-para-las-primeras-compensaciones-anglo-american-agr-27-12-2026"
+    ],
+    [
+     "Cooperativa: los 46 agricultores y los pagos",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-pidio-a-anglo-american-que-primeros-pagos-a-agricultores-sean/2026-12-31/112258.html"
+    ],
+    [
+     "Diario Estrategia: el balance del 31",
+     "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
     ]
    ]
   },
@@ -2200,6 +2442,10 @@
  ],
  "aprendido": [
   {
+   "fecha": "2027-01-01",
+   "texto": "Un resultado bueno vale para lo que se midió y para el día en que se midió. Las 11 lechugas se tomaron el 21, antes de reabrir el riego. Por eso conviene preguntar cuántas muestras hay, de dónde son y de qué fecha."
+  },
+  {
    "fecha": "2026-12-30",
    "texto": "Controlar la emergencia no es lo mismo que arreglar la mina. Las 22 medidas buscan que no salga más ácido por ahora. Cuando terminen, conviene preguntar cuál es el arreglo de fondo, quién lo revisa y para cuándo."
   },
@@ -2225,6 +2471,112 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2026-12-31",
+   "quien": "Alejandra Pizarro",
+   "cargo": "Subsecretaria de Salud Pública",
+   "grupo": "gobierno",
+   "dijo": "Las 11 muestras de lechugas de María Pinto y Curacaví cumplen la norma de alimentos. Hay que seguir midiendo suelos y vegetales. En la red de salud no se ven cambios que se deban a esta emergencia.",
+   "fuentes": [
+    [
+     "T13: los resultados de las lechugas",
+     "https://www.t13.cl/noticia/nacional/minsal-revela-resultados-muestras-lechugas-regadas-aguas-del-mapocho-31-12-2026"
+    ],
+    [
+     "CNN Chile: qué dijo Salud sobre las lechugas",
+     "https://www.cnnchile.com/pais/tras-analisis-minsal-informa-que-hortalizas-regadas-con-aguas-del-mapocho-tienen-niveles-de-cobre-y-zinc-bajo-los-limites-permitidos/"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "quien": "María Luisa Garmendia",
+   "cargo": "Directora subrogante del INTA, Universidad de Chile",
+   "grupo": "expertos",
+   "dijo": "Pide actuar con prevención. Faltan más muestras, y de después de abrir el riego, para asegurar que las verduras son seguras. Las que analizó el INTA se tomaron el 21 de diciembre.",
+   "fuentes": [
+    [
+     "BioBioChile: el estudio del INTA",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
+    ],
+    [
+     "El Mostrador: el INTA pide cautela",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/31/mapocho-inta-detecta-126-veces-el-limite-de-manganeso-en-agua-de-riego-y-pide-cautela-con-lechugas"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "quien": "Francesco Venezian",
+   "cargo": "Subsecretario de Agricultura",
+   "grupo": "gobierno",
+   "dijo": "La gripe aviar es una posible causa de la muerte de las aves del club de golf, pero no está confirmada. Hay 46 pequeños agricultores afectados en un primer registro.",
+   "fuentes": [
+    [
+     "T13: la posible gripe aviar",
+     "https://www.t13.cl/noticia/nacional/gobierno-no-descarta-muerte-cisnes-club-golf-haya-sido-por-gripe-aviar-31-12-2026"
+    ],
+    [
+     "CNN Chile: sin filtraciones y las aves muertas",
+     "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
+    ],
+    [
+     "Meganoticias: los pagos que pide el Gobierno",
+     "https://www.meganoticias.cl/nacional/539936-gobierno-pide-a-anglo-american-que-compensaciones-a-agricultores-comiencen-a-entregarse-en-enero-31-12-2026.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "No hay derrames ni filtraciones nuevas. El Gobierno no maneja el fondo: la empresa y los afectados deben acordar cómo funcionará. Pide que los primeros pagos a agricultores sean en enero.",
+   "fuentes": [
+    [
+     "CNN Chile: sin filtraciones y las aves muertas",
+     "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
+    ],
+    [
+     "Cooperativa: los 46 agricultores y los pagos",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-pidio-a-anglo-american-que-primeros-pagos-a-agricultores-sean/2026-12-31/112258.html"
+    ],
+    [
+     "Meganoticias: los pagos que pide el Gobierno",
+     "https://www.meganoticias.cl/nacional/539936-gobierno-pide-a-anglo-american-que-compensaciones-a-agricultores-comiencen-a-entregarse-en-enero-31-12-2026.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "quien": "Superintendencia del Medio Ambiente",
+   "cargo": "Organismo que fiscaliza las normas ambientales",
+   "grupo": "gobierno",
+   "dijo": "Descarta un conflicto de interés de su jefe en el caso Los Bronces. Dice que su trabajo anterior para Collahuasi fue una asesoría puntual, sin relación con Anglo American ni con los cargos.",
+   "fuentes": [
+    [
+     "T13 y Ex-Ante: el superintendente y Collahuasi",
+     "https://www.t13.cl/noticia/ex-ante/nacional/superintendente-medioambiente-acudio-como-representante-collahuasi-minera-cual-30-12-2026"
+    ],
+    [
+     "BioBioChile: el superintendente y Collahuasi",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/superintendente-que-investiga-derrames-de-los-bronces-represento-a-minera-ligada-a-anglo-american.shtml"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "quien": "Patricio Luengo",
+   "cargo": "Jefe de Hidrología de la Dirección General de Aguas",
+   "grupo": "gobierno",
+   "dijo": "Los caudales más altos del Mapocho van a la baja. Lo mayor del deshielo ya habría ocurrido en noviembre y diciembre, aunque el agua sigue alta.",
+   "fuentes": [
+    [
+     "El Mostrador: la mesa técnica por el calor",
+     "https://www.elmostrador.cl/noticias/pais/2026/12/31/mesa-tecnica-del-gobierno-descarta-nuevos-desbordes-en-los-bronces-ante-ola-de-calor/"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-30",
    "quien": "Lorena Parra",
