@@ -1,14 +1,30 @@
 {
  "version": 1,
- "actualizado": "2027-01-01T09:24:36-03:00",
- "resumen": "El agua de la llave es segura. El 31, el manganeso del río bajó a 0,400 mg por litro. El límite para captar agua potable es 0,6. Once lechugas analizadas cumplen la norma, pero falta medir lo regado desde el 25. El Gobierno dice que no hay filtraciones nuevas y pide los primeros pagos en enero. La mina estará detenida al menos hasta el 15 de enero.",
+ "actualizado": "2027-01-02T09:24:08-03:00",
+ "resumen": "El agua de la llave es segura. El 1 de enero, el manganeso del río estaba en 0,416 mg por litro, bajo el límite de 0,6 para captar agua potable. El Gobierno dice que no hay filtraciones nuevas, pero que la emergencia sigue: ahora pide 30 medidas en la mina y 18 están listas. Falta medir las verduras regadas desde el 25, y la mina seguirá detenida al menos hasta el 15 de enero.",
  "temas": {
   "agua": {
    "estado": "espera",
    "titular": "Agua segura en la llave, plantas aún detenidas",
-   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 31, el manganeso en la toma San Enrique bajó a 0,400 mg por litro. El 30 había 0,485. El Gobierno dice que no hay racionamiento. Para reabrir debe mantenerse bajo 0,6. No pude confirmar el valor del 24 que muestra el gráfico.",
-   "fecha": "2027-01-01",
+   "texto": "La red funciona normal y la SISS informa 2.402 análisis sin incumplimientos. Las seis plantas que usan el Mapocho siguen detenidas. El 1 de enero, el manganeso en la toma San Enrique estaba en 0,416 mg por litro. Lleva seis mañanas bajo 0,6, el límite para captarla. El ministro de Minería dijo que pronto podría haber novedades sobre el regreso de esas plantas. No pude confirmar el valor del 24 que muestra el gráfico.",
+   "fecha": "2027-01-02",
    "fuentes": [
+    [
+     "CNN Chile: el balance del 1 de enero",
+     "https://www.cnnchile.com/pais/los-bronces-gobierno-informa-que-no-hay-nuevos-derrames-y-que-anglo-american-completo-18-de-las-30-medidas-de-mitigacion/"
+    ],
+    [
+     "Diario Financiero: el balance del 1 de enero",
+     "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+    ],
+    [
+     "Cooperativa: las medidas suben a 30",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-elevo-a-30-las-medidas-a-anglo-american-por-emergencia-en-el/2027-01-02/003736.html"
+    ],
+    [
+     "La Tercera: el balance del 1 de enero",
+     "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+    ],
     [
      "Diario Estrategia: el balance del 31",
      "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
@@ -134,9 +150,17 @@
   "rio": {
    "estado": "alerta",
    "titular": "El manganeso bajó, pero el daño de fondo no se conoce",
-   "texto": "El 31, el manganeso en San Enrique bajó a 0,400 mg por litro. Es el doble del máximo para riego. Según Agricultura, el SAG no vio daños en plantas ni animales del río. Medio Ambiente espera un primer informe hacia fines de marzo. La SMA ordenó medir agua, suelos y pozos hasta el mar. En aves muertas en un club de golf de Las Condes hay indicios de gripe aviar, pero la causa no está confirmada. La Fiscalía también investiga.",
-   "fecha": "2027-01-01",
+   "texto": "El 1 de enero, el manganeso en San Enrique estaba en 0,416 mg por litro. Es cerca del doble del máximo para riego. Según Agricultura, el SAG no vio daños en plantas ni animales del río. El SBAP prepara un seguimiento de varios años y espera un primer informe a fines de marzo. En aves muertas en un club de golf de Las Condes hay indicios de gripe aviar, pero la causa no está confirmada. La Fiscalía también investiga.",
+   "fecha": "2027-01-02",
    "fuentes": [
+    [
+     "CNN Chile: el balance del 1 de enero",
+     "https://www.cnnchile.com/pais/los-bronces-gobierno-informa-que-no-hay-nuevos-derrames-y-que-anglo-american-completo-18-de-las-30-medidas-de-mitigacion/"
+    ],
+    [
+     "BioBioChile: el seguimiento de la naturaleza",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/sbap-prepara-monitoreo-a-largo-plazo-para-evaluar-impacto-del-derrame-en-el-rio-mapocho.shtml"
+    ],
     [
      "Diario Estrategia: el balance del 31",
      "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
@@ -226,9 +250,21 @@
   "salud": {
    "estado": "mejora",
    "titular": "Sin personas intoxicadas registradas",
-   "texto": "El 31, el Gobierno dijo que no hay casos de intoxicación aguda por metales. Salud no ve cambios en las atenciones que se deban a la emergencia. Recomienda lavar frutas y verduras con agua potable. Abrir los canales de riego no significa que el agua del río sirva para beber o bañarse. Achipia estima en menos de 1 % el riesgo de efectos dañinos por los alimentos. Los controles seguirán varios meses.",
-   "fecha": "2027-01-01",
+   "texto": "Al 1 de enero no había registro de intoxicación aguda por metales, según el Gobierno. Salud recomienda lavar frutas y verduras con agua potable. Abrir los canales de riego no significa que el agua del río sirva para beber o bañarse. Achipia estima en menos de 1 % el riesgo de efectos dañinos por los alimentos. Salud tiene cuatro sumarios abiertos contra la mina. El último es por la salud de los trabajadores.",
+   "fecha": "2027-01-02",
    "fuentes": [
+    [
+     "La Tercera: el balance del 1 de enero",
+     "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+    ],
+    [
+     "T13: los cuatro sumarios de Salud",
+     "https://www.t13.cl/noticia/nacional/los-bronces-seremi-salud-confirma-cuatro-sumarios-sanitarios-contra-minera-anun-1-1-2027"
+    ],
+    [
+     "24 Horas: el cuarto sumario sanitario",
+     "https://www.24horas.cl/actualidad/nacional/seremi-de-salud-abre-cuarto-sumario-sanitario-contra-minera-los-bronces-por"
+    ],
     [
      "CNN Chile: sin filtraciones y las aves muertas",
      "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
@@ -265,10 +301,34 @@
   },
   "faena": {
    "estado": "alerta",
-   "titular": "Mina detenida, con 16 de 22 medidas de emergencia listas",
-   "texto": "El 31, el ministro de Minería dijo que no hay derrames ni filtraciones nuevas. De 22 medidas de emergencia, 16 están listas. Los plazos llegan al 15 de febrero, y el arreglo de fondo vendrá después. La DGA cree que lo más fuerte del deshielo ya pasó, pero el agua sigue alta. La empresa espera apartar el agua limpia de Los Machos el 30 de enero, según T13. La paralización sigue hasta el 15 de enero, sin fecha de reapertura.",
-   "fecha": "2027-01-01",
+   "titular": "Mina detenida, con 18 de 30 medidas de emergencia listas",
+   "texto": "El 1 de enero, el ministro de Minería dijo que no hay derrames ni filtraciones nuevas. Las medidas subieron de 22 a 30, y 18 están listas. El deshielo más fuerte se adelantó a estos días, según él. El vaciado del tranque Pérez Caldera va muy lento: unos 30 litros por segundo, y el Gobierno pide 100. La empresa espera apartar el agua limpia de Los Machos el 30 de enero. La paralización sigue hasta el 15 de enero, sin fecha de reapertura.",
+   "fecha": "2027-01-02",
    "fuentes": [
+    [
+     "Diario Financiero: el balance del 1 de enero",
+     "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+    ],
+    [
+     "BioBioChile: los deshielos y las 30 medidas",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/gobierno-asegura-que-deshielos-en-los-bronces-estan-controlados-anglo-ha-cumplido-18-de-30-medidas.shtml"
+    ],
+    [
+     "Cooperativa: las medidas suben a 30",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-elevo-a-30-las-medidas-a-anglo-american-por-emergencia-en-el/2027-01-02/003736.html"
+    ],
+    [
+     "CNN Chile: el balance del 1 de enero",
+     "https://www.cnnchile.com/pais/los-bronces-gobierno-informa-que-no-hay-nuevos-derrames-y-que-anglo-american-completo-18-de-las-30-medidas-de-mitigacion/"
+    ],
+    [
+     "La Tercera: el balance del 1 de enero",
+     "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+    ],
+    [
+     "El Mostrador: se adelanta lo más fuerte del deshielo",
+     "https://www.elmostrador.cl/noticias/2027/01/01/la-emergencia-aun-no-termina-mas-advierte-sobre-peak-de-deshielos-y-exigencias-a-anglo-american"
+    ],
     [
      "Diario Estrategia: el balance del 31",
      "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
@@ -729,6 +789,10 @@
    {
     "fecha": "2026-12-31",
     "valor": 0.4
+   },
+   {
+    "fecha": "2027-01-01",
+    "valor": 0.416
    }
   ],
   "fuentes": [
@@ -775,10 +839,128 @@
    [
     "Diario Estrategia: el balance del 31",
     "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+   ],
+   [
+    "CNN Chile: el manganeso del 1 de enero",
+    "https://www.cnnchile.com/pais/los-bronces-gobierno-informa-que-no-hay-nuevos-derrames-y-que-anglo-american-completo-18-de-las-30-medidas-de-mitigacion/"
    ]
   ]
  },
  "dias": [
+  {
+   "fecha": "2027-01-01",
+   "titular": "El Gobierno pide ahora 30 medidas en la mina: 18 están listas y faltan 12",
+   "puntos": [
+    {
+     "tema": "faena",
+     "texto": "Las medidas de emergencia para la mina subieron de 22 a 30. El Gobierno dice que hacen falta más obras para enfrentar el deshielo. Ya hay 18 listas. El ministro de Minería dijo que no hay derrames ni filtraciones nuevas, pero que la emergencia no ha terminado.",
+     "fuentes": [
+      [
+       "CNN Chile: el balance del 1 de enero",
+       "https://www.cnnchile.com/pais/los-bronces-gobierno-informa-que-no-hay-nuevos-derrames-y-que-anglo-american-completo-18-de-las-30-medidas-de-mitigacion/"
+      ],
+      [
+       "Diario Financiero: el balance del 1 de enero",
+       "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+      ],
+      [
+       "Cooperativa: las medidas suben a 30",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-elevo-a-30-las-medidas-a-anglo-american-por-emergencia-en-el/2027-01-02/003736.html"
+      ]
+     ]
+    },
+    {
+     "tema": "agua",
+     "texto": "A las 7:00, el manganeso en la toma San Enrique estaba en 0,416 mg por litro. El 31 había 0,400. Son seis mañanas seguidas bajo 0,6, el límite para captar agua potable. El ministro dijo que el agua de la llave es segura y que es muy poco probable un racionamiento.",
+     "fuentes": [
+      [
+       "CNN Chile: el balance del 1 de enero",
+       "https://www.cnnchile.com/pais/los-bronces-gobierno-informa-que-no-hay-nuevos-derrames-y-que-anglo-american-completo-18-de-las-30-medidas-de-mitigacion/"
+      ],
+      [
+       "Diario Financiero: el balance del 1 de enero",
+       "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+      ],
+      [
+       "La Tercera: el balance del 1 de enero",
+       "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "El ministro dijo que lo más fuerte del deshielo se adelantó y ocurre en estos días. Se esperaba para mediados de enero. El 31, la DGA creía que ya había pasado. El ministro asegura que está controlado. Las piscinas de la mina están al 52 %, así que queda espacio.",
+     "fuentes": [
+      [
+       "La Tercera: el balance del 1 de enero",
+       "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+      ],
+      [
+       "BioBioChile: los deshielos y las 30 medidas",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/gobierno-asegura-que-deshielos-en-los-bronces-estan-controlados-anglo-ha-cumplido-18-de-30-medidas.shtml"
+      ],
+      [
+       "El Mostrador: se adelanta lo más fuerte del deshielo",
+       "https://www.elmostrador.cl/noticias/2027/01/01/la-emergencia-aun-no-termina-mas-advierte-sobre-peak-de-deshielos-y-exigencias-a-anglo-american"
+      ],
+      [
+       "El Mostrador: la mesa técnica por el calor",
+       "https://www.elmostrador.cl/noticias/pais/2026/12/31/mesa-tecnica-del-gobierno-descarta-nuevos-desbordes-en-los-bronces-ante-ola-de-calor/"
+      ]
+     ]
+    },
+    {
+     "tema": "faena",
+     "texto": "El vaciado del tranque Pérez Caldera va muy lento, según el ministro de Minería. Se sacan unos 30 litros por segundo y no alcanza para cumplir los plazos. El Gobierno pide a la empresa llegar a 100 litros por segundo.",
+     "fuentes": [
+      [
+       "BioBioChile: los deshielos y las 30 medidas",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/gobierno-asegura-que-deshielos-en-los-bronces-estan-controlados-anglo-ha-cumplido-18-de-30-medidas.shtml"
+      ],
+      [
+       "Cooperativa: las medidas suben a 30",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-elevo-a-30-las-medidas-a-anglo-american-por-emergencia-en-el/2027-01-02/003736.html"
+      ],
+      [
+       "Diario Financiero: el balance del 1 de enero",
+       "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+      ]
+     ]
+    },
+    {
+     "tema": "salud",
+     "texto": "Salud confirmó que tiene cuatro sumarios abiertos contra la mina. Un sumario es una investigación de la autoridad. El último partió el 29 de diciembre y trata de la salud de los trabajadores. Salud seguirá tomando muestras en campos. No hay registro de personas con intoxicación aguda por metales.",
+     "fuentes": [
+      [
+       "T13: los cuatro sumarios de Salud",
+       "https://www.t13.cl/noticia/nacional/los-bronces-seremi-salud-confirma-cuatro-sumarios-sanitarios-contra-minera-anun-1-1-2027"
+      ],
+      [
+       "24 Horas: el cuarto sumario sanitario",
+       "https://www.24horas.cl/actualidad/nacional/seremi-de-salud-abre-cuarto-sumario-sanitario-contra-minera-los-bronces-por"
+      ],
+      [
+       "Meganoticias: los cuatro sumarios sanitarios",
+       "https://www.meganoticias.cl/nacional/539993-seremi-de-salud-confirma-cuatro-sumarios-sanitarios-minera-los-bronces-01-01-2027.html"
+      ],
+      [
+       "La Tercera: el balance del 1 de enero",
+       "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+      ]
+     ]
+    },
+    {
+     "tema": "rio",
+     "texto": "El servicio que protege la naturaleza, el SBAP, prepara un seguimiento de varios años desde la cordillera hasta el mar. Sus equipos recorren la zona desde el 21 de diciembre. Explica que algunos daños pueden aparecer meses o años después. Espera tener un primer informe a fines de marzo.",
+     "fuentes": [
+      [
+       "BioBioChile: el seguimiento de la naturaleza",
+       "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/sbap-prepara-monitoreo-a-largo-plazo-para-evaluar-impacto-del-derrame-en-el-rio-mapocho.shtml"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "fecha": "2026-12-31",
    "titular": "Once lechugas analizadas cumplen la norma, pero faltan muestras de lo regado desde el 25",
@@ -883,7 +1065,7 @@
     },
     {
      "tema": "autoridades",
-     "texto": "El jefe de la SMA representó en mayo, como abogado, a Collahuasi, una minera que es en parte de Anglo American, según Ex-Ante. Aún no dirigía la SMA. La SMA descarta un conflicto de interés. Aparte, la Universidad de Chile ayudará a la Fiscalía con estudios y laboratorios.",
+     "texto": "El jefe de la SMA representó en mayo a Collahuasi, una minera que es en parte de Anglo American, según Ex-Ante. Aún no dirigía la SMA, que descarta un conflicto de interés. La Universidad de Chile ayudará a la Fiscalía con estudios. Y Sonami, el gremio minero, suspendió por un tiempo a Anglo American Sur.",
      "fuentes": [
       [
        "T13 y Ex-Ante: el superintendente y Collahuasi",
@@ -896,6 +1078,14 @@
       [
        "La Tercera: el convenio con la U. de Chile",
        "https://www.latercera.com/nacional/noticia/descargas-de-los-bronces-al-mapocho-fiscalia-suscribe-convenio-con-u-de-chile-para-apoyo-cientifico-en-investigaciones/"
+      ],
+      [
+       "Diario Financiero: Sonami suspende a la empresa",
+       "https://www.df.cl/empresas/mineria/sonami-suspende-la-participacion-de-anglo-american-en-el-gremio-en-medio-de"
+      ],
+      [
+       "Cooperativa: la decisión de Sonami",
+       "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/crisis-en-los-bronces-sonami-suspendio-la-participacion-de-anglo/2027-01-01/124714.html"
       ]
      ]
     }
@@ -2052,6 +2242,26 @@
    "nota": ""
   },
   {
+   "id": "comision-agua",
+   "fecha": "2027-01-06",
+   "cuando": "6 de enero",
+   "titulo": "Diputados invitan al jefe mundial de la empresa",
+   "texto": "La comisión de Recursos Hídricos de la Cámara invitó a Duncan Wanblad, o a alguien que pueda comprometer medidas y plazos. Quiere saber cómo se reparará el daño. También llamó al ministro de Obras Públicas.",
+   "fuentes": [
+    [
+     "CNN Chile: la invitación al director ejecutivo",
+     "https://www.cnnchile.com/pais/crisis-rio-mapocho-comision-de-recursos-hidricos-invita-ceo-global-anglo-american-duncan-wanblad-sesion-de-2027/"
+    ],
+    [
+     "G5 Noticias: la sesión del 6 de enero",
+     "https://g5noticias.cl/2026/12/23/derrame-de-los-bronces-en-el-mapocho-comision-de-recursos-hidricos-de-la-camara-invita-al-ceo-global-de-anglo-american-a-su-primera-sesion-del-2027/"
+    ]
+   ],
+   "tipo": "fijada",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
    "id": "deshielo",
    "fecha": "2027-01-10",
    "cuando": "10 al 15 de enero",
@@ -2059,7 +2269,7 @@
    "texto": "La prueba más dura para las piscinas y las bombas. Es cuando más probable sería otro derrame.",
    "tipo": "fijada",
    "estado": "cambio",
-   "nota": "El 31 de diciembre, la DGA dijo que los caudales más altos ya habrían pasado, en noviembre y diciembre. El 29, el ministro de Minería esperaba lo más fuerte para esos días. Las autoridades piden cautela, porque los pronósticos pueden cambiar.",
+   "nota": "Se adelantó. El 1 de enero, el ministro de Minería dijo que lo más fuerte ocurre en estos días y está controlado. El 31, la DGA creía que ya había pasado. Las autoridades piden cautela, porque los pronósticos pueden cambiar.",
    "fuentes": [
     [
      "La Tercera: el manganeso sube el 29",
@@ -2080,6 +2290,14 @@
     [
      "El Mostrador: la mesa técnica por el calor",
      "https://www.elmostrador.cl/noticias/pais/2026/12/31/mesa-tecnica-del-gobierno-descarta-nuevos-desbordes-en-los-bronces-ante-ola-de-calor/"
+    ],
+    [
+     "La Tercera: el balance del 1 de enero",
+     "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+    ],
+    [
+     "El Mostrador: se adelanta lo más fuerte del deshielo",
+     "https://www.elmostrador.cl/noticias/2027/01/01/la-emergencia-aun-no-termina-mas-advierte-sobre-peak-de-deshielos-y-exigencias-a-anglo-american"
     ]
    ]
   },
@@ -2291,10 +2509,10 @@
    "fecha": "2027-02-15",
    "cuando": "15 de febrero",
    "titulo": "Terminan las obras de emergencia en la mina",
-   "texto": "Son 22 medidas. El subsecretario de Minería dijo que 21 estarían en enero y la última, cambiar una tubería, en febrero. Es una fecha anunciada, no un plazo legal. El arreglo de fondo queda para después.",
+   "texto": "Eran 22 medidas y ahora son 30. Para las primeras 22, el Gobierno anunció el 15 de febrero como fecha final. No es un plazo legal. El arreglo de fondo queda para después.",
    "tipo": "fijada",
    "estado": "cambio",
-   "nota": "Antes figuraba durante febrero. El 30 de diciembre, el ministro de Minería dijo que los plazos llegan al 15 de febrero y que algunas obras se atrasaron o cambiaron. El 31, el Gobierno contaba 16 medidas listas.",
+   "nota": "El 1 de enero, el Gobierno contaba 18 medidas listas de 30. Sumó ocho para enfrentar mejor el deshielo. No encontré una fecha para las ocho nuevas. Algunas obras ya se habían atrasado o cambiado, según el ministro de Minería.",
    "fuentes": [
     [
      "Diario Financiero: las 22 medidas en la mina",
@@ -2315,6 +2533,14 @@
     [
      "Diario Estrategia: el balance del 31",
      "https://www.diarioestrategia.cl/texto-diario/mostrar/6151102/actualizacion-bronces-anglo-american-anuncia-primer-fondo-us-100-millones-compensaciones-avanzan-medidas-mitigacion"
+    ],
+    [
+     "Diario Financiero: el balance del 1 de enero",
+     "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+    ],
+    [
+     "Cooperativa: las medidas suben a 30",
+     "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-elevo-a-30-las-medidas-a-anglo-american-por-emergencia-en-el/2027-01-02/003736.html"
     ]
    ]
   },
@@ -2442,6 +2668,10 @@
  ],
  "aprendido": [
   {
+   "fecha": "2027-01-02",
+   "texto": "Avanzar no siempre es que quede menos por hacer. El 31 había 16 medidas listas de 22: faltaban 6. Un día después eran 18 de 30: faltan 12. Por eso conviene preguntar cuántas faltan, cuáles son nuevas y para cuándo."
+  },
+  {
    "fecha": "2027-01-01",
    "texto": "Un resultado bueno vale para lo que se midió y para el día en que se midió. Las 11 lechugas se tomaron el 21, antes de reabrir el riego. Por eso conviene preguntar cuántas muestras hay, de dónde son y de qué fecha."
   },
@@ -2471,6 +2701,61 @@
   }
  ],
  "voces": [
+  {
+   "fecha": "2027-01-01",
+   "quien": "Daniel Mas",
+   "cargo": "Ministro de Minería",
+   "grupo": "gobierno",
+   "dijo": "Ve menos riesgo, pero la emergencia no ha terminado. Lo más fuerte del deshielo se adelantó a estos días y está controlado. El tranque Pérez Caldera se vacía muy lento, y pide a la empresa sacar 100 litros por segundo.",
+   "fuentes": [
+    [
+     "La Tercera: el balance del 1 de enero",
+     "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+    ],
+    [
+     "Diario Financiero: el balance del 1 de enero",
+     "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+    ],
+    [
+     "BioBioChile: los deshielos y las 30 medidas",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/gobierno-asegura-que-deshielos-en-los-bronces-estan-controlados-anglo-ha-cumplido-18-de-30-medidas.shtml"
+    ]
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "quien": "Pía Venegas",
+   "cargo": "Seremi de Salud Metropolitana",
+   "grupo": "gobierno",
+   "dijo": "Hay cuatro sumarios sanitarios abiertos contra la mina. El último es por la salud de los trabajadores. Habrá más controles en la mina y análisis en campos, para revisar que los alimentos sean seguros.",
+   "fuentes": [
+    [
+     "24 Horas: el cuarto sumario sanitario",
+     "https://www.24horas.cl/actualidad/nacional/seremi-de-salud-abre-cuarto-sumario-sanitario-contra-minera-los-bronces-por"
+    ],
+    [
+     "Diario Financiero: el balance del 1 de enero",
+     "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+    ],
+    [
+     "Meganoticias: los cuatro sumarios sanitarios",
+     "https://www.meganoticias.cl/nacional/539993-seremi-de-salud-confirma-cuatro-sumarios-sanitarios-minera-los-bronces-01-01-2027.html"
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "quien": "René Aguilar",
+   "cargo": "Vicepresidente de Recuperación Ambiental y Social de Anglo American",
+   "grupo": "empresa",
+   "dijo": "Visitó la mina. Dice que las piscinas de líquido ácido tienen niveles favorables y que la planta que baja la acidez funciona con normalidad. Según él, los demás trabajos avanzan como estaba planeado.",
+   "fuentes": [
+    [
+     "BioBioChile: lo que dice la empresa de las piscinas",
+     "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/anglo-american-afirma-que-piscinas-de-acido-en-los-bronces-presentan-niveles-favorables.shtml"
+    ]
+   ]
+  },
   {
    "fecha": "2026-12-31",
    "quien": "Alejandra Pizarro",
